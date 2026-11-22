@@ -1,0 +1,9 @@
+# url: https://www.volvocar.co.kr/buy/purchase/test-drive/
+# captured: 2026-11-22T12:15:00
+# method: 내장 브라우저 javascript_tool document.body.innerText (공백 정리, 신청 폼 입력란·TMAP 소개·푸터·쿠키 배너 문구 제외, 폼은 제출하지 않음)
+---
+TEST DRIVE 볼보 전 모델 시승을 통해 스웨디시 프리미엄을 경험해 보세요.
+시승 완료자 리워드 본 페이지를 통해 시승 신청, 전시장에서 시승을 완료하신 고객께 커피 쿠폰(투썸플레이스 카페라떼 R)을 드립니다. * 경품 운영 사정에 따라 동일 금액대의 타 브랜드 커피 쿠폰으로 변경되었습니다.
+시승신청 참여 방법 1 온라인 시승 신청서 작성 2 담당 영업사원 배정 MMS 수신 3 상담 및 시승 일정 확인 4 전시장 방문 및 시승 완료
+시승 모델 시승을 원하시는 모델을 선택해 보세요. ELECTRIC ES90 EX90 EX30 SUV XC90 XC60 XC40 SEDAN S90 CROSS COUNTRY V60
+(기간 표기 없음)

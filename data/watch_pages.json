@@ -49,12 +49,13 @@
    "brand_id": "kgm",
    "brand_ko": "KG모빌리티",
    "event_list": [
-    "https://www.kg-mobility.com/"
+    "https://www.kg-mobility.com/",
+    "https://www.kg-mobility.com/br/news/event"
    ],
    "benefit_pages": [
     "https://www.kg-mobility.com/od/promotion/monthly-benefits"
    ],
-   "note": "이벤트는 홈 배너를 클릭해 진입(/br/news/event/<id>, /cm/pre-order/<id>). 모델 탭을 하나씩 눌러 스페셜 혜택 읽기"
+   "note": "이벤트는 홈 배너를 클릭해 진입(/br/news/event/<id>, /cm/pre-order/<id>). 모델 탭을 하나씩 눌러 스페셜 혜택 읽기 / 2026-11-22: 이벤트 목록 /br/news/event 발견(진행·종료 섞여 있음, 항목 클릭은 window.open 이라 대체 필요)"
   },
   {
    "brand_id": "byd",
@@ -177,13 +178,14 @@
    "brand_id": "chevrolet",
    "brand_ko": "쉐보레",
    "event_list": [
-    "https://www.chevrolet.co.kr/"
+    "https://www.chevrolet.co.kr/",
+    "https://www.chevrolet.co.kr/events"
    ],
    "benefit_pages": [
     "https://www.chevrolet.co.kr/events/trax-trailblazer-promotion",
     "https://www.chevrolet.co.kr/purchase/offers-faq.gm"
    ],
-   "note": "진행 이벤트는 홈 배너 텍스트. 이벤트 페이지는 이미지(스크롤 스크린샷). /offers 는 404"
+   "note": "진행 이벤트는 홈 배너 텍스트. 이벤트 페이지는 이미지(스크롤 스크린샷). /offers 는 404 / 2026-11-22: 이벤트 목록 /events 발견(진행중 탭), 상세는 /campaign/*.gm(본문 이미지)"
   },
   {
    "brand_id": "cadillac",
@@ -237,9 +239,10 @@
    "event_list": [],
    "benefit_pages": [
     "https://www.hyundaicapital.com/nwcafn/prchprgm/CPNCPP0101.hc",
-    "https://www.hyundaicapital.com/mbrssvc/evnt/CPMSEV0402.hc"
+    "https://www.hyundaicapital.com/mbrssvc/evnt/CPMSEV0402.hc",
+    "https://www.hyundaicapital.com/mbrssvc/evnt/CPMSEV0401.hc"
    ],
-   "note": "신차할부 프로모션 머리글+'11월의 구매 혜택' 월 납입금 예시 목록(차종별), 이벤트 상세(타스만 리스 등). evidence는 data/evidence/_finance/"
+   "note": "신차할부 프로모션 머리글+'11월의 구매 혜택' 월 납입금 예시 목록(차종별), 이벤트 상세(타스만 리스 등). evidence는 data/evidence/_finance/ / 2026-11-22: 신차할부 페이지의 '기아 할부' 탭은 숨김이라 textContent 로 읽기. 이벤트 목록 CPMSEV0401.hc(상세는 모두 CPMSEV0402.hc)"
   },
   {
    "brand_id": "bmw_finance",

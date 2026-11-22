@@ -1,6 +1,6 @@
 {
  "meta": {
-  "captured": "2026-11-15",
+  "captured": "2026-11-22",
   "purpose": "브랜드별 시승 '신청 가능 여부'와 '시승 이벤트/혜택'을 구분한 색인. can_apply_online: true=공식 사이트에 온라인 시승 신청 경로 확인 / false=신청 경로 없음 / null=미확인.",
   "detail_level": "full=정책까지 수집, partial=신청 URL·일부 정책, url_only=URL만, none=없음/미확인",
   "caveat": "시승 이벤트는 '시승(또는 시승 완료)과 직접 연결된 혜택'만 has_event=true. 구매상담·전시장 방문 경품 등은 note에만 적음."
@@ -38,7 +38,7 @@
    "event_period": null,
    "event_url": null,
    "event_detail_collected": false,
-   "note": "2026-11-15 재확인: '현대 드라이빙 라운지 시승 이벤트 with 디 올 뉴 아반떼'(응모 ~11-08)와 '아이오닉 6 N X G-STAR 2026 시승 이벤트'(응모 ~11-08) 모두 응모가 종료되어 현대 이벤트 목록(33건, 11/15 전수 확인)에서 사라짐. 새 시승 이벤트는 11/15 기준 없음(이력은 history에 ended로 기록됨).",
+   "note": "2026-11-15 재확인: '현대 드라이빙 라운지 시승 이벤트 with 디 올 뉴 아반떼'(응모 ~11-08)와 '아이오닉 6 N X G-STAR 2026 시승 이벤트'(응모 ~11-08) 모두 응모가 종료되어 현대 이벤트 목록(33건, 11/15 전수 확인)에서 사라짐. 새 시승 이벤트는 11/15 기준 없음(이력은 history에 ended로 기록됨). / 2026-11-22: 시승 단독 이벤트는 없음. '차차 알아보기 룰렛 이벤트'(2026-11-16~12-21, 응모 26.11.12~12.21)는 퀴즈 + 디 올 뉴 투싼 견적내기·시승해보기·전시장 방문 예약 중 택1 완료 후 룰렛(에어팟 5 3명, 배민 기프티콘 100명, 커피 기프티콘 300명) — 시승이 선택지 중 하나라 has_event는 false로 두고 events_extra 에만 넣음",
    "detail_level": "none"
   },
   {
@@ -88,7 +88,8 @@
    "event_period": "2026-10-16~2026-11-30 (시승 완료 시점 기준)",
    "event_url": "https://www.kg-mobility.com/br/news/event/0000001544",
    "event_detail_collected": true,
-   "detail_level": "event_collected"
+   "detail_level": "event_collected",
+   "note": " / 2026-11-22 상세 재확인(동일). 이벤트 목록 https://www.kg-mobility.com/br/news/event 에서 '택시 구매 프로모션'(Experience Center 강남 시승 또는 구매상담 시 워셔액+세차권)도 확인"
   },
   {
    "brand_id": "bmw",
@@ -141,12 +142,21 @@
   },
   {
    "brand_id": "chevrolet",
-   "can_apply_online": null,
-   "apply_url": null,
-   "models": null,
-   "policy": "미확인",
-   "has_event": false,
-   "detail_level": "none"
+   "can_apply_online": true,
+   "apply_url": "https://www.chevrolet.co.kr/campaign/2026-TRAX-Festival-ratd.gm",
+   "models": [
+    "트랙스 크로스오버",
+    "트레일블레이저"
+   ],
+   "policy": "이벤트 페이지(또는 전시장 현장)에서 시승 신청 → 전시장 시승 완료(전시장 영업시스템 입력). 만 21세 이상, 개인·개인사업자, 1인 1회. 일반 시승 신청 페이지는 미확인",
+   "has_event": true,
+   "detail_level": "event_collected",
+   "event_name": "메리 트랙스마스 페스티벌 시승 이벤트",
+   "event_benefit": "시승 완료 고객 추첨: 1등 1명 TRAX CROSSOVER LS Deluxe 1대, 2명 롯데 호텔 상품권 100만원, 20명 신세계 상품권 10만원 / 시승 및 출고 고객 10명 24K 순금 1돈(3.75g) / 시승 신청 후 전시장 방문 시 쉐보레 텀블러 선착순. 당첨자 발표 2027-01-14",
+   "event_period": "응모·시승 2026-11-19~2026-12-31",
+   "event_url": "https://www.chevrolet.co.kr/campaign/2026-TRAX-Festival-ratd.gm",
+   "event_detail_collected": true,
+   "note": "2026-11-22 이벤트 목록(https://www.chevrolet.co.kr/events)을 처음 확인해 발견. 경품 본문은 이미지(스크린샷 육안)"
   },
   {
    "brand_id": "cadillac",
@@ -220,7 +230,8 @@
    "event_period": "신청 2026-11-02~12-15, 현장 시승 ~2026-12-31",
    "event_url": "https://www.volvocar.co.kr/buy/purchase/ex90-test-drive-campaign-nov/",
    "event_detail_collected": true,
-   "detail_level": "full"
+   "detail_level": "full",
+   "note": " / 2026-11-22: 일반 시승 신청 페이지에 '시승 완료자 리워드'(홈페이지로 시승 신청 후 전시장 시승 완료 시 커피 쿠폰, 투썸플레이스 카페라떼 R → 동일 금액대 타 브랜드 쿠폰으로 변경) 상시 표기. events_extra '볼보 시승 완료자 리워드'"
   },
   {
    "brand_id": "polestar",

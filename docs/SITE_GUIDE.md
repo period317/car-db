@@ -10,8 +10,8 @@
 | 현대 | /kr/ko/e/vehicles/monthly-benefit | https://www.hyundai.com/kr/ko/event | ✅ 34건 | 진행중 34건이 **3페이지**(12/12/10). 페이지 번호 버튼을 JS로 클릭해 읽음. 상세 URL은 `/kr/ko/event/event-<slug>`(목록 항목의 가장 가까운 `a` 태그 href, 쿼리 제거). **상세 본문은 텍스트**라 innerText로 읽힘(첫 기간 `YYYY-MM-DD ~` 앞뒤를 자르면 편함). 할인·시승 관련 18건은 상세까지 수집(K-세일 페스타, 아반떼 퍼스트 무브, 트레이드인, 싼타페·팰리세이드 무이자, N-FINANCE 할부·렌트/리스, EV 부담 DOWN, EV 렌트/리스, 전용카드, 트럭/버스, 직트럭 트레이드인, 쓱데이, 어드밴티지, 운전결심, N Moment, 아반떼 입고 기념, 시승 이벤트 2건). 나머지 10여 건(제휴·런칭·앱 이벤트 등: 파킹프렌즈, 부산엑스더스카이, TUCSON 웹사이트, 마이홈차저, 셀렉션 친구초대·앱리뷰, 현대차증권, 캐롯, 블루링크 현대해상, 현대백화점, KB손해보험, 다이치)은 목록만 |
 | 제네시스 | /kr/ko/shopping/monthly-offer.html | https://www.genesis.com/kr/ko/support/genesis-events.html | ✅ 7건 전부 상세 | 텍스트. 목록 항목 링크는 `detail.html?…` 형태(쿼리에 id, 도구가 출력 차단)라 **항목을 클릭해야** `/support/genesis-events/detail/<4자리 id>.html`(예: 0580 트레이드인, 0615 E-pit, 0618 타이어, 0620 현대카드, 0614 대한항공, 0590 해비치)로 이동한다 |
 | 르노코리아 | /ko/buy/tm_purchasing.jsp | https://www.renault.co.kr/ko/inside/salesfesta_list.jsp | ✅ 4건 | 카드 목록(세일 페스타 금융·구매·시승, 티켓 이벤트). 카드를 클릭하면 `/ko/inside/event_view.jsp?t_seq=N`, 본문은 **이미지**. 모델 이벤트는 `/ko/model/<model>_event.jsp`(텍스트). 구매혜택은 '열기' 아코디언 |
-| KGM | /od/promotion/monthly-benefits | 홈 배너 → `/br/news/event/<id>`, `/cm/pre-order/<id>` | ✅ 2건 | 이벤트 목록 주소는 못 찾음(홈 배너 클릭으로 진입). 상세는 텍스트. 가을 드라이브 페스타(시승)와 K-세일페스타(택1 구매혜택/할부, 차종별) 수집 |
-| 쉐보레 | /purchase/offers-faq.gm (텍스트), /events/… (이미지) | https://www.chevrolet.co.kr/past-events (지난 이벤트), 홈 배너 | △ | 진행 중 이벤트는 **홈 배너 텍스트**로 읽힘(겨울준비 무상점검 응모, 코리아 그랜드 페스티벌). 홈에 "최대 200만원 혜택"이 텍스트로 있어 이미지 페이지 값과 일치. 시승 이벤트는 8월 썸머 드라이브(종료)뿐. `/offers` 는 404 |
+| KGM | /od/promotion/monthly-benefits | **https://www.kg-mobility.com/br/news/event** (2026-11-22 발견, 진행·종료 섞임) + 홈 배너 → `/br/news/event/<id>`, `/cm/pre-order/<id>` | ✅ 3건 | 목록 항목 클릭은 `window.open` 팝업이라 `window.open=(u)=>{location.href=String(u)}` 로 바꾼 뒤 클릭. 상세는 텍스트(기간이 목록에만 있는 경우 있음). 가을 드라이브 페스타(시승), K-세일페스타(11/15 종료), 택시 구매 프로모션(11/5~12/4) 수집 |
+| 쉐보레 | /purchase/offers-faq.gm (텍스트), /events/… (이미지) | **https://www.chevrolet.co.kr/events** (진행중 탭, 2026-11-22 발견), 지난 이벤트 /past-events, 홈 배너 | ✅ | 목록 항목은 `/campaign/<이름>.gm` 으로 이동(본문 이미지 → 스크롤 스크린샷, 약관은 innerText). 11/22 메리 트랙스마스 페스티벌 시승 이벤트(11/19~12/31) 수집. 홈 차종 카드의 유류비지원할부 금리(11/22: 3.3%/3.5%)가 주중에도 바뀜. `/offers` 는 404 |
 | 벤츠 | /passengercars/buy/new-car/promotion.html | /passengercars/campaigns/*.html (캠페인 페이지) | △ | 뉴스·이벤트 페이지(`/brand/news-events.html`)는 2025년까지만 올라와 있음 → **캠페인 페이지로 확인**: `cla-pre-order-campaign.html`(CLA 전시 팝업 10/23~11/17, 사전예약), `mercedes-benz-circle.html`(멤버십 가입 경품). 금액 비공개, 쿠키 배너 처리 필요. 신한카드·AMG 구매상담·개별소비세 이벤트도 수집 |
 | BMW | /ko/finance/special-offer/financial-promotion.html | 목록 주소 못 찾음. 검색으로 개별 페이지 확인 | ✅ (11/15 재확인) | 금융 프로모션(모델 7페이지), 시승 `/ko/fastlane/tda-experience.html`. **BEV 멤버십**(`/ko/discover/bmw-bev-membership.html`, 상시 7일 시승, 시승 라인업 i5/i4 그란쿠페/iX/iX2 4종 확인) 수집. 네이버 특별 프로모션(bmwexperience.bmw.co.kr)은 "운영기간이 아닙니다", M FEST는 4월 종료. 서비스 프로모션은 공식 페이지에서 확인하지 못해 미수집. **홈 메뉴 '구매하기'**에 BMW 트레이드인/재구매(`/ko/used-car/tradein.html`, 금액 없이 영업사원 상담 안내), 리스·할부, 금융 프로모션. 금융 프로모션 모델별 7페이지 중 **X3를 제외한 6개는 11/15에 2026-11-01~11-30으로 갱신 확인**(숫자는 10월과 동일). X3만 여전히 2026-10-01~10-31로 멈춰 있어 bmw.co.kr 경로로는 제외하되, **BMW파이낸셜서비스(bmwfs.co.kr/kr/promotion/list)에 X3가 별도로 11월 프로모션(idx=2007, 여신금융협회 11/11 신규 승인)으로 올라와 있어 그 경로로 포함**. bmwfs.co.kr 목록 2페이지(MINI·Next Drive·재구매·Motorrad)는 11/15에 정상 접근됨(예전 서버오류 idx=2337은 해소된 듯) |
 | 테슬라 | /ko_kr/modely/design 등 | https://www.tesla.com/events/tesla-special-test-drive-event 등 | △ | 가격은 스크린샷. 시승 `/ko_kr/drive`, 트레이드인 `/ko_kr/tradein`. 시승 이벤트 페이지는 "No upcoming events nearby". `/ko_kr/campaign/zero-drive`(다짐 공유 추첨, 11/21~25, 연도 미표기)는 미수집 |
@@ -45,3 +45,12 @@
 - (2026-11-10 후속) 모빌라이즈 FS(mobilize-fs.co.kr) 재구매 이벤트 1행 추가. 토요타·렉서스·벤츠·포르쉐·하나캐피탈은 11월 구매 혜택 텍스트 없음. 상세는 docs/CAPTIVE_FINANCE.md.
 
 - (2026-11-10 보강) 주요 브랜드 기준 docs/BRAND_TIERS.md. 테슬라 2행, BMW FS 2페이지(MINI 구매 혜택·Next Drive·재구매) 추가. 상세 docs/CAPTIVE_FINANCE.md.
+
+
+## 2026-11-22 주간 갱신 메모
+- 현대캐피탈 신차할부(CPNCPP0101.hc)는 현대/기아 탭 구조라 **기아 탭이 숨김** — `innerText` 로는 안 보이고 `document.body.textContent` 로 읽힌다(기아 11월 특별 프로모션·차종별 월 납입금 21종). 이벤트 목록은 CPMSEV0401.hc, 상세는 이벤트와 관계없이 모두 CPMSEV0402.hc 주소.
+- BMW FS 목록은 같은 모델이라도 새 idx 로 따로 올라온다(11/16 'THE NEW BMW 7' idx=2365, 기존 7시리즈 idx=1789 와 공존).
+- VW FS 상세(/ep/evtProIngView?vo.evtPmtSeq=N)는 제목·기간만 텍스트이고 조건은 1080x1350 이미지 → 스크린샷.
+- 랜드로버 RANGE ROVER 오퍼 주소(landroverkorea.co.kr/offers/the-new-range-rover/)는 rangerover.com/ko-kr/offers/... 로 이동한다(같은 JLR 공식).
+- 볼보 일반 시승 신청 페이지(/buy/purchase/test-drive/)에 '시승 완료자 리워드'(커피 쿠폰)가 상시 표기.
+- 메르세데스 구매혜택 페이지의 AMG 이벤트 상세·모델 카드는 캐러셀이라 innerText 에 없고 textContent 에 있다.
