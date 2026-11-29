@@ -1,0 +1,5 @@
+# url: https://www.chevrolet.co.kr/events/trax-trailblazer-promotion
+# captured: 2026-11-29T10:40:00
+# method: Playwright(headless) document.body.innerText, 주간 재열람
+---
+이벤트

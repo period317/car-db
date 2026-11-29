@@ -1,0 +1,107 @@
+# url: https://www.audi.co.kr/ko/aboutaudi/Auditoyou/
+# captured: 2026-11-29T10:40:00
+# method: Playwright(headless) document.body.innerText, 주간 재열람
+---
+본문으로 이동하기
+Audi
+Models
+Find & Shop
+Owners & Service
+전시장/AS센터 찾기
+About Audi
+Audi to you:아우디, 당신이 원하는 곳에서 -찾아가는 시승 서비스-
+아우디의 Progress는 기회가 닿지 않던 곳까지 가능성을 확장해 변화를 만들어내는 것 아우디는 고객분들께서 장소와 시간에 구애 받지 않고 더 편리하게 아우디를 만나실 수 있는 찾아가는 시승 서비스 [Audi to you] 서비스를 제공합니다.
+자동매치 서비스
+
+고객님이 희망하시는 지역을 선택하시면,
+고객님과 가장 가까운 전시장을 자동으로 매치해드립니다.
+
+방문 상담 및 시승
+
+해당 전시장의 Sales Advisor가 고객님의 차량과 함께 방문합니다.
+
+전시장 방문의 번거로움은 줄이고, 편의성은 높인 특별한 경험을 하실 수 있습니다.
+
+인증자격 인력
+
+Audi to you 서비스의 인증자격을 보유한 전문 Sales Advisor가 높은 퀄리티의 서비스를 제공합니다.
+
+시승 예약
+
+*시승 일정은 시승 예약 후, 매칭된 전시장의 담당딜러를 통해 조율이 가능합니다.
+
+* 예약 확정은 1-2일 정도 소요될 수 있습니다.
+
+위로
+Models
+Sedan
+SUV
+Coupe
+Sportback
+S range
+RS range
+e-tron
+e-tron
+Find & Shop
+전시장/AAP 전시장/AS센터
+아우디 신차 재고
+아우디 모델 비교하기
+아우디 공식 인증 중고차
+exclusive order
+Owners & Service
+고객안내
+Audi Connect
+myAudiworld
+내비게이션 데이터 다운로드
+아우디 영상 매뉴얼
+아우디 차량 Q&A
+고객지원센터
+서비스 센터
+서비스 예약
+서비스 프로그램
+아우디 e-tron 케어 프로그램
+부품 가격 정보
+사설수리업체를 위한 권고사항
+아우디 순정부품
+아우디 순정 액세서리
+전기차 배터리 정보
+About Audi
+아우디 브랜드
+Stories of Progress
+Formula 1
+Audi Story
+아우디코리아 소식
+아우디코리아 소개
+아우디 스토리
+아우디 브랜드 히스토리
+quattro 시스템
+사업자등록정보
+사업자등록번호 : 120-86-69646
+통신판매업신고번호 : 2024-서울종로-1079
+대표자명 : 틸 셰어
+주소 : 서울특별시 종로구 청계천로 41, 14층(서린동, 영풍빌딩)
+대표전화 : 080-767-2834
+이메일 : audi_m@audi-ccc.co.kr
+
+© 2025 Audi Korea. All rights reserved
+
+개인정보 처리방침
+위치기반서비스 이용약관
+Audi Connect 서비스 이용약관
+Audi Connect 서비스 위치정보사업 이용약관
+부정제보
+타이어 에너지 소비 효율 등급 정보 조회
+스마트키 KC인증 정보조회
+AUDI AG의 개인정보처리에 관한 정보
+Audi Digital Giveaway
+
+통신판매업신고번호: 2024-서울종로-1079｜ 대표전화 : 080-767-2834 ｜이메일 : audi_m@audi-ccc.co.kr
+
+본 웹사이트에서 제공되는 정보는 실제 판매 차량과 다를 수 있습니다
+
+시승신청
+예약금 결제
+전시장 / AS센터
+서비스 예약
+전기차 배터리 정보
+고객상담

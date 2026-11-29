@@ -1,6 +1,6 @@
 {
  "stats": {
-  "date": "2026-11-22",
+  "date": "2026-11-29",
   "records": 367,
   "verified_rate": 100.0,
   "by_category": {
@@ -36,7 +36,7 @@
   }
  },
  "counts": {
-  "WARN": 167,
+  "WARN": 175,
   "INFO": 65
  },
  "issues": [
@@ -146,6 +146,13 @@
    "message": "기간 만료: 2026-10-31"
   },
   {
+   "level": "WARN",
+   "rule": "expired",
+   "id": 35,
+   "brand": "BYD",
+   "message": "기간 만료: 2026-11-22"
+  },
+  {
    "level": "INFO",
    "rule": "benefit-without-price",
    "id": 38,
@@ -162,16 +169,23 @@
   {
    "level": "WARN",
    "rule": "stale-14d",
+   "id": 117,
+   "brand": "르노코리아",
+   "message": "수집 후 19일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
    "id": 121,
    "brand": "포드",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 122,
    "brand": "링컨",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
@@ -199,7 +213,7 @@
    "rule": "stale-14d",
    "id": 204,
    "brand": "재규어",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
@@ -213,413 +227,413 @@
    "rule": "stale-14d",
    "id": 227,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 228,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 229,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 230,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 231,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 232,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 233,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 234,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 235,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 236,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 237,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 238,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 239,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 240,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 241,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 242,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 243,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 244,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 245,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 246,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 247,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 248,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 249,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 250,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 251,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 252,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 253,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 254,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 255,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 256,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 257,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 258,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 259,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 260,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 261,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 262,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 263,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 264,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 265,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 266,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 267,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 268,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 269,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 270,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 271,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 272,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 273,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 274,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 275,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 276,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 277,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 278,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 279,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 280,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 281,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 282,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 283,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 284,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 285,
    "brand": "기아",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
@@ -640,14 +654,14 @@
    "rule": "stale-14d",
    "id": 312,
    "brand": "DS오토모빌",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 313,
    "brand": "마세라티",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
@@ -661,105 +675,112 @@
    "rule": "stale-14d",
    "id": 314,
    "brand": "시트로엥",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 315,
    "brand": "페라리",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 316,
    "brand": "람보르기니",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 317,
    "brand": "벤틀리",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 318,
    "brand": "롤스로이스",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 319,
    "brand": "맥라렌",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 320,
    "brand": "애스턴마틴",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 321,
    "brand": "로터스",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 322,
    "brand": "푸조",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 335,
    "brand": "테슬라",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 336,
    "brand": "테슬라",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 337,
    "brand": "테슬라",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 338,
    "brand": "테슬라",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 339,
    "brand": "테슬라",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
   },
   {
    "level": "WARN",
    "rule": "stale-14d",
    "id": 340,
    "brand": "테슬라",
-   "message": "수집 후 17일 경과"
+   "message": "수집 후 24일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "expired",
+   "id": 351,
+   "brand": "폭스바겐",
+   "message": "기간 만료: 2026-11-26"
   },
   {
    "level": "INFO",
@@ -867,6 +888,13 @@
    "message": "시승 상세 미수집(url_only): 신청 URL만 있음"
   },
   {
+   "level": "WARN",
+   "rule": "td-event-expired",
+   "id": null,
+   "brand": "폭스바겐",
+   "message": "시승 이벤트 기간 만료: 2026-10-24 ~ 2026-11-26"
+  },
+  {
    "level": "INFO",
    "rule": "td-thin",
    "id": null,
@@ -935,6 +963,13 @@
    "id": null,
    "brand": "재규어",
    "message": "시승 상세 미수집(none): 신청 URL만 있음"
+  },
+  {
+   "level": "WARN",
+   "rule": "td-event-expired",
+   "id": null,
+   "brand": "BYD",
+   "message": "시승 이벤트 기간 만료: 2026-11-06 ~ 2026-11-22"
   },
   {
    "level": "INFO",
@@ -1289,6 +1324,13 @@
   {
    "level": "WARN",
    "rule": "evidence-old",
+   "id": 10,
+   "brand": "BMW",
+   "message": "증거 원문이 2026-11-17에 저장된 것으로 오래됨: X3 BMW파이낸셜 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
    "id": 11,
    "brand": "BMW",
    "message": "증거 원문이 2026-11-10에 저장된 것으로 오래됨: XM Label BMW파이낸셜 구매 혜택"
@@ -1299,6 +1341,13 @@
    "id": 12,
    "brand": "BMW",
    "message": "증거 원문이 2026-11-10에 저장된 것으로 오래됨: iX3 BMW파이낸셜 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 16,
+   "brand": "KG모빌리티",
+   "message": "증거 원문이 2026-11-15에 저장된 것으로 오래됨: KGM K-세일페스타"
   },
   {
    "level": "WARN",
@@ -1544,6 +1593,13 @@
    "id": 213,
    "brand": "현대",
    "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: 디 올 뉴 아반떼 퍼스트 무브 플랜 (First Move Plan)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 226,
+   "brand": "현대",
+   "message": "증거 원문이 2026-11-15에 저장된 것으로 오래됨: 쏘나타 디 엣지 • 더 뉴 스타리아 X 현대차 전용카드 프로모션"
   },
   {
    "level": "INFO",

@@ -1,0 +1,25 @@
+# url: https://www.tesla.com/events/tesla-special-test-drive-event
+# captured: 2026-11-29T10:40:00
+# method: Playwright(headless) document.body.innerText, 주간 재열람
+---
+Skip to main content
+Events
+더욱 특별하게 즐기는 Tesla 시승 이벤트
+
+Showing events near 대한민국
+
+각각의 Tesla 스토어에서 진행되는 색다른 시승을 경험해 보세요.
+
+No upcoming events nearby
+Tesla © 2026
+Privacy & Legal
+Contact
+Careers
+Get Newsletter
+Locations
+Help Us Improve Our Website with Cookies
+
+We use cookies and process data from your device to analyze website performance, personalize ad content, and improve your experience. Your consent includes data transfers outside of the country you’re located. View Cookie Settings for more information.
+
+Accept
+Reject

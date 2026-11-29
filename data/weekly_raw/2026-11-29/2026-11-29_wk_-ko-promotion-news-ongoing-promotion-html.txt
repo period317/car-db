@@ -1,0 +1,158 @@
+# url: https://www.volkswagen.co.kr/ko/promotion_news/ongoing-promotion.html
+# captured: 2026-11-29T10:40:00
+# method: Playwright(headless) document.body.innerText, 주간 재열람
+---
+Skip to main content
+Skip to footer
+Menu
+모델정보
+전기차
+시승/상담 신청
+모델정보
+전기차
+ID. 모델
+충전
+ID. Technology & 배터리
+폭스바겐의 전기차 전용 플랫폼 (MEB)
+Heat pump system
+배터리 시스템
+배터리 주요 정보
+EV 스마트케어
+ID. Sound
+지속 가능성
+ID. 라이프 사이클 진단
+재활용 공정
+테크놀로지
+운전자 보조 시스템
+안전 및 편의 사양
+오너 & 서비스
+My Volkswagen App
+온라인 서비스 예약
+사고수리 견적 서비스
+서비스 및 부품
+서비스 플러스
+서비스 패키지
+보증 연장 프로그램
+모빌리티 개런티
+사고차량 지원 프로그램
+사고수리 품질보장 프로그램
+자기부담금 지원 프로그램
+폭스바겐 순정 부품
+내 차 서비스
+ID 서비스
+내비게이션 업데이트
+장거리 운행
+이전 모델
+액세서리
+차량용
+라이프스타일
+도움이 필요하신가요?
+고객 지원 센터
+사고 고장 가이드
+FAQ
+프로모션 & 뉴스
+뉴스
+이달의 프로모션
+폭스바겐 인증 중고차
+FAQ
+시승상담 신청
+이달의 프로모션
+Home
+프로모션 & 뉴스
+이달의 프로모션
+Volkswagen Promotion
+
+
+놓칠 수 없는 혜택을 만나보세요.
+
+2026.11.23 ~ 2026.12.31
+폭스바겐 서비스 겨울 캠페인
+
+올 겨울 가장 든든한 선물
+공식 서비스센터에서 꼼꼼한 안전점검과
+준비된 혜택까지 모두 받아가세요
+
+기간: 2026.11.23 ~ 2026.12.31
+
+자세히 보기
+Golf R Roadshow
+
+기다려온 Golf R을 가까이에서 만나보세요
+
+Golf R Roadshow 자세히 보기
+2026.02.02 ~
+Volkswagen. 
+Engineered for the people
+
+폭스바겐. 사람을 위한 차라는 이름 그대로
+
+브랜드 캠페인 확인하기
+The Touareg
+
+
+플래그십 SUV 투아렉
+
+- 60개월 무이자
+-  5년 / 15만 km 보증 연장
+- 자기부담금 지원 프로그램
+- Welcome Kit 제공
+- 바디 프로텍션
+- 파츠 프로텍션
+
+The Touareg 자세히 보기
+The Golf
+
+프리미엄 해치백
+
+- 첫 6개월간 월 납입금 7만원대
+-  5년 / 15만 km 보증 연장
+- 자기부담금 지원 프로그램
+- Welcome Kit 제공
+- 바디 프로텍션
+- 파츠 프로텍션
+
+Golf 자세히 보기
+Next steps
+전시장 찾기 
+자세히 보기
+시승/상담 신청 
+바로가기
+서비스센터 찾기 
+자세히 보기
+Models
+Golf GTI
+Atlas
+ID.5
+Touareg
+Golf
+ID.4
+타이어 에너지 효율 등급 정보
+전시장 찾기
+시승상담신청
+Explore Volkswagen
+My volkswagen
+Volkswagen International
+Volkswagen Approved Cars
+서비스센터 찾기
+부품 가격조회
+자주 묻는 질문
+배터리 주요 정보
+About us
+폭스바겐코리아 소개
+인재와 채용
+윤리 시스템
+사설 수리업체를 위한 정보
+Social Media
+Facebook
+Instagram
+Youtube
+네이버 블로그
+카카오톡 채널
+전시장 찾기
+서비스센터 찾기
+개인정보 처리방침
+시승상담신청
+FAQ
+© Volkswagen 2026
+안내사항 Volkswagen
+＊본 페이지 내 게재 된 이미지는 국내 적용되는 사양과 다를 수 있습니다.＊본 페이지 내 게재 된 연비는 표준모드에 의한 연비로서 도로 상태, 운전 방법, 차량 적재, 정비 상태 및 외기 온도 등에 따라 실주행 연비와 차이가 있습니다.＊전기차 경우, 외기 온도가 하락하는 동절기 등에는 배터리의 성능 저하로 인해 주행 거리가 감소될 수 있습니다.＊차량에 적용된 운전자 보조 시스템은 안전장치가 아닌 운전자를 위한 편의 장치이므로 차량의 통제는 운전자의 판단에 의해 이루어져야 하며 본 시스템에만 의존할 경우 사고가 날 수 있습니다.＊고객 커뮤니케이션 센터 : 1577-6905＊고객지원센터 서비스 및 일반 문의 연락처 : 080-767-0089, master@vw-ccc.co.kr

@@ -1,0 +1,145 @@
+# url: https://www.polestar.com/kr/offers/new/
+# captured: 2026-11-29T10:40:00
+# method: Playwright(headless) document.body.innerText, 주간 재열람
+---
+메인 콘텐츠 바로 가기
+Polestar 2
+Polestar 3
+Polestar 4
+Polestar 5
+Charging
+Shop
+More
+자세히 알아보기
+자세히 알아보기
+시승 예약하기
+빠른 출고
+차량 주문하기
+진행중인 프로모션
+자세히 알아보기
+시승 예약하기
+빠른 출고
+차량 주문하기
+진행중인 프로모션
+자세히 알아보기
+충전 정보
+공용 시설 충전
+자택 충전
+법인 판매
+금융 서비스 옵션
+주문 방법
+진행중인 프로모션
+빠른 출고
+차량 주문
+Extras (차량 액세서리)
+Experiences (체험 프로그램)
+지원, 상담 및 안내
+서비스 포인트
+오너십
+전시장
+Polestar 소개
+지속가능성
+콘셉트 차량
+최신 소식
+뉴스레터 구독
+진행 중인 프로모션
+2027년형
+Polestar 3
+모든 프로모션 보러가기
+2027년형
+Polestar 4 coupé
+모든 프로모션 보러가기
+법인 구매 혜택은 상담 신청을 통해 안내 받으실 수 있으며 유선 문의는 폴스타오토모티브코리아고객 지원 센터(080-360-0100)로 연락주시기 바랍니다.
+
+
+상담 신청하기
+Polestar Specialist와 전문적인 상담을 원하시는 경우, 요청을 남겨주세요. 유선으로 안내해 드리겠습니다.
+유선 연락 요청하기
+전시장 보러가기
+Always with Polestar
+무선 업데이트 (OTA)
+8년 배터리 보증¹
+5년 차량 보증²
+5년 긴급 출동 서비스
+3년 무료 커넥티드 서비스 포함³
+
+지금 Polestar를 매력적인 혜택으로 만나보세요.
+
+배터리 보증: 배터리 성능의 결함 또는 재료 및 제작상의 결함은 8년 또는 160,000킬로미터 중 먼저 도달하는 조건 내에서 무료로 해결됩니다. 배터리의 상태가 원래 용량의 70% 이하로 떨어질 경우, 소유 후 첫 8년 또는 160,000킬로미터 중 먼저 도달하는 조건 내에서 배터리가 수리되거나 교체됩니다.
+
+차량 보증: 제조상의 결함으로 문제가 생긴 부품은 공인 Polestar 서비스 포인트를 통해 무상으로 수리 또는 교환을 제공합니다. 이 보증은 소유권 변경과 관계없이 차량 인도 후 첫 5년 동안 또는 주행 거리 100,000km 중 한 조건을 만족할 때까지 적용됩니다. 소유권 변경과 관계없이 Polestar 서비스 프로그램이 준수된 경우에 한합니다.
+
+커넥티드 서비스 플러스 : 웹 브라우징 , 앱 사용 , 음악 스트리밍 , 실시간 교통 정보 업데이트가 포함된 ' 커넥티드 서비스 플러스 ' 가 3 년간 무상으로 제공됩니다 . 해당 서비스는 무상 이용 기간 종료 후 유료로 전환할 수 있습니다.
+
+최신 Polestar 소식을 먼저 받아 보세요
+뉴스레터 구독하기
+탐색 및 구매
+Home
+Polestar 2
+Polestar 3
+Polestar 4
+Polestar 5
+Test drive
+차량 주문
+Fleet & Business
+Polestar Fleet Portal
+Polestar locations
+Extras shop
+Support
+주문 방법
+금융 프로그램
+Ownership
+충전
+Mobile apps
+Service points
+지원, 상담 및 안내
+Manual
+About
+Events
+News
+Sustainability
+콘셉트 차량
+Polestar 소개
+Design Contest
+Media
+Investor Relations
+Vulnerability disclosure
+Social
+Instagram
+Facebook
+YouTube
+LinkedIn
+TikTok
+Polestar Community
+Design Community
+Kakao
+Polestar © 2026 All rights reserved
+법무
+기업윤리
+개인정보 처리방침
+Cookies
+접근성 정책
+위치정보사업 이용약관
+위치기반서비스 이용약관
+대한민국
+
+폴스타오토모티브코리아 유한회사  사업자등록번호 513-87-02053 / 통신판매업신고번호 2021-서울강남-07017 / 대표 HAM JONG  SUNG(함종성) / 주소 서울특별시 강남구 학동로 343, 5층(논현동) / 전화번호 080-360-0100
+
+개인정보 처리방침
+위치정보사업 이용약관
+위치기반서비스 이용약관
+
+
+
+
+안녕하세요
+당사와 당사의 광고, 분석 및 통계, 소셜 미디어 파트너는 고객님의 이용 특성을 분석하여 최적화된 콘텐츠와 서비스를 제공하고, 당사 트래픽을 분석하기 위해 쿠키 및 기타 기술을 사용합니다. 이에 동의하시려면 "동의"를 클릭하세요. 언제든지 "쿠키 설정"에서 이 설정을 변경하실 수 있습니다.
+필수 쿠키
+항상 활성화
+기능적 쿠키
+성능 관련 쿠키
+광고 쿠키
+쿠키 설정
+선택 항목 동의
+전체 거부
+모든 쿠키 허용
