@@ -98,3 +98,15 @@
 - 내장 브라우저/Playwright MCP 는 파일을 직접 저장할 수 없다(`require`/`import` 차단). 대신 시스템 Node 로 `%APPDATA%\npm\node_modules\@playwright\mcp\node_modules\playwright-core` 를 불러 **설치된 Chrome(`C:\Program Files\Google\Chrome\Application\chrome.exe`)을 executablePath 로 지정**하면 감시 페이지 55곳을 한 번에 innerText 로 저장할 수 있다(번들 chromium-1223 은 spawn UNKNOWN 오류).
 - 일괄 저장본은 `data/weekly_raw/<날짜>/` 에 둔다(원문 대조용 `data/evidence/` 에 넣으면 같은 URL의 정리본 증거를 대체해 대조가 깨질 수 있음). 탭/아코디언 클릭이 필요한 페이지(KGM 이달의 혜택, 쉐보레 이벤트 상세, 기아 모델 카드)는 이 방식으로 본문이 비어 나오므로 별도 클릭 수집이 필요하다.
 - 11/29 확인: 현대 이달의 혜택은 숫자 전부 동일('26.11.16 업데이트 표기만 바뀜). 쉐보레 이벤트 목록에 '메리 트랙스마스 페스티벌 시승 이벤트(11.19~12.31)' 이미 DB 수록. 토요타 시즌 이벤트 /seasonal-event/ 는 '페이지를 찾을 수 없습니다'.
+
+## 2026-12-05 월 전환(12월 첫 실행)에서 알게 된 것
+- **새 달에 다시 읽지 못한 브랜드의 지난달 혜택이 '기준월 해당'으로 남는 버그**: `build_benefits.py` 의 `month_of()` 가 파일별 수집 월로 기간을 판정했다. 쉐보레·캐딜락(12/5 접근 차단)의 11월 혜택이 12월 표에 남을 뻔했다. **대상 월(TARGET_YM = 가장 최근 수집 월)로 판정**하도록 고쳤다. 기간이 없는 옛 항목은 '기간 미표기'로 남으므로, 이름에 월이 박힌 항목(예: 쉐보레 '11월 특별 구매 혜택')은 그 달로 기간을 적어 빠지게 했다.
+- `build_db.py` 제목에 "11월"이 박혀 있었다(현대·제네시스·KGM·르노·쉐보레·캐딜락). 수집 월(`_mo`)로 바꿨다. 르노는 `meta.event_label` 로 행사명을 바꿀 수 있다. 제목이 바뀌면 이력 키가 바뀌어 지난달 행은 ended, 새 달 행은 new 로 쌓인다(의도된 동작).
+- **헤드리스 일괄 읽기(Playwright + 설치된 Chrome)는 403이 나는 사이트가 있다**: 아우디·쉐보레·캐딜락·지프·테슬라(12/5). 아우디는 내장 브라우저로 읽혔고, 쉐보레는 내장 브라우저 접근이 권한 분류기에서 거부돼 쉐보레·캐딜락·지프·테슬라는 읽지 못했다(우회하지 않음, User-Agent 위장 금지). 현대캐피탈은 헤드리스에서 시간 초과 → 내장 브라우저로 읽음.
+- 일괄 읽기 파일명은 호스트를 넣어야 한다(vwfs.co.kr 과 audifs.co.kr 의 같은 경로가 서로 덮어씀).
+- 헤드리스 innerText 는 렉서스·랜드로버·포르쉐 카드에서 숫자와 단위가 줄로 갈린다("300\n만", "2.90\n%", "월 / N / 만원"). 대조기는 줄 경계를 남기므로, 증거 저장 때 줄을 이어 붙이고 `# method:` 에 적는다.
+- 기아 이벤트 상세 본문 이미지의 **alt 속성에 본문 텍스트가 통째로** 있다(스크린샷 불필요). alt 에 이미지 주소가 섞이면 도구가 출력을 막으니 alt 텍스트만 반환한다.
+- 현대 이벤트 목록 DOM 에 종료 이벤트 결과 링크(`*.result`)가 섞여 있다. 현대 이벤트 상세는 서버 렌더링이라 헤드리스로 한꺼번에 읽힌다.
+- 르노 사이트 개편(2026-12): 예전 `tm_purchasing.jsp`·`salesfesta_list.jsp` 는 이동/404. 이벤트 목록 `kor.renault.co.kr/discover-renault/event/list.jsp`, 혜택은 모델별 `/hybrid-cars/<모델>/services-and-finance.jsp`(textContent 앞의 CSS 주석 제거, 본문에 영문 모델명이 없어 페이지 제목도 증거에 적기).
+- 메르세데스 카드 문구는 textContent 의 AEM JSON 안에만 있다. 포르쉐 FS 는 3번쯤 연속 로딩하면 시간 초과. MINI 프로모션 본문은 miniexperience.mini.co.kr 캠페인 iframe 이미지(내장 브라우저 창이 숨겨져 있으면 스크린샷이 안 돼 헤드리스 스크린샷으로 읽음).
+- BMW 공식(bmw.co.kr) 8페이지는 12/5에도 "2026년 11월 30일까지" 표기 → 12월은 BMW파이낸셜(bmwfs.co.kr) 12월 프로모션으로 수집. `bmw` 파일은 `offers: []`, 금융 행은 events_extra(category finance).

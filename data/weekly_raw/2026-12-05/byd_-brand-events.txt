@@ -1,0 +1,78 @@
+# url: https://www.bydauto.kr/brand/events
+# captured: 2026-12-05T02:14:23.835Z
+# method: Playwright(headless Chrome) document.body.innerText
+# status: http 200 final https://www.bydauto.kr/brand/events
+---
+메인 메뉴 바로가기
+본문 바로가기
+하단 바로가기
+BYD
+모델
+ 
+구매
+ 
+전시장 찾기
+ 
+서비스
+ 
+브랜드
+Global 
+이벤트
+BYD의 다양한 이벤트에 참여해 보세요.
+
+이벤트
+
+진행중 이벤트
+지난 이벤트
+
+2026-12-01 ~ 2027-01-04
+
+라이언이 BYD 전시장에 떴다! Merry BYD Christmas (12.5-1.4)
+
+Quick 메뉴닫기
+시승 신청
+전시장 찾기
+구매 상담
+Quick
+맨 위로
+EV
+BYD DOLPHIN
+BYD ATTO 3
+BYD SEAL
+BYD SEALION 7
+DM-i
+BYD SEALION 6 DM-i
+About DM-i
+구매
+견적내기
+시승 신청
+구매 상담 신청
+전기차 전환 비용 계산기
+전시장 찾기
+서비스
+서비스센터 찾기
+BYD 서비스
+BYD 오너스
+서비스 서포트
+액세서리 & 부품
+브랜드
+BYD 소개
+이벤트
+뉴스
+뉴스레터 구독
+문의하기
+ 
+ 
+개인정보처리방침 (BYD Korea BYD Korea Auto Mobile App Vehicle) 
+위치정보서비스이용약관
+ 
+쿠키 정책
+©2025 비와이디코리아 유한회사, 비와이디코리아오토 유한회사
+공급자
+문의 : 080-808-0008 ㅣ bydservice.kr@byd.com
+쿠키 및 개인 정보 보호 정책을 수락하시겠습니까?
+
+우리 홈페이지에서는 콘텐츠 등을 개개인에게 맞춤화하고 귀하의 사용 경험을 향상시키기 위해 쿠키 및 기타 추적 기술을 사용할 수 있습니다.
+당사가 쿠키를 어떻게 사용하고 관리하는 지에 대해 더 자세히 알아보려면 여기를 클릭하세요.
+
+쿠키 사용 허용 쿠키 사용 거부 쿠키 상세 설정

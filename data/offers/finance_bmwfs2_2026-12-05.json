@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "brand_ids": [
+   "bmw",
+   "mini"
+  ],
+  "captured": "2026-12-05",
+  "source_url": "https://www.bmwfs.co.kr/kr/promotion/list?search=true&page=2",
+  "finance_company": "BMW파이낸셜서비스코리아",
+  "method": "내장 브라우저 fetch+DOMParser(목록 2페이지, 상세). BMW Motorrad 는 2페이지 목록에 없음",
+  "CHANGE_NOTE": "2026-12-05: MINI 구매 혜택·Next Drive·재구매 프로모션 모두 2026-12-01 ~ 2026-12-31 로 갱신, 내용 동일"
+ },
+ "events_extra": [
+  {
+   "brand_id": "mini",
+   "category": "finance",
+   "name": "MINI 구매 혜택",
+   "model": null,
+   "url": "https://www.bmwfs.co.kr/kr/promotion/detail?idx=1849",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "conf": "high",
+   "finance_company": "BMW파이낸셜서비스코리아",
+   "finance_product": "MINI 스마일 할부·스마일 리스 구매 혜택",
+   "finance_rate": "스마일 할부 및 일반 할부 금융 이자율 연 0~9.49%(고정금리)",
+   "finance_term": "",
+   "finance_down": "",
+   "finance_monthly": "",
+   "text": "MINI 모델 구매 혜택. 리스료 최대 3개월 지원. 최대 3개월 간, 월 납입금 0원. / MINI 스마일 할부·스마일 리스: 계약기간 동안 중고차 가치(잔존가치) 보장, 만기 시 인수·반납·재금융 중 택1 / 적용 2026년 12월 31일까지 / 전 상품 취급 수수료 없음"
+  },
+  {
+   "brand_id": "bmw",
+   "category": "finance",
+   "name": "BMW Next Drive 프로모션",
+   "model": null,
+   "url": "https://www.bmwfs.co.kr/kr/promotion/detail?idx=2215",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "conf": "high",
+   "finance_company": "BMW파이낸셜서비스코리아",
+   "finance_product": "BMW 스마트 할부·스마트 리스 Next Drive",
+   "finance_rate": "할부금융 이자율 연 0~9.49%(고정금리)",
+   "finance_term": "",
+   "finance_down": "",
+   "finance_monthly": "",
+   "text": "BMW Next Drive. 단순한 세대교체를 넘어, 업그레이드된 혜택의 새로운 기준으로. / BMW 스마트 할부·스마트 리스: 계약기간 동안 중고차 가치(잔존가치) 보장, 만기 시 인수·반납·재금융 중 택1 / 적용 2026년 12월 31일까지 / 전 상품 취급 수수료 없음"
+  },
+  {
+   "brand_id": "bmw",
+   "category": "finance",
+   "name": "BMW 재구매 프로모션",
+   "model": null,
+   "url": "https://www.bmwfs.co.kr/kr/promotion/detail?idx=1858",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "conf": "high",
+   "finance_company": "BMW파이낸셜서비스코리아",
+   "finance_product": "BMW파이낸셜 재구매 프로모션",
+   "finance_rate": "할부금융 이자율 연 0~9.49%(고정금리), 금융리스 연 5.99~8.99%(고정금리)",
+   "finance_term": "",
+   "finance_down": "",
+   "finance_monthly": "",
+   "text": "재구매 프로모션. 최대 150만원 상당의 특별 혜택 제공. / 할부금융 이자율(연) 0~9.49% / 금융리스 이자율 연 5.99~8.99%(고정금리)/ 적용 2026년 12월 31일까지 / 전 상품 취급 수수료 없음"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+# url: https://www.volkswagen.co.kr/ko/promotion_news/ongoing-promotion.html
+# captured: 2026-12-05T12:00:00
+# method: Playwright(headless) innerText, 메뉴·푸터 제외
+---
+Volkswagen Promotion
+놓칠 수 없는 혜택을 만나보세요.
+2026.11.23 ~ 2026.12.31
+폭스바겐 서비스 겨울 캠페인
+올 겨울 가장 든든한 선물
+공식 서비스센터에서 꼼꼼한 안전점검과
+준비된 혜택까지 모두 받아가세요
+기간: 2026.11.23 ~ 2026.12.31
+자세히 보기
+Golf R Roadshow
+기다려온 Golf R을 가까이에서 만나보세요
+Golf R Roadshow 자세히 보기
+2026.02.02 ~
+Volkswagen. 
+Engineered for the people
+폭스바겐. 사람을 위한 차라는 이름 그대로
+브랜드 캠페인 확인하기
+The Touareg
+플래그십 SUV 투아렉
+- 60개월 무이자
+-  5년 / 15만 km 보증 연장
+- 자기부담금 지원 프로그램
+- Welcome Kit 제공
+- 바디 프로텍션
+- 파츠 프로텍션
+The Touareg 자세히 보기
+The Golf
+프리미엄 해치백
+- 첫 6개월간 월 납입금 7만원대
+-  5년 / 15만 km 보증 연장
+- 자기부담금 지원 프로그램
+- Welcome Kit 제공
+- 바디 프로텍션
+- 파츠 프로텍션
+Golf 자세히 보기

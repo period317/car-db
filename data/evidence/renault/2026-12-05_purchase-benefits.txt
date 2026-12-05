@@ -1,0 +1,13 @@
+# url: https://www.renault.co.kr/purchase-benefits.html
+# captured: 2026-12-05T11:25:00
+# method: Playwright(headless Chrome) innerText. 예전 /ko/buy/tm_purchasing.jsp 가 이 주소로 이동(2026-12 개편). 모델별 상세는 kor.renault.co.kr/hybrid-cars/<model>/services-and-finance.jsp
+---
+이달의 구매 혜택
+르노코리아의 이달의 특별 프로모션으로 다양한 차량을 매력적인 월 납입금과
+금융 혜택으로 만나보세요. 합리적인 가격과 특별 할인 혜택으로 원하는 차량을 더욱 부담없이 구매해 보세요.
+Grand Koleos
+혜택 자세히 보기
+Filante
+혜택 자세히 보기
+Arkana
+혜택 자세히 보기

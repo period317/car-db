@@ -1,0 +1,1233 @@
+
+ window.adobeDataLayer = window.adobeDataLayer || [];
+ let pagePropertiesTrackingObj = {};
+ let dynamicTrackingObj = {
+ event: 'aem page loaded',
+ page: {
+ pageInfo: {
+ pageID: '\/content\/bmw\/marketKR\/bmw_co_kr\/ko_KR\/discover\/bmw\u002Dbev\u002Dmembership',
+ version: 'acdl: 2025\u002D11\u002D06T02:20:36.424+01:00',
+ sysEnv: 'prod',
+ },
+ category: {
+ pageType: 'content\u002Dpage',
+ }
+ }
+ }
+ let trackingObj = Object.assign(pagePropertiesTrackingObj, dynamicTrackingObj);
+ adobeDataLayer.push(trackingObj);
+ Skip to main content
+ 모델
+ 구매하기
+ 전기차
+ 서비스
+ 브랜드
+ BMW 드라이빙 센터
+ 구매하기
+ 모델 & 내 차량 만들기
+ 모델
+ 내 차량 만들기
+ BMW 샵 온라인
+ BMW 익스클루시브 모델
+ BMW 금융 프로모션
+ BMW 공식 인증 중고차
+ BMW 트레이드인/재구매
+ 내 차 판매 문의
+ 희망 차량 등록 알림
+ 모델 & 내 차량 만들기
+ 모델
+ 내 차량 만들기
+ BMW 샵 온라인
+ BMW 익스클루시브 모델
+ BMW 금융 프로모션
+ BMW 공식 인증 중고차
+ BMW 트레이드인/재구매
+ 내 차 판매 문의
+ 희망 차량 등록 알림
+ 법인 판매 & 스페셜 세일즈
+ 스페셜 세일즈 (Special Sales) 프로그램
+ 법인 구매 프로그램
+ BMW 공식 딜러 위치
+ 시승 신청
+ 법인 판매 & 스페셜 세일즈
+ 스페셜 세일즈 (Special Sales) 프로그램
+ 법인 구매 프로그램
+ BMW 공식 딜러 위치
+ 시승 신청
+ 디지털 서비스 & 액세서리
+ BMW 커넥티드 드라이브 스토어
+ BMW 라이프스타일
+ BMW 오리지널 액세서리
+ BMW 오리지널 부품 & 오일
+ 디지털 서비스 & 액세서리
+ BMW 커넥티드 드라이브 스토어
+ BMW 라이프스타일
+ BMW 오리지널 액세서리
+ BMW 오리지널 부품 & 오일
+ 금융 서비스
+ BMW 금융 프로모션
+ BMW 월 납입금 계산기
+ BMW 파이낸셜 서비스
+ 금융 서비스
+ BMW 금융 프로모션
+ BMW 월 납입금 계산기
+ BMW 파이낸셜 서비스
+ 전기차
+ 모델
+ BMW 순수 전기 모델
+ BMW 플러그인 하이브리드 모델
+ 전기차의 장점
+ 전기차의 비용
+ BMW i 소울메이트
+ BMW BEV MEMBERSHIP
+ 모델
+ BMW 순수 전기 모델
+ BMW 플러그인 하이브리드 모델
+ 전기차의 장점
+ 전기차의 비용
+ BMW i 소울메이트
+ BMW BEV MEMBERSHIP
+ 차징 & 배터리
+ BMW 차징
+ BMW 차징 앱
+ 전기차의 주행 가능 거리
+ 배터리 제조사 안내
+ BMW HV Warn Call
+ 차징 & 배터리
+ BMW 차징
+ BMW 차징 앱
+ 전기차의 주행 가능 거리
+ 배터리 제조사 안내
+ BMW HV Warn Call
+ 서비스
+ 차량 서비스
+ BMW 서비스 패키지
+ BMW 워런티 플러스
+ BMW 서비스케어 플러스
+ 차량 서비스
+ BMW 서비스 패키지
+ BMW 워런티 플러스
+ BMW 서비스케어 플러스
+ 고객 서비스
+ BMW 서비스
+ BMW 프로액티브 케어
+ BMW 공식 사고차 서비스
+ BMW 서비스 캠페인
+ BMW 모빌리티 서비스
+ BMW 보증서 및 BSI 조회
+ BMW 리콜 대상 차량 조회
+ BMW 공식 서비스 센터
+ 고객 서비스
+ BMW 서비스
+ BMW 프로액티브 케어
+ BMW 공식 사고차 서비스
+ BMW 서비스 캠페인
+ BMW 모빌리티 서비스
+ BMW 보증서 및 BSI 조회
+ BMW 리콜 대상 차량 조회
+ BMW 공식 서비스 센터
+ 디지털 서비스 & 앱
+ BMW 밴티지
+ BMW 커넥티드 드라이브
+ 디지털 서비스 & 앱
+ BMW 밴티지
+ BMW 커넥티드 드라이브
+ 브랜드
+ 브랜드 & 기업
+ BMW M
+ BMW 익스클루시브 모델
+ BMW 인디비주얼
+ BMW 아트
+ 기업 소개
+ 인재 채용
+ 브랜드 & 기업
+ BMW M
+ BMW 익스클루시브 모델
+ BMW 인디비주얼
+ BMW 아트
+ 기업 소개
+ 인재 채용
+ 브랜드 경험
+ BMW M FEST
+ BMW M TRACK DAY
+ BMW 골프컵
+ BMW 레이디스 챔피언십
+ BMW 엑설런스 라운지
+ BMW 엑설런스 클럽
+ 프리즈 서울
+ 브랜드 경험
+ BMW M FEST
+ BMW M TRACK DAY
+ BMW 골프컵
+ BMW 레이디스 챔피언십
+ BMW 엑설런스 라운지
+ BMW 엑설런스 클럽
+ 프리즈 서울
+ 기술 & 혁신
+ BMW Heart of Joy
+ BMW iDrive
+ BMW Innovation
+ BMW 순수 전기 모델
+ BMW 콘셉트 스피드 탑
+ 기술 & 혁신
+ BMW Heart of Joy
+ BMW iDrive
+ BMW Innovation
+ BMW 순수 전기 모델
+ BMW 콘셉트 스피드 탑
+ Vision BMW ALPINA
+ Vision BMW ALPINA
+#mybmw-flyout-wrapper {
+ width: 100%;
+ display: flex;
+ flex-direction: column;
+ color: #262626;
+ margin-bottom: 60px;
+ font-family: bmwTypeNextWeb, BMWTypeNextPro, sans-serif;
+}
+#mybmw-flyout-wrapper h1 {
+ display: flex;
+ width: 100%;
+ font-size: 24px;
+ line-height: 32px;
+ margin-top: 0px;
+ margin-bottom: 0px;
+ font-weight: 300;
+}
+#mybmw-flyout-wrapper h2 {
+ margin-top: 32px;
+ margin-bottom: 16px;
+ font-size: 16px;
+ line-height: 24px;
+ margin-left: 0px;
+}
+#mybmw-flyout-wrapper #flyout-role-container {
+ margin-top: 8px;
+ font-size: 12px;
+ line-height: 20px;
+ display: none;
+}
+#mybmw-flyout-wrapper #flyout-role-container b {
+ font-weight: 800;
+}
+#mybmw-flyout-wrapper #flyout-role-container a {
+ text-decoration: underline;
+ font-size: 12px;
+ line-height: 20px;
+ color: #262626;
+ font-weight: 400;
+}
+#mybmw-flyout-wrapper #flyout-role-container a:hover {
+ text-decoration: underline;
+}
+#mybmw-flyout-wrapper #flyout-role-container a:focus-visible {
+ outline:none;
+ border-radius: 3px;
+ box-shadow:0 0 0px 0.125rem #fff, 0 0 0 .25rem #1c69d4;
+}
+#mybmw-flyout-wrapper #nav {
+ width: 100%;
+ display: flex;
+ justify-content: space-between;
+ align-items: flex-start;
+ flex-wrap: wrap;
+ margin-top: 40px;
+}
+#mybmw-flyout-wrapper ul {
+ overflow: visible;
+ display: flex;
+ flex-direction: column;
+ padding: 0;
+ margin: 0;
+ margin-top: 16px;
+}
+#mybmw-flyout-wrapper #nav h2 {
+ font-size: 10px;
+ line-height: 14px;
+ letter-spacing: 2px;
+ margin: 0px;
+ font-weight: 300;
+}
+#mybmw-flyout-wrapper li {
+ display: flex;
+ align-items: center;
+ width: fit-content;
+ cursor: pointer;
+ padding-left: 0px;
+ margin-left: 0px;
+}
+#mybmw-flyout-wrapper li .icon-wrapper {
+ cursor: auto;
+}
+#mybmw-flyout-wrapper #flyout-benefits {
+ margin: 0px;
+}
+#mybmw-flyout-wrapper #flyout-benefits li {
+ cursor: auto;
+ font-size: 14px !important;
+ line-height: 20px !important;
+}
+#mybmw-flyout-wrapper #flyout-benefits li div {
+ margin-right: 8px;
+}
+#mybmw-flyout-wrapper li a {
+ display: flex;
+ align-items: center;
+ text-decoration: none;
+ color: #262626;
+ width: 100%;
+ height: 100%;
+ margin-bottom: 0px;
+ font-weight: 700;
+ font-size: 14px !important;
+ line-height: 20px !important;
+}
+#mybmw-flyout-wrapper li a:focus-visible{
+ outline: none;
+ box-shadow: none !important;
+}
+#mybmw-flyout-wrapper li:has(a:focus-visible):not(#flyout-logout){
+ border-radius: 3px;
+ box-shadow:0 0 0px 0.125rem #fff, 0 0 0 .25rem #1c69d4;
+}
+#mybmw-flyout-wrapper li a:hover {
+ color: #1c69d4;
+ text-decoration: underline;
+}
+#mybmw-flyout-wrapper li:not(:last-of-type) {
+ margin-bottom: 12px;
+}
+#mybmw-flyout-wrapper li.with-arrow {
+ justify-content: space-between;
+}
+#mybmw-flyout-wrapper li.with-icon div {
+ width: 18px;
+ min-width: 18px;
+ height: 18px;
+ margin-right: 6px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+#mybmw-flyout-wrapper .arrow-wrapper {
+ display: none;
+}
+#mybmw-flyout-wrapper #flyout-logout-container {
+ margin-top: 40px;
+ padding-top: 16px;
+ border-top: 1px solid #e6e6e6;
+ align-self: flex-end;
+ overflow: visible;
+ width: 25%;
+}
+#mybmw-flyout-wrapper #flyout-logout-wrapper {
+ display: flex;
+}
+#mybmw-flyout-wrapper #flyout-logout-wrapper .icon-wrapper {
+ margin-right: 6px;
+}
+#mybmw-flyout-wrapper button#flyout-logout {
+ display: flex;
+ align-items: center;
+ background: none;
+ border: none;
+ padding: 0;
+ margin: 0;
+ font-family: inherit;
+ color: #262626;
+ font-weight: 700;
+ font-size: 14px !important;
+ line-height: 20px !important;
+ cursor: pointer;
+ text-align: left;
+ width: 100%;
+ height: 100%;
+}
+#mybmw-flyout-wrapper button#flyout-logout:hover {
+ color: #1c69d4;
+ text-decoration: underline;
+}
+#mybmw-flyout-wrapper button#flyout-logout:focus-visible {
+ outline: none;
+ box-shadow: none !important;
+}
+#mybmw-flyout-wrapper #flyout-logout-container:has(button:focus-visible) #flyout-logout-wrapper {
+ border-radius: 3px;
+ box-shadow: 0 0 0px 0.125rem #fff, 0 0 0 .25rem #1c69d4;
+}
+#mybmw-flyout-wrapper #flyout-first,
+#mybmw-flyout-wrapper #flyout-second,
+#mybmw-flyout-wrapper #flyout-third,
+#mybmw-flyout-wrapper #flyout-fourth,
+#mybmw-flyout-wrapper #flyout-logout-container {
+ overflow: visible;
+ width: 25%;
+}
+#mybmw-flyout-wrapper #button-wrapper {
+ display: flex;
+ margin-top: 24px;
+}
+#mybmw-flyout-wrapper button#flyout-login,
+#mybmw-flyout-wrapper button#flyout-register {
+ padding: 8px 24px;
+ font-size: 14px;
+ line-height: 24px;
+ font-weight: 700;
+ border: 1px solid #262626;
+ border-radius: 3px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ flex: none;
+ cursor: pointer;
+ user-select: none;
+ text-decoration: none;
+ background: transparent;
+}
+#mybmw-flyout-wrapper button#flyout-login {
+ background: #262626;
+ color: #ffffff;
+ margin-right: 24px;
+}
+#mybmw-flyout-wrapper button#flyout-login:hover {
+ background: transparent;
+ color: #262626;
+}
+#mybmw-flyout-wrapper button#flyout-register {
+ color: #262626;
+}
+#mybmw-flyout-wrapper button#flyout-register:hover {
+ background: #262626;
+ color: #ffffff;
+}
+#mybmw-flyout-wrapper #flyout-change-role-confirmation {
+ background: #DDE8F9;
+ width: 100%;
+ display: flex;
+ margin-top: 24px;
+ padding: 16px;
+ max-width: 1000px;
+}
+#mybmw-flyout-wrapper #flyout-change-role-left {
+ width: 24px;
+ margin-right: 16px;
+ min-width: 24px;
+ height: 100%;
+}
+#mybmw-flyout-wrapper #flyout-change-role-left-info-icon-mini {
+ display: none;
+}
+#mybmw-flyout-wrapper #flyout-change-role-right {
+ width: 100%;
+ height: 100%;
+ display: flex;
+ flex-direction: column;
+}
+#mybmw-flyout-wrapper #flyout-change-role-top {
+ width: 100%;
+ display: flex;
+ justify-content: space-between;
+}
+#mybmw-flyout-wrapper #flyout-change-role-top button#flyout-change-role-close-button-bmw {
+ width: 24px;
+ height: 24px;
+ background: transparent;
+ padding: 0;
+ margin: 0;
+}
+#mybmw-flyout-wrapper #flyout-change-role-top button#flyout-change-role-close-button-mini {
+ display: none;
+}
+#mybmw-flyout-wrapper #flyout-change-role-top-text {
+ width: 100%;
+ font-size: 16px;
+ line-height: 24px;
+ margin-bottom: 16px;
+}
+#mybmw-flyout-wrapper #flyout-change-role-bottom {
+ width: 100%;
+ display: flex;
+}
+#mybmw-flyout-wrapper #flyout-change-role-bottom button#flyout-change-role-continue-button,
+#mybmw-flyout-wrapper #flyout-change-role-bottom button#flyout-change-role-cancel-button {
+ margin-right: 16px;
+ padding: 8px 24px;
+ font-weight: 700;
+ font-size: 16px;
+ line-height: 24px;
+ border-radius: 3px;
+}
+#mybmw-flyout-wrapper #flyout-change-role-bottom button#flyout-change-role-continue-button {
+ background: #262626;
+ border: 2px solid transparent;
+}
+#mybmw-flyout-wrapper #flyout-change-role-bottom button#flyout-change-role-continue-button:hover {
+ background: transparent;
+ color: #262626;
+ border: 2px solid #262626;
+}
+#mybmw-flyout-wrapper #flyout-change-role-bottom button#flyout-change-role-cancel-button {
+ background: transparent;
+ color: #262626;
+ border: 2px solid #262626;
+}
+#mybmw-flyout-wrapper #flyout-change-role-bottom button#flyout-change-role-cancel-button:hover {
+ background: #262626;
+ color: #ffffff;
+ border: 2px solid transparent;
+}
+#b2b-register .register-arrow {
+ margin-left: 0.5rem;
+}
+@media (max-width: 1023px) {
+ #mybmw-flyout-wrapper #nav {
+ margin-top: 32px;
+ }
+ #mybmw-flyout-wrapper h1 {
+ font-size: 20px;
+ line-height: 28px;
+ margin-bottom: 0px;
+ }
+ #mybmw-flyout-wrapper h2 {
+ margin-top: 0px;
+ margin-bottom: 12px;
+ }
+ #mybmw-flyout-wrapper div#flyout-first ul,
+ #mybmw-flyout-wrapper div#flyout-second ul {
+ margin-top: 12px;
+ }
+ #mybmw-flyout-wrapper div#flyout-third ul,
+ #mybmw-flyout-wrapper div#flyout-fourth ul {
+ margin-top: 0px;
+ }
+ #mybmw-flyout-wrapper li:not(:last-of-type) {
+ margin-bottom: 8px;
+ }
+ #mybmw-flyout-wrapper div#flyout-third li,
+ #mybmw-flyout-wrapper div#flyout-fourth li {
+ height: 52px;
+ margin-bottom: 0px;
+ width: 100%;
+ }
+ #mybmw-flyout-wrapper li a {
+ font-size: 16px !important;
+ line-height: 24px !important;
+ }
+ #mybmw-flyout-wrapper div#flyout-fourth li#li-flyout-logout {
+ height: auto;
+ }
+ #mybmw-flyout-wrapper .arrow-wrapper {
+ display: block;
+ }
+ #mybmw-flyout-wrapper #flyout-first,
+ #mybmw-flyout-wrapper #flyout-second {
+ width: 50%;
+ }
+ #mybmw-flyout-wrapper #flyout-third {
+ width: 100%;
+ border-top: 1px solid #e6e6e6;
+ border-left: 0px;
+ padding-left: 0px;
+ margin-top: 32px;
+ }
+ #mybmw-flyout-wrapper #flyout-fourth {
+ width: 100%;
+ }
+ #mybmw-flyout-wrapper div#flyout-third h2,
+ #mybmw-flyout-wrapper div#flyout-fourth h2 {
+ margin-top: 32px;
+ }
+ #mybmw-flyout-wrapper li#li-flyout-logout {
+ margin-top: 32px;
+ padding-top: 12px;
+ align-self: flex-start;
+ width: 100%;
+ }
+ #mybmw-flyout-wrapper button#flyout-login,
+ #mybmw-flyout-wrapper button#flyout-register {
+ width: 50%;
+ }
+}
+@media (max-width: 599px) {
+ #mybmw-flyout-wrapper div#flyout-second h2 {
+ margin-top: 32px;
+ }
+ #mybmw-flyout-wrapper #flyout-first,
+ #mybmw-flyout-wrapper #flyout-second {
+ width: 100%;
+ }
+ #mybmw-flyout-wrapper #button-wrapper {
+ flex-direction: column;
+ }
+ #mybmw-flyout-wrapper button#flyout-login,
+ #mybmw-flyout-wrapper button#flyout-register {
+ width: 100%;
+ }
+ #mybmw-flyout-wrapper button#flyout-login {
+ margin-right: 0px;
+ margin-bottom: 12px;
+ }
+ #mybmw-flyout-wrapper #flyout-change-role-bottom {
+ flex-direction: column;
+ }
+ #mybmw-flyout-wrapper #flyout-change-role-bottom button#flyout-change-role-continue-button,
+ #mybmw-flyout-wrapper #flyout-change-role-bottom button#flyout-change-role-cancel-button {
+ margin-right: 0;
+ width: 100%;
+ }
+ #mybmw-flyout-wrapper #flyout-change-role-bottom button#flyout-change-role-continue-button {
+ margin-bottom: 16px;
+ }
+}
+#mybmw-flyout-wrapper #b2b-register-wrapper {
+ display: flex;
+ align-items: center;
+ width: fit-content;
+ cursor: pointer;
+ margin-top: 17px;
+ margin-bottom: 12px;
+}
+#mybmw-flyout-wrapper #b2b-register {
+ display: flex;
+ align-items: center;
+ text-decoration: none;
+ color: #262626;
+ font-weight: 700;
+ font-size: 14px !important;
+ line-height: 20px !important;
+ width: 100%;
+ height: 100%;
+}
+#mybmw-flyout-wrapper #b2b-register:focus-visible {
+ outline: none;
+ box-shadow: none !important;
+}
+#mybmw-flyout-wrapper #b2b-register-wrapper:has(a:focus-visible) {
+ border-radius: 3px;
+ box-shadow: 0 0 0px 0.125rem #fff, 0 0 0 .25rem #1c69d4;
+}
+#mybmw-flyout-wrapper #b2b-register:hover {
+ color: #1c69d4;
+ text-decoration: underline;
+}
+@keyframes zoomInOut{0%,100%,5%,95%{transform:translate(50px,50px) scale(0)}20%,80%{transform:translate(10px,10px) scale(.8)}}@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+ 새로운 AI 어시스턴트.
+ 맞춤형 답변을 통한 즉각적인 도움을 지금 바로 경험해 보세요.
+ BMW AI 어시스턴트.
+ 무엇을 도와드릴까요?
+ BMW AI 어시스턴트
+ 고객 센터
+ 현재 웹사이트를 완전히 사용할 수 없습니다.
+ 당사의 쿠키 사용에 대해 사용자의 승인을 관리하는 도구가 일시적으로 오프라인 상태입니다. 따라서, 쿠키 사용에 대한 동의를 필요로 하는 일부 기능이 누락될 수 있습니다.
+ BMW BEV MEMBERSHIP.
+ 전기차로 먼저 만나는 MY NEXT BMW.
+ BMW 전기차 더 알아보기
+ BMW 밴티지
+ 소개
+ 소개
+ 모델 라인업
+ 멤버십 예약 가이드
+ 멤버십 이용 가이드
+ 자주 묻는 질문
+ BMW BEV MEMBERSHIP
+ 전기차 체험 프로그램의 새로운 기준.
+당신의 드라이빙에 새로운 가능성을 더해보세요.
+한순간의 체험을 넘어선 7일의 경험으로
+드라이빙의 미래가 당신의 일상이 됩니다.
+오직 BMW에서만 가능한 
+BMW BEV MEMBERSHIP과 함께
+프리미엄 전기차 라이프스타일을 직접 경험해 보세요.
+ Back to Navigation
+ BMW BEV MEMBERSHIP 소개.
+ BMW BEV MEMBERSHIP은 BMW 전기차를 보다 깊이 있게 경험할 수 있는 장기 시승 프로그램 입니다. 단순한 시승을 넘어, 일주일 동안 내차처럼 운행하며 BMW 전기차의 성능과 기술을 직접 경험할 수 있습니다. 새로운 전기차 라이프를 누리며, 나에게 꼭 맞는 전기차를 스마트하게 탐색해보세요.
+ 오직 BMW BEV MEMBERSHIP에서만 누릴 수 있는 경험.
+(window.BOOMR_mq=window.BOOMR_mq||[]).push(["addVar",{"rua.upush":"false","rua.cpush":"false","rua.upre":"false","rua.cpre":"false","rua.uprl":"false","rua.cprl":"false","rua.cprf":"false","rua.trans":"","rua.cook":"false","rua.ims":"false","rua.ufprl":"false","rua.cfprl":"false","rua.isuxp":"false","rua.texp":"norulematch","rua.ceh":"false","rua.ueh":"false","rua.ieh.st":"0"}]);
+ !function(a){var e="https://s.go-mpulse.net/boomerang/",t="addEventListener";if("False"=="True")a.BOOMR_config=a.BOOMR_config||{},a.BOOMR_config.PageParams=a.BOOMR_config.PageParams||{},a.BOOMR_config.PageParams.pci=!0,e="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="U9Q7S-CL67G-PZX2P-YKCFN-KJNSH",function(){function n(e){a.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!a.BOOMR||!a.BOOMR.version&&!a.BOOMR.snippetExecuted){a.BOOMR=a.BOOMR||{},a.BOOMR.snippetExecuted=!0;var i,_,o,r=document.createElement("iframe");if(a[t])a[t]("load",n,!1);else if(a.attachEvent)a.attachEvent("onload",n);r.src="javascript:void(0)",r.title="",r.role="presentation",(r.frameElement||r).style.cssText="width:0;height:0;border:0;display:none;",o=document.getElementsByTagName("script")[0],o.parentNode.insertBefore(r,o);try{_=r.contentWindow.document}catch(O){i=document.domain,r.src="javascript:var d=document.open();d.domain='"+i+"';void(0);",_=r.contentWindow.document}_.open()._l=function(){var a=this.createElement("script");if(i)this.domain=i;a.id="boomr-if-as",a.src=e+"U9Q7S-CL67G-PZX2P-YKCFN-KJNSH",BOOMR_lstart=(new Date).getTime(),this.body.appendChild(a)},_.write("<bo"+'dy onload="document._l();">'),_.close()}}(),"".length>0)if(a&&"performance"in a&&a.performance&&"function"==typeof a.performance.setResourceTimingBufferSize)a.performance.setResourceTimingBufferSize();!function(){if(BOOMR=a.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var e=""=="true"?1:0,t="",n="o3otqw6l7putw2ytopsq-f-3cefc8f63-clientnsv4-s.akamaihd.net",i="false"=="true"?2:1,_={"ak.v":"41","ak.cp":"414612","ak.ai":parseInt("1227338",10),"ak.ol":"0","ak.cr":1,"ak.ipv":4,"ak.proto":"h2","ak.rid":"ac2dfed","ak.r":51245,"ak.a2":e,"ak.m":"dsca","ak.n":"essl","ak.cport":54225,"ak.gh":"203.251.233.12","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"","ak.t":"1796436965","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==GRkX4E4pqbUTc/DC2CqmBbPPyccIi5c6io+4hm4uEFPwp7HvisuBmeMImr+k4orvXdNlIpgfcrIf/A2JNbOq80Q3/nmOTF9QxKPAxbhjksSbp7fvPS4zQm617qHet/tat3oQ/WVq2SC7j/byQPB3Fd0+31K1wt2O+OMkfAIHemMJxszFLgdNVWLSRodBMftsCzMg9gika3O/A0MpAQKz/FNtAnQ3bUMLu8yF3aYJuSZ1qSfWKzRqY4eGYEMO9uthxnAXQXdT1U2+mVNuoawq5LdXlY6OC0iamVs1VmTcygYHAGtb/L8K6/tv9gSnJH2mVVHPBfgZ2DwQwgaumaBav+cJq9TAyPsFIKMu4pd+X5+an2jv+x5me+UNs9I/V0tOQAQp34uQVy5c4+kawJrNw55aRIgHeImlXu9TsSfrhLc=","ak.pv":"179","ak.dpoabenc":"","ak.tf":i};if(""!==t)_["ak.ruds"]=t;var o={i:!1,av:function(e){var t="http.initiator";if(e&&(!e[t]||"spa_hard"===e[t]))_["ak.feo"]=void 0!==a.aFeoApplied?1:0,BOOMR.addVar(_)},rv:function(){var a=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(a)}};BOOMR.plugins.AK={akVars:_,akDNSPreFetchDomain:n,init:function(){if(!o.i){var a=BOOMR.subscribe;a("before_beacon",o.av,null,null),a("onbeacon",o.rv,null,null),o.i=!0}return this},is_complete:function(){return!0}}}}()}(window);table {
+ border-collapse: collapse;
+ width: 100.0%;
+}
+th, td {
+ padding: 15.0px;
+}
+tr {
+ border-bottom: 1.0px solid rgb(221,221,221);
+}
+01. BMW 고객만이 누릴 수 있는 전기차 주행의 진정한 즐거움02. BMW 전기차의 성능과 차징 인프라를 직접 경험할 수 있는 기회03. 나의 라이프 스타일에 맞는 전기차를 탐색할 수 있는 스마트한 방법
+ 혜택 안내.
+ - BMW BEV 1주일 시승 기회 제공
+- 신차 구매 고객에게 제공하는 혜택으로, 타인 양도 불가
+- 운전자 나이 기준 : 만 26세 이상
+- 충전비 무료, 통행료 무료, 보험료 무료 (본인부담금 최대 100만원)
+ 시승 모델 라인업.
+ Tab 1 (4)
+ BMW i5 eDrive40
+ 모델 정보
+ 시승 안내
+ 세련된 디자인
+ 넉넉한 실내 공간과 첨단 디지털 기술의 프리미엄한 여유
+ 강력한 퍼포먼스의 순수 전기 세단
+ 편안하면서도 다이내믹한 주행감 
+ BMW i4 eDrive40 그란 쿠페
+ 모델 정보
+ 시승 안내
+ 스포티한 디자인
+ 새로운 프론트와 리어 디자인 
+ 새로운 스티어링 휠 디자인과 앰비언트 라이트의 현대적인 분위기
+ 다이내믹한 주행감
+ BMW iX xDrive45 M 스포츠
+ 모델 정보
+ 시승 안내
+ 강렬한 라인의 모던한 익스테리어 디자인
+ 눈길을 사로잡는 프론트 디자인
+ 넉넉한 공간과 혁신적인 디지털 기술
+ 긴 주행가능거리의 편리함
+ BMW iX2 eDrive20
+ 모델 정보
+ 시승 안내
+ 우아하고 강렬한 쿠페 실루엣
+ 시선을 사로잡는 모던한 디자인
+ 넉넉한 공간과 혁신적인 디지털 기술
+ 긴 주행가능거리의 편리함
+ *본 웹사이트에 기재된 내용, 이미지 및 영상은 국내 판매 사양 및 실제 차량과 다를 수 있습니다.
+ Back to Navigation
+ BMW BEV MEMBERSHIP 예약 가이드.
+ STEP 1 
+ STEP 2 
+ STEP 3 
+ STEP 4 
+ STEP 5 
+ STEP 6 
+ STEP 7 
+ STEP 1. 
+ BMW BEV MEMBERSHIP은 밴티지 앱을 통해 예약하실 수 있습니다. 밴티지 앱 가입 후, BMW BEV MEMBERSHIP 배너를 눌러주세요.
+[BMW 밴티지 회원 가입 방법]
+Step 1: 앱 다운로드 후 BMW ID 가입 진행
+Step 2: 가입한 메일 주소로 BMW 밴티지 ‘계정 활성화’ 메일 수신
+Step 3: 수신 메일 내 활성화 버튼 클릭
+Step 4: BMW 밴티지에서 BMW ID로 로그인
+Step 5: 이용약관 동의
+Step 6: 휴대폰 본인인증
+Step 7: 회원 가입 완료
+ BMW 밴티지 가입하기
+ @media screen and (min-width: 1024px) {#container-ff0e57df3e{--container-spacing-left: 1; }} @media screen and (min-width: 1280px) {#container-ff0e57df3e{--container-spacing-left: 1; }}
+ STEP 2.
+ 이용권 보유 여부를 확인하고 시승 예약하기를 눌러주세요.
+ @media screen and (min-width: 1024px) {#container-11d5de8f78{--container-spacing-left: 1; }} @media screen and (min-width: 1280px) {#container-11d5de8f78{--container-spacing-left: 1; }}
+ STEP 3.
+ 시승 신청 및 서비스 이용 약관 동의해 주세요.
+ @media screen and (min-width: 1024px) {#container-4706db9dc7{--container-spacing-left: 1; }} @media screen and (min-width: 1280px) {#container-4706db9dc7{--container-spacing-left: 1; }}
+ STEP 4. 
+ 보유하신 운전면허증을 등록해 주세요.
+ @media screen and (min-width: 1024px) {#container-5b0f115163{--container-spacing-left: 1; }} @media screen and (min-width: 1280px) {#container-5b0f115163{--container-spacing-left: 1; }}
+ STEP 5.
+ 원하는 시승 모델과 전시장을 선택 후, 시승 시작 날짜와 시간을 눌러주세요.
+[예약 가능일]
+월요일 ~ 금요일 (공휴일 제외)
+﻿10시, 11시, 14시, 15시, 16시 예약 가능
+(12시~ 14시 사이 픽업 불가)
+ @media screen and (min-width: 1024px) {#container-1e28897bb4{--container-spacing-left: 1; }} @media screen and (min-width: 1280px) {#container-1e28897bb4{--container-spacing-left: 1; }}
+ STEP 6.
+ 예약 신청을 눌러 시승 예약을 완료해주세요.
+ @media screen and (min-width: 1024px) {#container-eca1e26bd5{--container-spacing-left: 1; }} @media screen and (min-width: 1280px) {#container-eca1e26bd5{--container-spacing-left: 1; }}
+ STEP 7.
+ 시승 예약이 완료되면 예약 확정 메시지를 발송해드립니다.
+ @media screen and (min-width: 1024px) {#container-19562be5da{--container-spacing-left: 1; }} @media screen and (min-width: 1280px) {#container-19562be5da{--container-spacing-left: 1; }}
+ Back to Navigation
+ BMW BEV MEMBERSHIP 이용 가이드.
+ 차량 픽업
+개인 차량 보관 및 주차가 불가능합니다. 차량 픽업을 위해 방문 시 대중교통을 이용해 주시기 바랍니다.
+전시장 내방 및 담당자의 프로그램 안내 후 차량 픽업이 가능합니다.
+﻿차량 픽업은 정해진 시간에 진행되므로, 원활한 운영을 위해 반드시 시간에 맞춰 도착해 주시기 바랍니다.
+차량 픽업 및 운행은 예약 시간 10분 전부터 가능합니다. 너무 이른 도착 시 대기하셔야 할 수도 있으므로, 적절한 시간에 맞춰 방문해 주시기 바랍니다.
+이용 시간으로부터 30분이 경과될 경우, 예약은 자동 취소되며 시승 이용권은 소멸합니다.
+전시장 내방 없이 임의로 차량을 픽업하여 운행할 경우, 노쇼로 판단하여 차량을 즉시 회수합니다.
+ 충전 안내
+시승 기간 동안 충전 요금을 지원해 드립니다.
+BMW 차징 제휴 충전소에서는 운전석에 제공된 충전카드로 무료 충전이 가능합니다.
+비제휴 충전소 충전 시 비용은 고객 부담입니다.
+제휴 충전소 리스트 보기 >
+BMW 차징 앱을 통해 이용 가능한 충전소를 확인하실 수 있습니다.
+BMW 차징 앱 다운로드 >
+ 시승 중 문의 안내
+시승 중 차량 및 서비스 관련 문의 사항은 BMW 커뮤니케이션 센터로 연락 바랍니다.
+전화: 080-700-8000  (평일 09:00-18:00, 주말 및 공휴일 휴무), 이메일: BMW@bmw.co.kr
+차량 장애 및 사고 발생 시 BMW 커뮤니케이션 센터로 연락 바라며, 밴티지 앱 내 스마트키 화면에서도 전화 연결이 가능합니다.
+ 차량 반납
+﻿차량 반납은 정해진 시간에 진행되므로, 원활한 운영을 위해 반드시 시간에 맞춰 도착해 주시기 바랍니다.
+차량 픽업 전시장 내 반납장소에 차량을 주차하신 후, 스마트키 내 ‘반납하기’ 버튼을 누르면 차량 반납이 완료됩니다.
+차량 반납 완료 후, 전시장 내방하여 반납 여부를 알려주시기 바랍니다.
+지정된 반납 시간 이외에 무단으로 차량 반납 시 이로 인해 발생되는 범칙금, 사고 발생 비용 및 패널티가 부과될 수 있습니다.
+ 이용 약관
+자세한 이용 약관은 밴티지 앱의 BMW BEV MEMBERSHIP 예약 페이지 내 이용 약관을 확인하시길 바라며, 미숙지로 인해 발생한 불이익에 대해서는 BMW 코리아에서 책임지지 않습니다.
+고객의 부주의로 인해 발생한 불이익에 대해서는 BMW 코리아에서 책임지지 않습니다.
+본 프로그램은 BMW 코리아의 사정으로 예고 없이 변경 혹은 중단될 수 있음을 안내드립니다.
+ Back to Navigation
+ 자주 묻는 질문. 
+ BMW BEV MEMBERSHIP에 대해 자주 묻는 질문을 확인해 보세요.  
+ 더 알아보기
+ Back to Navigation
+ BMW와의 스마트한 연결로 더욱 간편한 일상의 주행. 
+ My BMW 앱 더 알아보기
+ #container-5a34fa13da{--container-text-align: center; } @media screen and (min-width: 768px) {#container-5a34fa13da{--container-text-align: center; }}
+ #container-881f356951{--container-text-align: center; }
+ 콘택트
+ 고객 센터
+ 자주 묻는 질문(FAQ)
+ BMW 공식 딜러 위치
+ BMW 그룹
+ 기업소개
+ 인재채용
+ BMW 드라이빙 센터
+ BMW 모토라드 코리아 
+ BMW 코리아 미래재단
+ BMW 트레이닝 아카데미
+ BMW 파이낸셜 서비스 
+ MINI 코리아
+ 사업자등록정보
+ 사업자등록번호 : 211-86-08983
+ 통신판매업신고번호 : 2014-서울중구-0829
+ 대표이사 : 한상윤
+ 주소 : 서울특별시 중구 퇴계로 100
+ 대표전화 : 080-700-8000
+ 이메일 : bmw@bmw.co.kr
+ 사업자등록정보확인
+ 어시스턴트 & 서비스
+ BMW 드라이버 가이드
+ BMW 커넥티드 드라이브
+ My BMW 앱 
+ 구매하기
+ 내 차량 만들기
+ 시승 신청
+ BMW 공식 인증 중고차 찾기 
+ BMW 샵 온라인
+ BMW 월 납입금 계산기
+ BMW 커넥티드 드라이브 스토어
+ 법률 약관 정보
+ 개인(위치)정보 처리방침
+ 개인(위치)정보 처리방침 개정 안내 
+ 영상정보처리기기 운영·관리 방침
+ 외부감사인 변경선임 공고
+ BMW 리콜 대상 차량 조회 
+ BMW 밴티지 앱 이용 약관 
+ BMW 서비스케어 플러스 이용약관 
+ BMW 워런티 플러스 이용약관 
+ BMW 커넥티드 드라이브 이용약관
+ BMW 커넥티드 드라이브 이용약관 개정 안내 
+ 자동차 교환 환불 중재 규정 안내
+ 모델
+ BMW X 시리즈
+ BMW 8시리즈 
+ BMW 7시리즈
+ BMW 5시리즈
+ BMW 4시리즈
+ BMW 3시리즈
+ BMW 2시리즈
+ BMW 1시리즈
+ BMW M 시리즈
+ BMW 순수 전기
+ 전기차
+ 전기차의 비용
+ 전기차의 장점
+ 전기차의 주행가능거리
+ 차징
+ 차징 앱
+ 플러그인 하이브리드
+ Copyright © BMW AG 2026
+ 법적고지
+ 고객 센터
+ 쿠키 정책
+_satellite["_runScript1"](function(event, target, Promise) {
+/*processingWrapper legacy version used in certain TPT*/
+window.processingWrapper = window.processingWrapper || { 
+ overwrite: true,
+ register : function (processingId, callback) {
+ window.p15r.push({
+ action: 'register',
+ processingId : processingId,
+ callback : callback,
+ })
+ }, 
+ execute : function (processingId, procParams) {
+ window.p15r.push({
+ action: 'execute',
+ processingId : processingId,
+ params: procParams,
+ })
+ }
+}
+/*Main epaas promise that request a function to be executed when the consentcontroller fired the event "consentcontroller.api.initialized".
+The function resolve the promise.
+*/
+var ePaasPromise = new Promise(function(resolve,reject){
+ var isEpaasPromiseAlreadyResolved = false;
+ ((window.consentcontroller && window.consentcontroller.api) || window).addEventListener('consentcontroller.api.initialized', function(){
+ isEpaasPromiseAlreadyResolved = true;
+ console.log('epaas promise is resolved');
+ (window.p15r = window.p15r || []).push({
+ action: 'register',
+ processingId : 'Consentcontroller', 
+ callback: function(){ 
+ resolve(true);
+ console.log('p15r promise is resolved');
+ }
+ }, {
+ action: 'execute',
+ processingId : 'Consentcontroller'
+ });
+ })
+ setTimeout(function(){
+ if(!isEpaasPromiseAlreadyResolved){
+ reject();
+ } 
+ }, 5000); // this timeout is to make sure the if epaaS is not loaded within 5 seconds, then reject the promise(can be changed)
+})
+ePaasPromise.catch(function(err){ // consentcontroller issue
+ console.log('epaas promise is rejected')
+ return false;
+})
+return ePaasPromise
+});_satellite["_runScript2"](function(event, target, Promise) {
+try {
+ _satellite.logger.info('ASYNC: Forcing evaluation of adobe.optIn')
+ if(_satellite.getVar('isAdobeAnalyticsAllowed') == 'true'){
+ adobe.optIn.approve(adobe.OptInCategories.ANALYTICS,true);
+ adobe.optIn.approve(adobe.OptInCategories.ECID,true);
+ }
+ if(_satellite.getVar('isTargetAllowed') == 'true'){
+ adobe.optIn.approve(adobe.OptInCategories.TARGET,true);
+ }
+ if(_satellite.getVar('isAAMAllowed') == 'true'){
+ adobe.optIn.approve(adobe.OptInCategories.AAM,true);
+ }
+ adobe.optIn.complete();
+} catch (e) {
+ var errorOrigin = {
+ from: "AA",
+ type: "rule",
+ name: "HT - All - All Pages - Custom Script - p15r check"
+ }
+ _satellite.logger.error(e, errorOrigin);
+}
+});_satellite["_runScript3"](function(event, target, Promise) {
+try {
+ //DEEP Merge Code Start
+ function isMergeableObject(val) {
+ var nonNullObject = val && typeof val === 'object'
+ return nonNullObject
+ && Object.prototype.toString.call(val) !== '[object RegExp]'
+ && Object.prototype.toString.call(val) !== '[object Date]'
+ }
+ function emptyTarget(val) {
+ return Array.isArray(val) ? [] : {}
+ }
+ function cloneIfNecessary(value, optionsArgument) {
+ var clone = optionsArgument && optionsArgument.clone === true
+ return (clone && isMergeableObject(value)) ? deepmerge(emptyTarget(value), value, optionsArgument) : value
+ }
+ function defaultArrayMerge(target, source, optionsArgument) {
+ var destination = target.slice()
+ source.forEach(function(e, i) {
+ if (typeof destination[i] === 'undefined') {
+ destination[i] = cloneIfNecessary(e, optionsArgument)
+ } else if (isMergeableObject(e)) {
+ destination[i] = deepmerge(target[i], e, optionsArgument)
+ } else if (target.indexOf(e) === -1) {
+ destination.push(cloneIfNecessary(e, optionsArgument))
+ }
+ })
+ return destination
+ }
+ function mergeObject(target, source, optionsArgument) {
+ var destination = {}
+ if (isMergeableObject(target)) {
+ Object.keys(target).forEach(function (key) {
+ destination[key] = cloneIfNecessary(target[key], optionsArgument)
+ })
+ }
+ Object.keys(source).forEach(function (key) {
+ if (!isMergeableObject(source[key]) || !target[key]) {
+ destination[key] = cloneIfNecessary(source[key], optionsArgument)
+ } else {
+ destination[key] = deepmerge(target[key], source[key], optionsArgument)
+ }
+ })
+ return destination
+ }
+ function deepmerge(target, source, optionsArgument) {
+ var array = Array.isArray(source);
+ var options = optionsArgument || { arrayMerge: defaultArrayMerge }
+ var arrayMerge = options.arrayMerge || defaultArrayMerge
+ if (array) {
+ return Array.isArray(target) ? arrayMerge(target, source, optionsArgument) : cloneIfNecessary(source, optionsArgument)
+ } else {
+ return mergeObject(target, source, optionsArgument)
+ }
+ }
+ //DEEP Merge Code Ends
+ window.addEventListener('message', function (e) {
+ if(e && e.data && typeof e.data == "string" && e.data.indexOf('tracking-localform') > -1){
+ _satellite.logger.log("Localform: message received");
+ try {
+ //Avoid JS error
+ if (e.data.charAt(0) == "{") {
+ var dlParam = e.data;
+ dlParam = JSON.parse(e.data) || {};
+ if (dlParam && dlParam.methodName && dlParam.methodName == "tracking-localform") {
+ dlParam = dlParam.args[1];
+ var oldDL = _satellite.getVar('finalDataLayer');
+ var newDL = dlParam;
+ dlParam = deepmerge(oldDL,newDL);
+ dlParam['component'] = JSON.parse(JSON.stringify(newDL['component']));
+ dlParam['event'] = JSON.parse(JSON.stringify(newDL['event']));
+ _satellite.track('localform', {
+ 'webDL': dlParam
+ });
+ }
+ }
+ } catch (err) {
+ var errorOrigin = {
+ from: "AA",
+ type: "PLR",
+ name: "localform2.0 eventlistener"
+ }
+ _satellite.logger.error(e, errorOrigin);
+ }
+ }
+ });
+} catch (e) {
+ var errorOrigin = {
+ from: "AA",
+ type: "PLR",
+ name: "localform2.0 eventlistener"
+ }
+ _satellite.logger.error(e, errorOrigin);
+}
+});_satellite["_runScript4"](function(event, target, Promise) {
+try {
+ // Listener for TRON Custom Events
+ window.addEventListener('TRON: generic event listener', function(e) {
+ _satellite.logger.log("TRON PV listener");
+ var _eventName = Array.isArray(e.detail.event) ? e.detail.event[0].eventInfo.eventName : e.detail.event.eventInfo.eventName
+ _satellite.logger.log("DEBUG:","LISTENER:GENERIC","eventName:"+_eventName,"eventEffect:"+e.detail.event.eventInfo.effect,"Type:"+e.detail.type);
+ // if (_eventName == 'page view') {
+ // delete e.detail.custom; // to delete the custom object from object
+ // var dlParam = e.detail;
+ // // direct call set to trigger tron pageview rule
+ // _satellite.track('tron_pageview', {
+ // 'webDL': dlParam
+ // });
+ // } else {
+ // delete e.detail.custom; // to delete the custom object from object
+ // var dlParam = e.detail;
+ // // direct call set to trigger tron event rule
+ // _satellite.track('tron_event', {
+ // 'webDL': dlParam
+ // });
+ // }
+ delete e.detail.custom; // to delete the custom object from object
+ var ceddlObj = e.detail;
+ var dlParam = Object.fromEntries(
+ Object.entries(ceddlObj).flatMap(([key, value]) => {
+ if (key === 'event') {
+ var eventObj = Array.isArray(ceddlObj.event) ? ceddlObj.event[0] : ceddlObj.event;
+ var isPageView = Array.isArray(ceddlObj.event)
+ ? ceddlObj.event.some(e => e?.eventInfo?.eventName === "page view")
+ : ceddlObj.event?.eventInfo?.eventName === "page view";
+ var eventName = isPageView ? "tron page view" : "tron event";
+ return [
+ ['event', eventName],
+ ['eventInfo', {
+ category: eventObj?.eventInfo?.category || eventObj?.category,
+ attributes: eventObj?.eventInfo?.attributes || eventObj?.attributes,
+ version: ceddlObj.version,
+ }]
+ ];
+ } else {
+ return [[key, value]];
+ }
+ })
+ );
+ window.adobeDataLayer.push(dlParam);
+ });
+ //Capture the events sent by iframe
+ window.addEventListener('message', function(e) {
+ //_satellite.logger.log(e, "TRON POST MESSAGE LISTENER INTERCEPTED");
+ if (e.data && typeof e.data == 'string' && e.data.indexOf('TRON:') > -1) {
+ if (e.origin.indexOf(window.location.host) < 0) {
+ //_satellite.logger.log("TRON POST MESSAGE LISTENER");
+ //_satellite.logger.log('TRON POST MESSAGE', e.data.origin);
+ var eventCaptured = JSON.parse(e.data).detail;
+ if(!(Array.isArray(eventCaptured.event))){
+ var x = (Object.assign({}, ...eventCaptured));
+ if(x.event.indexOf('tron') > -1){
+ eventCaptured = Object.assign({}, ...eventCaptured);
+ }
+ }
+ //var _eventName = (Array.isArray(eventCaptured.event)) ? eventCaptured.event[0].eventInfo.eventName : (eventCaptured.event) ? eventCaptured.event.eventInfo.eventName : eventCaptured.eventInfo.eventName;
+ //var _eventEffect = (Array.isArray(eventCaptured.event)) ? eventCaptured.event[0].eventInfo.effect : (eventCaptured.event) ? eventCaptured.event.eventInfo.effect : eventCaptured.eventInfo.effect;
+ var _eventInfo;
+ if (Array.isArray(eventCaptured.event)) {
+ _eventInfo = eventCaptured.event[0].eventInfo;
+ } else if (eventCaptured.event && typeof eventCaptured.event === 'object') {
+ _eventInfo = eventCaptured.event.eventInfo;
+ } else {
+ _eventInfo = eventCaptured.eventInfo;
+ }
+ var _eventName = _eventInfo && _eventInfo.eventName;
+ var _eventEffect = _eventInfo && _eventInfo.effect;
+ _satellite.logger.log("DEBUG:","LISTENER:POSTMESSAGE","eventName:"+_eventName,"eventEffect:"+_eventEffect);
+ // Delete keys which are available in page datalayer
+ delete eventCaptured.custom;
+ delete eventCaptured.cart;
+ delete eventCaptured.transaction;
+ delete eventCaptured.dealer;
+ delete eventCaptured.user;
+ delete eventCaptured.page;
+ delete eventCaptured.product;
+ //Datalayer from parent page 
+ var oldDL = _satellite.getVar('webDL') || {};
+ //Datalayer from tron which is in iframe
+ var newDL = eventCaptured;
+ var dlParam = Object.assign(oldDL, newDL);
+ //ignore tron events because they need to be updated to ACDl
+ if(!dlParam.eventInfo.version.includes('tron_v')) {
+ if (_eventName != "page view") {
+ // direct call set to trigger tron event rule
+ _satellite.track('tron_event', {
+ 'webDL': dlParam
+ });
+ } else if (_eventName == 'page view') {
+ // direct call set to trigger tron pageview rule
+ _satellite.track('tron_pageview', {
+ 'webDL': dlParam
+ });
+ }
+ }
+ }
+ }
+ });
+} catch (e) {
+ var errorOrigin = {
+ from: "AA",
+ type: "PLR",
+ name: "TRON: Event listener"
+ }
+ _satellite.logger.error(e, errorOrigin);
+}
+});_satellite["_runScript5"](function(event, target, Promise) {
+try {
+ var currentRuleName = event.$rule.name;
+ var privacyManager = _satellite.getVar('KIT-helpers').privacyManager;
+ var cache = _satellite.getVar('KIT-helpers').cache;
+ var smartPreviousValueManager = _satellite.getVar('smartPreviousValueManager');
+ var ENUM_USER_CONSENT = {
+ "GIVEN": "GIVEN",
+ "REVOKED": "REVOKED",
+ "UNKNOWN": "UNKNOWN"
+ };
+ var handleSplitConsentMarkets = function() {
+ var consentMap = _satellite.getVar('consentMap');
+ //Register for Adobe Analytics consent change
+ privacyManager.registerOnConsentChange(consentMap.AdobeAnalytics, function(consent) {
+ if (consent === ENUM_USER_CONSENT.GIVEN) {
+ _satellite.logger.log('Approving the consent for-' + consentMap.AdobeAnalytics);
+ adobe.optIn.approve(adobe.OptInCategories.ECID);
+ adobe.optIn.approve(adobe.OptInCategories.ANALYTICS);
+ smartPreviousValueManager.saveDeferredObject();
+ } else if (consent === ENUM_USER_CONSENT.REVOKED) {
+ _satellite.logger.log('Revoking the consent for-' + consentMap.AdobeAnalytics);
+ cache.set('analyticsConsentRejected', 'true');
+ //moved to AA custome code plugin in registerPostTrackCallback function 
+ //adobe.optIn.deny(adobe.OptInCategories.ECID);
+ //adobe.optIn.deny(adobe.OptInCategories.ANALYTICS);
+ }
+ });
+ //Register for Adobe Target consent change
+ privacyManager.registerOnConsentChange(consentMap.Target, function(consent) {
+ if (consent === ENUM_USER_CONSENT.GIVEN) {
+ _satellite.logger.log('Approving the consent for-' + consentMap.Target);
+ adobe.optIn.approve(adobe.OptInCategories.TARGET);
+ } else if (consent === ENUM_USER_CONSENT.REVOKED) {
+ _satellite.logger.log('Revoking the consent for-' + consentMap.Target);
+ adobe.optIn.deny(adobe.OptInCategories.TARGET);
+ }
+ });
+ //Register for AAM consent change
+ privacyManager.registerOnConsentChange(consentMap.AAM, function(consent) {
+ if (consent === ENUM_USER_CONSENT.GIVEN) {
+ _satellite.logger.log('Approving the consent for-' + consentMap.AAM);
+ adobe.optIn.approve(adobe.OptInCategories.AAM);
+ } else if (consent === ENUM_USER_CONSENT.REVOKED) {
+ _satellite.logger.log('Revoking the consent for-' + consentMap.AAM);
+ adobe.optIn.deny(adobe.OptInCategories.AAM);
+ }
+ });
+ //nothing needs to be done for TPTs on split consent markets as re-triggerring is handled by p15r
+ }
+ var handleNonSplitConsentMarkets = function() {
+ var CATEGORY_ENUM = {
+ 'ANALYTICS': 'advertising'
+ };
+ privacyManager.registerOnConsentChange(function(consent, category) {
+ if (category === CATEGORY_ENUM.ANALYTICS && (consent === ENUM_USER_CONSENT.GIVEN)) {
+ _satellite.logger.log('Approving the consent for- ECID, AA and AT');
+ adobe.optIn.approve(adobe.OptInCategories.ECID, true);
+ adobe.optIn.approve(adobe.OptInCategories.ANALYTICS, true);
+ adobe.optIn.approve(adobe.OptInCategories.TARGET, true);
+ _satellite.logger.log('Approving the consent for- AAM');
+ adobe.optIn.approve(adobe.OptInCategories.AAM, true)
+ adobe.optIn.complete();
+ smartPreviousValueManager.saveDeferredObject();
+ _satellite.getVar('Trigger-AnalyticsConsentChangeEvent')();
+ _satellite.getVar('Trigger-pageLoadTPT')(currentRuleName);
+ } else if (category === CATEGORY_ENUM.ANALYTICS && (consent === ENUM_USER_CONSENT.REVOKED)) {
+ _satellite.logger.log('Revoking the consent for- ECID, AA and AT');
+ adobe.optIn.deny(adobe.OptInCategories.ECID, true);
+ adobe.optIn.deny(adobe.OptInCategories.ANALYTICS, true);
+ adobe.optIn.deny(adobe.OptInCategories.TARGET, true);
+ _satellite.logger.log('Revoking the consent for- AAM');
+ adobe.optIn.deny(adobe.OptInCategories.AAM, true)
+ adobe.optIn.complete();
+ _satellite.getVar('clearCookies')();
+ }
+ });
+ }
+ if (privacyManager.type === privacyManager.ENUM_TYPE.EPAAS_SPLIT)
+ handleSplitConsentMarkets();
+ else if (privacyManager.type === privacyManager.ENUM_TYPE.EPAAS_NON_SPLIT)
+ handleNonSplitConsentMarkets();
+} catch (e) {
+ var errorOrigin = {
+ from: "AA",
+ type: "PLR",
+ name: currentRuleName
+ }
+ _satellite.logger.error(e, errorOrigin);
+}
+});_satellite["_runScript6"](function(event, target, Promise) {
+try{
+ window.addEventListener('dispatch_event',function(e){
+ _satellite.track('dcs');
+ });
+ window.addEventListener('dispatch_pageload',function(e){
+ _satellite.track('dcs_pv');
+ });
+}catch (e) {
+ var errorOrigin = {
+ from: "AA",
+ type: "DCR",
+ name: event.$rule.name
+ }
+ _satellite.logger.error(e, errorOrigin);
+}
+});_satellite["_runScript7"](function(event, target, Promise) {
+try{window.performance&&window.performance.mark("ACDL:stageX connector called");let e=adobeDataLayer.extEvntData.new([event.fullState,{eventInfo:event.message.eventInfo}]);const t=e.DL;t.assign("eventInfo.eventTrigger","pageview"),t.assign("eventInfo.extEvntID",e.ID),t.mergeDeep({page:{pageInfo:{author:"aem page template",destinationURL:window.location.href,referringURL:document.referrer,variant:"real page",version:t.get("page.pageInfo.version")},attributes:{pageTitle:document.title,timeStamp:Date.now()}}}),t.mergeDeep({event:"pageview",eventInfo:{cause:"automatic",eventAction:"page load",eventName:"page view",eventPoints:0,timeStamp:Date.now(),type:"success",category:{primaryCategory:"stageX aem page",subCategory1:"",subCategory2:""},attributes:{requestedURL:""}}}),t.assign("eventInfo.version","aem_"+t.get("page.pageInfo.version")),_satellite.track("DLP",t)}catch(e){console.error("ACDL error : ",e,event.$rule.name)}
+});_satellite["_runScript8"](function(event, target, Promise) {
+try{var snapshotDL=_satellite.getVar("snapshotDL"),pa_att_template=snapshotDL.get("page.attributes.template"),subCategory01=snapshotDL.get("page.category.subCategory01");function callForm(){var t=document.getElementsByClassName("before-success"),e=$(t).is(":visible"),a=subCategory01||"";"TDA"!==a&&"RFC"!==a&&"RFS"!==a&&"RFI"!==a&&"RFA"!==a&&"CR"!==a||!e?setTimeout((function(){callForm()}),3e3):window.onload=function(){setTimeout((function(){_satellite.logger.log("**Rule Triggering from TMS**"),_satellite.track("temp_form_start")}),3e3)}}("requests"==pa_att_template||pa_att_template.indexOf("rfc")>-1||pa_att_template.indexOf("tda")>-1||pa_att_template.indexOf("rfs")>-1||pa_att_template.indexOf("rfi")>-1)&&callForm()}catch(t){var errorOrigin={from:"AA",type:"Rule",name:"PLR - All - AEM - AA - Trigger Central Forms"};_satellite.logger.error(t,errorOrigin)}
+});_satellite["_runScript9"](function(event, target, Promise) {
+(window.p15r=window.p15r||[]).push({processingId:"QualtricsSurveys",action:"execute",params:{brand:_satellite.getVar("topLevelDomain").indexOf("mini")>-1?"mini":"bmw",env:"production"==_satellite.buildInfo.environment?"prod":"dev",args:{bmw:{dev:["ZN_9TwFsJNzn50QNmK"],prod:["ZN_dpwBgGEBjqHU2ua"]}}}});
+});_satellite["_runScript10"](function(event, target, Promise) {
+const dl=event.detail,fixes={"page.pageInfo.pageID":({rawAEMdatalayer:e})=>e.pages[0].pageInstanceId},contextData={rawAEMdatalayer:window.dataLayer,som:dl};event.$rule.appliedFixes=adobeDataLayer.extEvntData.doFixes(fixes,contextData),dl.push("eventInfo.state",event.$rule);
+});_satellite["_runScript11"](function(event, target, Promise) {
+try{const t=event.detail;let n=s.marketingCloudVisitorID;const e="erpAVj*ED9aTVMs%";var CryptoJS=CryptoJS||function(t,n){var e={},i=e.lib={},r=function(){},s=i.Base={extend:function(t){r.prototype=this;var n=new r;return t&&n.mixIn(t),n.hasOwnProperty("init")||(n.init=function(){n.$super.init.apply(this,arguments)}),n.init.prototype=n,n.$super=this,n},create:function(){var t=this.extend();return t.init.apply(t,arguments),t},init:function(){},mixIn:function(t){for(var n in t)t.hasOwnProperty(n)&&(this[n]=t[n]);t.hasOwnProperty("toString")&&(this.toString=t.toString)},clone:function(){return this.init.prototype.extend(this)}},o=i.WordArray=s.extend({init:function(t,e){t=this.words=t||[],this.sigBytes=e!=n?e:4*t.length},toString:function(t){return(t||c).stringify(this)},concat:function(t){var n=this.words,e=t.words,i=this.sigBytes;if(t=t.sigBytes,this.clamp(),i%4)for(var r=0;r<t;r++)n[i+r>>>2]|=(e[r>>>2]>>>24-r%4*8&255)<<24-(i+r)%4*8;else if(65535<e.length)for(r=0;r<t;r+=4)n[i+r>>>2]=e[r>>>2];else n.push.apply(n,e);return this.sigBytes+=t,this},clamp:function(){var n=this.words,e=this.sigBytes;n[e>>>2]&=4294967295<<32-e%4*8,n.length=t.ceil(e/4)},clone:function(){var t=s.clone.call(this);return t.words=this.words.slice(0),t},random:function(n){for(var e=[],i=0;i<n;i+=4)e.push(4294967296*t.random()|0);return new o.init(e,n)}}),a=e.enc={},c=a.Hex={stringify:function(t){var n=t.words;t=t.sigBytes;for(var e=[],i=0;i<t;i++){var r=n[i>>>2]>>>24-i%4*8&255;e.push((r>>>4).toString(16)),e.push((15&r).toString(16))}return e.join("")},parse:function(t){for(var n=t.length,e=[],i=0;i<n;i+=2)e[i>>>3]|=parseInt(t.substr(i,2),16)<<24-i%8*4;return new o.init(e,n/2)}},h=a.Latin1={stringify:function(t){var n=t.words;t=t.sigBytes;for(var e=[],i=0;i<t;i++)e.push(String.fromCharCode(n[i>>>2]>>>24-i%4*8&255));return e.join("")},parse:function(t){for(var n=t.length,e=[],i=0;i<n;i++)e[i>>>2]|=(255&t.charCodeAt(i))<<24-i%4*8;return new o.init(e,n)}},f=a.Utf8={stringify:function(t){try{return decodeURIComponent(escape(h.stringify(t)))}catch(t){throw Error("Malformed UTF-8 data")}},parse:function(t){return h.parse(unescape(encodeURIComponent(t)))}},u=i.BufferedBlockAlgorithm=s.extend({reset:function(){this._data=new o.init,this._nDataBytes=0},_append:function(t){"string"==typeof t&&(t=f.parse(t)),this._data.concat(t),this._nDataBytes+=t.sigBytes},_process:function(n){var e=this._data,i=e.words,r=e.sigBytes,s=this.blockSize,a=r/(4*s);if(n=(a=n?t.ceil(a):t.max((0|a)-this._minBufferSize,0))*s,r=t.min(4*n,r),n){for(var c=0;c<n;c+=s)this._doProcessBlock(i,c);c=i.splice(0,n),e.sigBytes-=r}return new o.init(c,r)},clone:function(){var t=s.clone.call(this);return t._data=this._data.clone(),t},_minBufferSize:0});i.Hasher=u.extend({cfg:s.extend(),init:function(t){this.cfg=this.cfg.extend(t),this.reset()},reset:function(){u.reset.call(this),this._doReset()},update:function(t){return this._append(t),this._process(),this},finalize:function(t){return t&&this._append(t),this._doFinalize()},blockSize:16,_createHelper:function(t){return function(n,e){return new t.init(e).finalize(n)}},_createHmacHelper:function(t){return function(n,e){return new l.HMAC.init(t,e).finalize(n)}}});var l=e.algo={};return e}(Math);!function(t){for(var n=CryptoJS,e=(r=n.lib).WordArray,i=r.Hasher,r=n.algo,s=[],o=[],a=function(t){return 4294967296*(t-(0|t))|0},c=2,h=0;64>h;){var f;t:{f=c;for(var u=t.sqrt(f),l=2;l<=u;l++)if(!(f%l)){f=!1;break t}f=!0}f&&(8>h&&(s[h]=a(t.pow(c,.5))),o[h]=a(t.pow(c,1/3)),h++),c++}var p=[];r=r.SHA256=i.extend({_doReset:function(){this._hash=new e.init(s.slice(0))},_doProcessBlock:function(t,n){for(var e=this._hash.words,i=e[0],r=e[1],s=e[2],a=e[3],c=e[4],h=e[5],f=e[6],u=e[7],l=0;64>l;l++){if(16>l)p[l]=0|t[n+l];else{var d=p[l-15],g=p[l-2];p[l]=((d<<25|d>>>7)^(d<<14|d>>>18)^d>>>3)+p[l-7]+((g<<15|g>>>17)^(g<<13|g>>>19)^g>>>10)+p[l-16]}d=u+((c<<26|c>>>6)^(c<<21|c>>>11)^(c<<7|c>>>25))+(c&h^~c&f)+o[l]+p[l],g=((i<<30|i>>>2)^(i<<19|i>>>13)^(i<<10|i>>>22))+(i&r^i&s^r&s),u=f,f=h,h=c,c=a+d|0,a=s,s=r,r=i,i=d+g|0}e[0]=e[0]+i|0,e[1]=e[1]+r|0,e[2]=e[2]+s|0,e[3]=e[3]+a|0,e[4]=e[4]+c|0,e[5]=e[5]+h|0,e[6]=e[6]+f|0,e[7]=e[7]+u|0},_doFinalize:function(){var n=this._data,e=n.words,i=8*this._nDataBytes,r=8*n.sigBytes;return e[r>>>5]|=128<<24-r%32,e[14+(r+64>>>9<<4)]=t.floor(i/4294967296),e[15+(r+64>>>9<<4)]=i,n.sigBytes=4*e.length,this._process(),this._hash},clone:function(){var t=i.clone.call(this);return t._hash=this._hash.clone(),t}});n.SHA256=i._createHelper(r),n.HmacSHA256=i._createHmacHelper(r)}(Math);var algo=e+n,hash=CryptoJS.SHA256(algo),base=btoa(hash);t.assign("page.pageInfo.visitorInfo.hashedID",base),t.push("eventInfo.state",event.$rule)}catch(t){_satellite.logger.error(event.$rule.name,t)}
+});

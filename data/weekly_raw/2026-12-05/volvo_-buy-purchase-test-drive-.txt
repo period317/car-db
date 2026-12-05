@@ -1,0 +1,151 @@
+# url: https://www.volvocar.co.kr/buy/purchase/test-drive/
+# captured: 2026-12-05T02:18:05.286Z
+# method: Playwright(headless Chrome) document.body.innerText
+# status: http 200 final https://www.volvocar.co.kr/buy/purchase/test-drive/
+---
+모델
+Shop
+My Volvo
+Electrification
+About us
+
+모델
+Shop
+My Volvo
+Electrification
+About us
+
+볼보 패밀리 재구매 프로그램 안내
+
+팝업 열기
+TEST DRIVE
+
+볼보 전 모델 시승을 통해
+스웨디시 프리미엄을 경험해 보세요.
+
+시승 완료자 리워드
+
+본 페이지를 통해 시승 신청, 전시장에서 시승을 완료하신 고객께
+커피 쿠폰(투썸플레이스 카페라떼 R)을 드립니다.
+* 경품 운영 사정에 따라 동일 금액대의 타 브랜드 커피 쿠폰으로 변경되었습니다.
+
+시승신청 참여 방법
+1
+온라인
+시승 신청서 작성
+2
+담당 영업사원 배정
+MMS 수신
+3
+상담 및
+시승 일정 확인
+4
+전시장 방문 및
+시승 완료
+시승 모델
+시승을 원하시는 모델을 선택해 보세요.
+ELECTRIC
+ES90
+EX90
+EX30
+SUV
+XC90
+XC60
+XC40
+SEDAN
+S90
+CROSS COUNTRY
+V60
+신청 전시장
+신청자 정보
+개인정보 수집 및 이용 동의
+시승 신청
+
+볼보에서 제공하는 다양한 프로그램에 참여하고, 더 많은 소식을 받고 싶다면 지금 Hej Volvo App을 다운로드 받으세요
+
+Hej Volvo app 다운로드 받기
+더욱 새로워진 MY25 TMAP 인포테인먼트 살펴보기
+
+TMAP 2.0
+
+차세대 지능형 교통 시스템(C-ITS)과 3D Landmark
+텍스처 렌더링을 도입해 보다 고도화되고 정교화된
+실시간 주행 정보를 제공합니다.
+
+TMAP Store
+
+TMAP Store에 등록된 앱을 다운받고 설치하여
+태블릿 PC와 같이 뉴스, 오디오북, 증권 주식 정보 등
+다양한 앱을 사용할 수 있습니다.
+
+웹 브라우저(VIVALDI)
+
+노르웨이에서 개발된 웹 브라우저 Vivaldi를 통해,
+차량 내에서 즉시 원하는 정보를 검색하거나
+웹사이트에 접속해 콘텐츠를 이용할 수 있습니다.
+
+OTA(Over The Air) 업데이트
+
+서비스 센터에 방문하지 않고
+운영 소프트웨어부터 TMAP 인포테인먼트 서비스까지
+항상 실시간으로 업데이트를 받을 수 있습니다.
+
+NUGU 데일리 브리핑
+
+날씨 정보와 오늘의 일정 등의 정보를
+데일리 브리핑을 통해서 제공받을 수 있습니다.
+더욱 지능화된 개인화 서비스를 경험해 보세요.
+
+NUGU 음성 명령
+
+음성 AI ‘아리아’를 통해 기본 음성 명령 이외에도
+자유롭게 음성 명령어를 설정하여
+시스템의 다양한 기능을 작동시킬 수 있습니다.
+
+ICP(In Car Payment) 충전소 결제
+
+TMAP을 통해 ICP 결제가 가능한 전기차 충전소를
+추천 받아 충전기를 예약하고 충전을 진행,
+차 안에서 신용카드로 결제할 수 있습니다.
+
+ICP(In Car Payment) 주유소 결제
+
+TMAP을 통해 주변의 ICP 결제가 가능한 제휴 주유소를
+추천 받아 주유량을 설정하고, 사전 결제 예약 후
+주유를 완료하면 차 안에서 결제를 진행할 수 있습니다.
+최신 정보를 확인하세요.
+뉴스레터 구독하기
+구독
+Help & Support
+서비스 센터 안내
+서비스 바이 볼보
+지원
+Contact us
+Contact Us
+전시장 찾기
+시승 신청
+Volvo Cars App
+자세히 알아보기
+앱 스토어
+구글 플레이
+소셜링크
+Facebook
+Instagram
+YouTube
+쿠키
+법적고지사항
+개인정보처리방침
+위치정보사업 및 위치기반 이용약관
+Korea
+For Life.
+Copyright © 2026 Volvo Car Corporation (또는 계열사 또는 라이센스 제공자)
+Change Location
+Americas
+Asia / Pacific
+Europe
+Middle East / Africa
+Special Sales
+Volvo Cars International
+당사는 콘텐츠 및 광고를 개인화하고 소셜 미디어 기능을 제공하며 트래픽을 분석해 당사 웹사이트에서 최상의 경험을 제공하기 위해 쿠키를 사용합니다. 이 쿠키에는 타깃 미디어 쿠키 및 고급 분석 쿠키가 포함됩니다. 자세한 정보는 쿠키 페이지의 정보 공지를 참조하십시오. 동의하기를 클릭하면 쿠키 사용에 동의하게 됩니다. 사용하는 쿠키의 유형을 변경하려면 "쿠키 설정"을 클릭하십시오.
+동의하기
+쿠키 설정

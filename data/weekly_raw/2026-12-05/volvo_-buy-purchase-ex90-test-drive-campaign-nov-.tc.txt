@@ -1,0 +1,841 @@
+
+<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KZZNQG5"
+height="0" width="0" style="display:none;visibility:hidden" ></iframe>
+ 메뉴
+ 모델
+ Shop
+ My Volvo
+ Electrification
+ About us
+ 구매하기
+ 모델
+ Shop
+ My Volvo
+ Electrification
+ About us
+ Electric
+ 3 모델
+ Plug-in hybrids
+ 3 모델
+ Mild hybrids
+ 5 모델
+ 나만의 볼보 디자인하기
+ 전기차
+ 패밀리카
+ 플러그인 하이브리드 자동차
+ SUVs
+ 왜건
+ 세단
+ SUV
+ EX90
+ 소비자 판매가격 KRW 106,200,000
+ EX30
+ 세제 혜택 후 판매가격 (*보조금 미포함) KRW 39,910,000
+ Sedan
+ ES90
+ 세제혜택 후 판매 가격(*보조금 미포함) KRW 72,940,000
+ SUV
+ XC90
+ 소비자 판매가격 KRW 116,200,000
+ XC60
+ 소비자 판매가격 KRW 91,200,000**
+ Sedan
+ S90
+ 소비자 판매가격 KRW 91,400,000
+ SUV
+ XC90
+ 소비자 판매가격 KRW 88,200,000
+ XC60
+ 소비자 판매가격 KRW 65,700,000**
+ XC40
+ 소비자 판매가격 KRW 52,300,000**
+ Sedan
+ S90
+ 소비자 판매가격 KRW 65,300,000
+ Cross Country
+ V60 Cross Country
+ 소비자 판매가격 KRW 64,500,000
+ 시승 신청
+ 나만의 볼보 디자인하기 
+ 볼보 Selekt 인증 중고차 
+ 제휴 다이렉트 자동차 보험 
+ Family Cars 
+ City Cars 
+ 전시장 찾기
+ Volvo Accessories 
+ 볼보 라이프스타일 숍 
+ 라이프스타일 컬렉션 (영문) 
+ 브로슈어 다운로드
+ 자세히 보기
+ 서비스 바이 볼보
+ 서비스 센터 안내 
+ 볼보 보증 연장 프로그램 
+ 서비스 센터 예약 
+ 볼보 사고수리 서비스 
+ 지원
+ Contact Us 
+ 타이어 에너지 효율 등급 
+ 리콜 정보 및 대상차량 조회 
+ 부품 가격 조회 
+ 볼보 오리지널 타이어 
+ 주요부품 장착 및 탈거 방법 
+ 스마트폰 연결 
+ 볼보 카스 앱
+ 자세히 보기
+ 자동차 충전
+ 순수 전기차
+ 플러그 인 하이브리드 
+ 전기화 허브
+ 자세히 보기
+ 지속가능성
+ 세이프티
+ 뉴스 및 스토리
+ 전문 테크니션 양성 프로그램
+ 채용
+ 투자자 정보(영문) 
+ 기술 교육 및 정비 자료 
+ 뉴스레터 신청 
+ 7인승 차량 
+ 우리의 이야기
+ 자세히 보기
+(() => {
+ // ── 상태 ──────────────────────────────────────────────
+ const stack = [];
+ // ── 요소 참조 ─────────────────────────────────────────
+ const hamCon = document.querySelector('.ham-con.new');
+ if (!hamCon) return;
+ const wrap = hamCon.querySelector('.wrap');
+ const homeEl = wrap?.querySelector('.home');
+ const backBtn = hamCon.querySelector('.back');
+ const labelEl = hamCon.querySelector('.txt-cg');
+ const logoEl = hamCon.querySelector('.logo');
+ // depth-1 패널들
+ const depth1Panels = {
+ '모델': wrap?.querySelector('.depth.model'),
+ 'Shop': wrap?.querySelector('.depth.shop'),
+ 'My Volvo': wrap?.querySelector('.depth.myVolvo'),
+ 'Electrification': wrap?.querySelector('.depth.electrification'),
+ 'About us': wrap?.querySelector('.depth.aboutUs'),
+ };
+ // model depth-1 카드 리스트
+ const modelDepth1El = wrap?.querySelector('.depth.model .type_list.depth_1');
+ // model depth-2 패널들
+ const modelDepth2Els = {
+ 'Electric': wrap?.querySelector('.depth.model .type_list.models.electric'),
+ 'Plug-in hybrids': wrap?.querySelector('.depth.model .type_list.models.plug-in-hybrids'),
+ 'Mild hybrids': wrap?.querySelector('.depth.model .type_list.models.mild-hybrids'),
+ };
+ // .menu-btn data-rel → depth1Panels 키 매핑
+ const dataRelToKey = {
+ 'model': '모델',
+ 'shop': 'Shop',
+ 'myVolvo': 'My Volvo',
+ 'electrification': 'Electrification',
+ 'aboutUs': 'About us',
+ };
+ // ── 유틸 ──────────────────────────────────────────────
+ function hide(el) { if (el) el.style.display = 'none'; }
+ function show(el) { if (el) el.style.display = ''; }
+ function setLabel(txt, isHome = false) {
+ if (labelEl) {
+ labelEl.textContent = txt;
+ labelEl.style.display = isHome ? 'none' : 'flex';
+ }
+ if (logoEl) {
+ logoEl.style.display = isHome ? 'flex' : 'none';
+ }
+ }
+ function updateBack() {
+ if (!backBtn) return;
+ if (stack.length === 0) {
+ backBtn.style.opacity = '0';
+ backBtn.style.visibility = 'hidden';
+ } else {
+ backBtn.style.opacity = '1';
+ backBtn.style.visibility = 'visible';
+ }
+ }
+ function openHamCon() { hamCon.classList.add('on'); }
+ function closeHamCon() { hamCon.classList.remove('on'); showHome(); }
+ // ── 화면 전환 헬퍼 ────────────────────────────────────
+ function showHome() {
+ Object.values(depth1Panels).forEach(p => hide(p));
+ Object.values(modelDepth2Els).forEach(p => hide(p));
+ hide(modelDepth1El);
+ show(homeEl);
+ stack.length = 0;
+ setLabel('구매하기', true);
+ updateBack();
+ }
+ function showDepth1(key) {
+ hide(homeEl);
+ Object.values(depth1Panels).forEach(p => hide(p));
+ Object.values(modelDepth2Els).forEach(p => hide(p));
+ hide(modelDepth1El);
+ const panel = depth1Panels[key];
+ if (!panel) return;
+ if (key === '모델') {
+ show(panel);
+ show(modelDepth1El);
+ } else {
+ show(panel);
+ }
+ stack.length = 0;
+ stack.push({ key, label: key });
+ setLabel(key);
+ updateBack();
+ }
+ function showDepth2(modelKey) {
+ hide(modelDepth1El);
+ Object.values(modelDepth2Els).forEach(p => hide(p));
+ const panel = modelDepth2Els[modelKey];
+ if (!panel) return;
+ show(panel);
+ stack.push({ key: modelKey, label: modelKey });
+ setLabel(modelKey);
+ updateBack();
+ }
+ // ── 초기 상태 ─────────────────────────────────────────
+ function init() {
+ Object.values(depth1Panels).forEach(p => hide(p));
+ Object.values(modelDepth2Els).forEach(p => hide(p));
+ hide(modelDepth1El);
+ showHome();
+ }
+ // ── 이벤트 바인딩 ─────────────────────────────────────
+ // 뒤로가기
+ backBtn?.addEventListener('click', () => {
+ if (stack.length === 0) return;
+ stack.pop();
+ if (stack.length === 0) {
+ showHome();
+ } else {
+ const prev = stack[stack.length - 1];
+ Object.values(modelDepth2Els).forEach(p => hide(p));
+ show(modelDepth1El);
+ setLabel(prev.label);
+ updateBack();
+ }
+ });
+ // ham-con 내부 home 링크
+ homeEl?.querySelectorAll('a').forEach(a => {
+ a.addEventListener('click', e => {
+ e.preventDefault();
+ const span = a.querySelector('span');
+ const key = span ? span.textContent.trim() : a.textContent.trim();
+ if (depth1Panels[key]) showDepth1(key);
+ });
+ });
+ // model depth_1 카드 → depth_2
+ const depth1ModelCards = modelDepth1El ? modelDepth1El.querySelectorAll('.model') : [];
+ const depth2Keys = Object.keys(modelDepth2Els);
+ depth1ModelCards.forEach((card, i) => {
+ card.style.cursor = 'pointer';
+ card.addEventListener('click', () => {
+ const key = depth2Keys[i];
+ if (key) showDepth2(key);
+ });
+ });
+ // 헤더 햄버거 버튼
+ const hamBtn = document.querySelector('button.ham[data-rel="ham-con"]');
+ if (hamBtn) {
+ hamBtn.addEventListener('click', () => {
+ openHamCon();
+ showHome();
+ });
+ }
+ // 헤더 .menu-btn 버튼
+ document.querySelectorAll('.menu-btn button[data-rel]').forEach(btn => {
+ btn.addEventListener('click', () => {
+ const key = dataRelToKey[btn.getAttribute('data-rel')];
+ if (!key) return;
+ openHamCon();
+ showDepth1(key);
+ });
+ });
+ // 닫기 버튼
+ document.querySelectorAll('.ham-close-btn').forEach(btn => {
+ btn.addEventListener('click', closeHamCon);
+ });
+ // ── 초기화 ────────────────────────────────────────────
+ if (document.readyState === 'loading') {
+ document.addEventListener('DOMContentLoaded', init);
+ } else {
+ init();
+ }
+})();
+ gtag('consent', 'update', {
+ analytics_storage: 'granted',
+ ad_storage: 'granted'
+ });
+ gtag('event', 'ex90-test-drive_started', {
+ 'send_to': 'G-EMZGDM6GKP',
+ 'eventValue': 'load',
+ 'nonInteraction': true
+ });
+ Volvo EX90
+ 시승 신청 캠페인
+ Volvo 역사상 가장 안전한 자동차, Volvo EX90
+ 시승 신청하기
+ EX90 모델 정보
+ 이벤트 안내
+ 시승 완료 고객 혜택
+ 온라인 사전 시승 신청 후,
+ 전시장 방문을 통해 현장 시승을 완료한 고객에게 혜택을 드립니다.
+ [스타벅스] 든든한 아침 식사
+ 모바일 쿠폰
+ 계약 완료 고객 혜택 (EX90 한정)
+ Volvo EX90을 계약까지 완료하신 고객 대상으로
+ 헬리녹스 체어원 (re) 2개를 출고 시 함께 증정해드립니다. 
+ 헬리녹스 체어원 (re) 2개
+ * 선착순 제공, 조기 소진 시 종료
+ * 본 온라인 시승 캠페인을 통해 참여한 고객 한정으로 시승 및 출고 상품이 제공됩니다.
+ * 동일 캠페인 내 중복 참여 시 추가 혜택 제공은 불가합니다.
+ * 계약 상품은 출고 시 제공되며, 출고 차량 EX90 1대 당 2개가 제공됩니다. (이벤트가 적용되는 출고 기한은 내년 상반기 2027/3/31로 한정될 수 있습니다.)
+ 시승 신청 기간
+ 2026.11.02(월) ~ 2026.12.11(금)
+ 현장 시승 기간
+ 2026.11.02(월) ~ 2026.12.31(목)
+ 시승 신청 방법
+ 1
+ 온라인시승 신청서 작성
+ 2
+ 담당 영업사원 배정 MMS 수신
+ 3
+ 상담 및시승 일정 확인
+ 4
+ 전시장 방문 및 차량 시승
+ 시승 모델
+ 시승을 원하시는 모델을 선택해 보세요.
+ XC60
+ 시승을 원하시는 모델을 선택해 보세요.
+ p.model_desc { font-size:16px; font-weight:400; color:#141414; margin-bottom:60px; line-height:1.5; padding-left:10px; text-indent:-10px;}
+ @media screen and (max-width: 600px) {
+ p.model_desc {text-align:center;}
+ }
+ 전기차
+ ELECTRIC
+ ES90
+ EX90
+ EX30
+ 마일드/플러그인 하이브리드
+ SUV
+ XC90
+ XC60
+ XC40
+ SEDAN
+ S90
+ CROSS COUNTRY
+ V60
+ 신청 전시장
+ 시승을 원하시는 전시장을 선택해 보세요.
+ 볼보 강남 신사 전시장
+ 시승을 원하시는 전시장을 선택해 보세요.
+ 전체
+ 서울
+ 경기도
+ 충청도
+ 강원도
+ 경상도
+ 전북
+ 전남광주 
+ 인천
+ 대전
+ 대구
+ 부산
+ 울산
+ 제주도
+ 검색
+ 내주변 전시장 찾기
+ 신청자 정보
+ 신청자 정보를 입력해 주세요.
+ 홍길동 | 010-1234-1234
+ 신청자 정보를 입력해 주세요.
+ 이름
+ 휴대 전화번호
+ 선택해 주세요
+ 010
+ 011
+ 016
+ 017
+ 018
+ 019
+ -
+ -
+ 이메일
+ @
+ 직접 입력
+ naver.com
+ hanmail.net
+ daum.net
+ gmail.com
+ nate.com
+ hotmail.com
+ yahoo.co.kr
+ outlook.com
+ 성별
+ 남
+ 여
+ 생년월일
+ 년1999199819971996199519941993199219911990198919881987198619851984198319821981198019791978197719761975197419731972197119701969196819671966196519641963196219611960195919581957195619551954195319521951
+ 월123456789101112
+ 일12345678910111213141516171819202122232425262728293031
+ 구매 의향
+ 3개월 이내
+ 9개월 이내
+ 12개월 이내
+ 현재 보유 차종
+ 국산차
+ 수입차
+ 해당 없음
+ 본 시승 신청 안내는 MMS를 통해 진행되며, 마케팅 활용에 동의하지 않을 시 시승신청에 제한이 있을 수 있습니다.
+ 시승 신청 완료 시 해당 전시장의 지정 담당자 정보가 MMS로 고객님께 안내됩니다.
+ 신청 완료한 전시장의 지정 담당자가 고객님께 연락드릴 예정이며, 21시 이후 시승 신청은 다음날 연락 드립니다.
+ 다음
+ 개인정보 수집 및 이용 동의
+ 개인 정보 수집 및 동의를 위한 확인이 필요합니다.
+ 시승 신청
+ [유의사항]
+ * 시승 및 계약 혜택은 각각 1회 제공됩니다. (동일 캠페인 내 중복 참여 시 추가 혜택 제공 불가)
+ * 본 시승 신청 안내는 MMS를 통해 진행되며, 마케팅 활용에 동의하지 않을 경우 마케팅 정보 수신에 제한이 있을 수 있습니다.
+ * 시승 신청 완료 시 해당 전시장의 지정 담당자 정보가 MMS로 고객님께 안내됩니다.
+ * 신청 완료한 전시장의 지정 담당자가 고객님께 연락드릴 예정이며, 21시 이후의 시승 신청은 다음날 연락 드립니다.
+ * 혜택 이미지는 이해를 돕기 위한 예시이며, 주최사의 사정에 따라 사전 고지 없이 변경될 수 있습니다.
+ 비디오 갤러리
+ 옆으로 넘기기
+ Design
+ 고급스러운 외관 디자인이 돋보이는 
+ 대형 순수 전기 패밀리 SUV, EX90을 만나보세요.
+ 자세히 보기
+ Storage & Interior
+ 넓은 적재 공간과 최대 7개의 시트로 
+ 장거리 여행도 여유롭게 즐길 수 있습니다.
+ 자세히 보기
+ Safety & Connectivity
+ 첨단 안전 기술 탑재와 14.5인치 센터디스플레이로 
+ TMAP 인포테인먼트를 경험할 수 있으며, 
+ 엠비언트 조명으로 원하는 분위기를 연출할 수 있습니다.
+ 자세히 보기
+ Volvo Exklusiv 혜택
+ 볼보 패밀리 재구매 프로그램
+ 볼보 보증 프로그램
+ 평생 부품 보증
+ // 열기
+ function openPop(_popup) {
+ let popup = _popup;
+ $('.popup' + '.' + popup).addClass('on');
+ }
+ // 닫기
+ $('.popup .bg').on('click', function () {
+ let _popup = $(this).closest('.popup');
+ $(this).parent('.popup').removeClass('on');
+ });
+ function closePop(_popup) {
+ let popup = _popup;
+ $('.popup' + '.' + popup).removeClass('on');
+ }
+ // 비디오 갤러리 스크립트
+ function isTouchDevice() {
+ return (('ontouchstart' in window) || (navigator.maxTouchPoints > 0));
+ }
+ if (isTouchDevice()) {
+ document.body.classList.add('touch-device');
+ }
+ $(document).ready(function() {
+ const videoWrapper = document.querySelector(".design_slide.video");
+ if (!videoWrapper) return;
+ var swiperEl = videoWrapper.querySelector(".swiper");
+ if (swiperEl) {
+ var swiper_gal_slide = new Swiper(swiperEl, {
+ allowTouchMove: true,
+ navigation: {
+ nextEl: videoWrapper.querySelector(".swiper-button-next"),
+ prevEl: videoWrapper.querySelector(".swiper-button-prev"),
+ },
+ pagination: {
+ el: videoWrapper.querySelector(".swiper-pagination"),
+ clickable: true,
+ },
+ loop: false,
+ speed: 800,
+ on: {
+ slideChange: function () {
+ const videos = videoWrapper.querySelectorAll('video');
+ videos.forEach(video => {
+ video.pause();
+ video.currentTime = 0;
+ });
+ const containers = videoWrapper.querySelectorAll('[data-video-container]');
+ containers.forEach(container => {
+ container.classList.remove('playing');
+ });
+ $(videoWrapper).find(".slide_txt").fadeOut();
+ }
+ }
+ });
+ }
+ const videoContainers = videoWrapper.querySelectorAll('[data-video-container]');
+ videoContainers.forEach(container => {
+ const video = container.querySelector('[data-video]');
+ const playButton = container.querySelector('[data-play-button]');
+ if (!video || !playButton) return;
+ function togglePlay(e) {
+ e.stopPropagation();
+ e.preventDefault();
+ if (video.paused) {
+ video.play();
+ container.classList.add('playing');
+ } else {
+ video.pause();
+ container.classList.remove('playing');
+ }
+ }
+ playButton.addEventListener('click', togglePlay);
+ video.addEventListener('ended', () => container.classList.remove('playing'));
+ video.addEventListener('play', () => container.classList.add('playing'));
+ video.addEventListener('pause', () => container.classList.remove('playing'));
+ });
+ });
+ function scroll_to(_em) {
+ let elememt = _em;
+ let location = 0;
+ let header_height = $("header .top").outerHeight() + 10; 
+ if(elememt == "EX90") {
+ step_02('EX90');
+ } 
+ $('body, html').animate({ scrollTop: $("#step_01").offset().top - header_height + location }, 800); 
+ }
+ $(document).ready(function() {
+ // Swiper 슬라이더 초기화
+ new Swiper(".cars_ele", { slidesPerView: 1, spaceBetween: 0, navigation: { nextEl: ".ele-prev", prevEl: ".ele-next" }, breakpoints: { 850: { slidesPerView: 2 }, 1200: { slidesPerView: 3 } } });
+ new Swiper(".cars_suv", { slidesPerView: 1, spaceBetween: 0, navigation: { nextEl: ".suv-prev", prevEl: ".suv-next" }, breakpoints: { 850: { slidesPerView: 2 }, 1000: { slidesPerView: 3 } } });
+ new Swiper(".cars_send", { slidesPerView: 1, spaceBetween: 0, navigation: { nextEl: ".send-prev", prevEl: ".send-next" }, breakpoints: { 850: { slidesPerView: 2 }, 1000: { slidesPerView: 3 } } });
+ new Swiper(".cars_cc", { slidesPerView: 1, spaceBetween: 0, navigation: { nextEl: ".cc-prev", prevEl: ".cc-next" }, breakpoints: { 850: { slidesPerView: 2, spaceBetween: 20 }, 1000: { slidesPerView: 3 } } });
+ });
+let alertTxt = null;
+let setTerms = (_dealer_cd) => {
+ $.ajax({
+ url:'./ajax.getTerms.php?dealer_cd='+_dealer_cd,
+ type:'get',
+ success: function(_res){
+ let result = JSON.parse(_res);
+ document.getElementById('termsWrap').innerHTML = result.html;
+ alertTxt = result.alert;
+ }, 
+ complete: function() {
+ $(".terms_new .all_check").on("change", function() {
+ var _this = $(this);
+ var data = _this.data("rel");
+ if (data == '5') {
+ if (!$('#agree4_0_y')[0].checked && !$('#agree4_1_y')[0].checked) {
+ alert('\'개인정보의 마케팅 활용에 대한 동의\'를 선택하셔야 광고성 정보 수신 매체 선택이 가능합니다.');
+ this.checked = false;
+ return false;
+ }
+ }
+ if (data != "all") {
+ $(".terms_new input[data-rel=" + data + "][type=checkbox]").each(function(key, item) {
+ if (_this[0].checked) {
+ if (item.id == 'agree5_0_0' || item.id == 'agree5_0_1' || item.id == 'agree5_0_2') {
+ item.checked = $('#agree4_0_y')[0].checked;
+ } else if (item.id == 'agree5_1_0' || item.id == 'agree5_1_1' || item.id == 'agree5_1_2') {
+ item.checked = $('#agree4_1_y')[0].checked;
+ } else {
+ item.checked = _this[0].checked;
+ }
+ } else {
+ item.checked = false;
+ }
+ });
+ $(".terms_new input[data-rel=" + data + "][type=radio]").each(function(key, item) {
+ if (_this[0].checked) {
+ if (item.value == "Y") {
+ item.checked = true;
+ }
+ } else {
+ if (item.value == "N") {
+ item.checked = true;
+ }
+ }
+ });
+ if (data == '4') {
+ if (!this.checked) {
+ $(".terms_new input[data-rel=5][type=checkbox]").each(function(index, checkbox) {
+ checkbox.checked = false;
+ });
+ }
+ }
+ } else {
+ $(".terms_new input[type=checkbox]").each(function(key, item) {
+ item.checked = _this[0].checked;
+ });
+ $(".terms_new input[type=radio]").each(function(key, item) {
+ if (_this[0].checked) {
+ if (item.value == "Y") {
+ item.checked = true;
+ }
+ } else {
+ if (item.value == "N") {
+ item.checked = true;
+ }
+ }
+ });
+ }
+ var checkArrAll = [];
+ $(".terms_new input[type=checkbox]:not(.all_check)").each(function(key, item) {
+ checkArrAll.push(item.checked);
+ });
+ });
+ $(".terms_new input[type=checkbox]:not(.all_check)").on("change", function(){
+ var _this = $(this);
+ var data = _this.data("rel");
+ var checkArr = [];
+ var checkArrAll = [];
+ $(".terms_new input[data-rel=" + data + "]:not(.all_check)").each(function(key, item) {
+ checkArr.push(item.checked);
+ });
+ $(".terms_new input[type=checkbox]:not(.all_check)").each(function(key, item) {
+ checkArrAll.push(item.checked);
+ });
+ if ($(".terms_new input[data-rel=" + data + "].all_check").length) {
+ if (checkArr.indexOf(false) > -1) {
+ $(".terms_new input[data-rel=" + data + "].all_check")[0].checked = false;
+ } else {
+ $(".terms_new input[data-rel=" + data + "].all_check")[0].checked = true;
+ }
+ }
+ var agree4 = false;
+ $(".terms_new input[type=radio][name=agree4]").each(function(key, item) {
+ if (item.value == "Y" && item.checked) {
+ agree4 = true;
+ }
+ });
+ var agree5 = false;
+ $(".terms_new input[type=radio][name=agree5]").each(function(key, item) {
+ if (item.value == "Y" && item.checked) {
+ agree5 = true;
+ }
+ });
+ checkArrAll.push(agree4);
+ checkArrAll.push(agree5);
+ if (checkArrAll.indexOf(false) > -1) {
+ $(".terms_new input[type=checkbox].all_check.all")[0].checked = false;
+ } else {
+ $(".terms_new input[type=checkbox].all_check.all")[0].checked = true;
+ }
+ });
+ $(".terms_new input[type=radio]").on("change", function() {
+ var _this = $(this);
+ var data = _this.data("rel");
+ let checkedRadioLen = 0;
+ let radioLen = $(".terms_new input[type=radio][data-rel="+data+"]").length;
+ $(".terms_new input[type=radio][data-rel="+data+"]").each(function(index, radio){
+ if (radio.checked && radio.value == 'Y') {
+ checkedRadioLen ++;
+ }
+ });
+ if ((radioLen / 2) > checkedRadioLen) {
+ $(".terms_new input[data-rel=" + data + "].all_check")[0].checked = false;
+ } else {
+ $(".terms_new input[data-rel=" + data + "].all_check")[0].checked = true;
+ }
+ });
+ $('#agree4_0_n').on('change', function() {
+ if (this.checked) {
+ $('#agree5_0_0')[0].checked = false;
+ $('#agree5_0_1')[0].checked = false;
+ $('#agree5_0_2')[0].checked = false;
+ $('#check_all_5')[0].checked = false;
+ }
+ });
+ $('#agree4_1_n').on('change', function() {
+ if (this.checked) {
+ $('#agree5_1_0')[0].checked = false;
+ $('#agree5_1_1')[0].checked = false;
+ $('#agree5_1_2')[0].checked = false;
+ $('#check_all_5')[0].checked = false;
+ }
+ });
+ $('.checkbox.agChk[data-rel=5]').on('change', function() {
+ if (this.id == 'agree5_0_0' || this.id == 'agree5_0_1' || this.id == 'agree5_0_2') {
+ if (!$('#agree4_0_y')[0].checked) {
+ alert('\'개인정보의 마케팅 활용에 대한 동의\'를 선택하셔야 광고성 정보 수신 매체 선택이 가능합니다.');
+ this.checked = false;
+ return false;
+ }
+ }
+ if (this.id == 'agree5_1_0' || this.id == 'agree5_1_1' || this.id == 'agree5_1_2') {
+ if (!$('#agree4_1_y')[0].checked) {
+ alert('\'개인정보의 마케팅 활용에 대한 동의\'를 선택하셔야 광고성 정보 수신 매체 선택이 가능합니다.');
+ this.checked = false;
+ return false;
+ }
+ }
+ });
+ },
+ error: function(e) {
+ console.log(e);
+ }
+ });
+};
+window.addEventListener('pageshow', function (event) {
+ const historyTraversal = event.persisted || 
+ (typeof window.performance !== 'undefined' && 
+ window.performance.getEntriesByType('navigation')[0]?.type === 'back_forward');
+ if (historyTraversal) {
+ window.location.reload();
+ }
+});
+ 최신 정보를 확인하세요. 
+ 뉴스레터 구독하기
+ 구독
+ Help & Support
+ 서비스 센터 안내
+ 서비스 바이 볼보
+ 지원
+ Contact us
+ Contact Us
+ 전시장 찾기
+ 시승 신청
+ Volvo Cars App
+ 자세히 알아보기
+ 앱 스토어
+ 구글 플레이
+ 소셜링크
+ Facebook
+ Instagram
+ YouTube
+ 쿠키
+ 법적고지사항
+ 개인정보처리방침
+ 위치정보사업 및 위치기반 이용약관
+ Korea
+ For Life.
+ Copyright © 2026 Volvo Car Corporation (또는 계열사 또는 라이센스 제공자)
+ Change Location
+ Americas
+ Argentina
+ Brazil
+ Canada (English)
+ Canada (Français)
+ Chile
+ Colombia
+ Costa Rica
+ Dominican Republic
+ Ecuador
+ Guatemala
+ Mexico
+ Panama
+ Paraguay
+ Perú
+ Puerto Rico
+ United States (English)
+ Uruguay
+ Trinidad and Tobago
+ Asia / Pacific
+ Australia
+ Cambodia
+ China
+ India
+ Indonesia (English)
+ Indonesia (Bahasa)
+ Japan
+ Korea
+ Malaysia
+ New Zealand
+ Philippines
+ Singapore
+ Thailand (English)
+ Thailand (Thai)
+ Vietnam (English)
+ Vietnam (Vietnamese)
+ Europe
+ Albania
+ Armenia
+ Austria
+ Azerbaijan
+ Belarus
+ Belgium (België)
+ Belgium (Belgique)
+ Bosnia and Herzegovina
+ Bulgaria
+ Croatia
+ Cyprus
+ Czech Republic
+ Denmark
+ Estonia
+ Finland
+ France
+ Georgia
+ Germany
+ Greece
+ Hungary
+ Iceland
+ Ireland
+ Italy
+ Kosovo
+ Latvia
+ Lithuania
+ Luxembourg
+ Macedonia
+ Malta
+ Moldova (Moldavian)
+ Moldova (Russian)
+ Montenegro
+ Netherlands
+ Norway
+ Poland
+ Portugal
+ Romania
+ Russia
+ Serbia
+ Slovakia
+ Slovenia
+ Spain
+ Sweden
+ Switzerland (Suisse)
+ Switzerland (Schweiz)
+ Switzerland (Svizzera)
+ Turkey
+ Ukraine
+ United Kingdom
+ Middle East / Africa
+ Angola
+ Bahrain (اللغة العربية)
+ Bahrain (English)
+ Egypt (اللغة العربية)
+ Egypt (English)
+ Israel
+ Jordan (اللغة العربية)
+ Jordan (English)
+ Kuwait (اللغة العربية)
+ Kuwait (English)
+ Lebanon
+ Mauritius
+ Morocco
+ Mozambique
+ Oman (اللغة العربية)
+ Oman (English)
+ Qatar (اللغة العربية)
+ Qatar (English)
+ Saudi Arabia (اللغة العربية)
+ Saudi Arabia (English)
+ South Africa
+ Tunisia
+ United Arab Emirates (اللغةالعربية)
+ United Arab Emirates (English)
+ Special Sales
+ Military
+ Volvo Cars International
+function OptanonWrapper() { }
+<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KZZNQG5" height="0" width="0"
+ style="display:none;visibility:hidden"></iframe>
+당사는 콘텐츠 및 광고를 개인화하고 소셜 미디어 기능을 제공하며 트래픽을 분석해 당사 웹사이트에서 최상의 경험을 제공하기 위해 쿠키를 사용합니다. 이 쿠키에는 타깃 미디어 쿠키 및 고급 분석 쿠키가 포함됩니다. 자세한 정보는 쿠키 페이지의 정보 공지를 참조하십시오. 동의하기를 클릭하면 쿠키 사용에 동의하게 됩니다. 사용하는 쿠키의 유형을 변경하려면 "쿠키 설정"을 클릭하십시오.동의하기쿠키 설정개인 정보 보호 기본 설정 센터귀하가 당사의 웹사이트에 방문할 때 최상의 경험을 제공하기 위해 쿠키를 사용합니다. 이러한 쿠키는 사용자, 사용자의 기본 설정 또는 장치에 관한 것입니다. 정보는 대개 직접 사용자를 식별하지는 않으나 보다 개인화된 웹 경험을 제공할 수 있습니다. 당사는 개인 정보에 대한 귀하의 권리를 존중하므로 귀하는 일부 유형의 쿠키를 허용하지 않도록 선택할 수 있습니다. 다른 카테고리 제목을 클릭하면 자세한 내용을 확인할 수 있으며 기본 설정을 변경할 수 있습니다. 그러나 일부 유형의 쿠키를 차단할 경우 당사가 제공할 수 있는 사이트 및 서비스에 대한 귀하의 경험에 영향을 미칠 수 있습니다. 당사가 귀하의 개인 정보를 처리하는 방법에 대한 자세한 정보는 쿠키 페이지의 정보 공지를 참조하십시오.
+당사는 귀하가 선택한 쿠키 개인 정보 관리자 설정을 저장하기 위해 쿠키를 사용해야 합니다. 따라서 다음의 두 가지 사항에 유의하십시오.
+• 모든 쿠키 삭제를 선택한 경우, 쿠키 설정을 다시 해야 합니다.
+• 다른 장치 또는 브라우저를 사용하는 경우, 쿠키 설정을 다시 해야 합니다.
+ 추가 정보동의 선호도 관리필수 쿠키항상 활성화필수 쿠키는 당사 웹사이트가 올바르게 작동하는 데 필요합니다. 이를 통해 웹사이트를 이동하고 웹사이트의 보안 영역에 액세스하거나 웹사이트에 들어갈 때 쿠키 배너를 나타내는 등의 표준 기능을 사용할 수 있습니다. 필수 쿠키는 일반적으로 귀하의 개인 정보 기본 설정, 로그인 또는 양식 작성과 같이 서비스 요청에 따른 귀하의 행동에 대한 응답으로만 설정됩니다. 이 분류에 속하는 쿠키는 기본적으로 항상 활성화되어 있으며 사용자가 끌 수 없습니다. 쿠키를 차단하거나 경고하도록 브라우저를 설정할 수 있지만 그 후에는 사이트의 일부가 작동하지 않을 수 있습니다. 쿠키 세부 정보성능 쿠키 성능 쿠키 비활성화이 쿠키를 사용하면 방문 수와 트래픽 소스를 계산할 수 있어 가장 많이 방문하는 페이지와 가장 적게 방문하는 페이지를 알 수 있으며, 방문자의 사이트 이용 양상, 오류 메시지 표시 여부 및 시기와 같은 통계 정보를 수집합니다. 이 쿠키는 웹사이트의 성능을 측정하고 향상 시킬 수 있습니다. 쿠키가 수집하는 모든 정보는 집계되어 익명으로 처리됩니다. 이 쿠키를 허용하지 않으면 귀하가 언제 당사 사이트를 방문했는지 알 수 없으므로 쿠키 성능 모니터링이 불가합니다.쿠키 세부 정보기능 쿠키 기능 쿠키 비활성화이 쿠키를 통해 웹사이트는 향상된 기능과 개인별 맞춤 기능을 제공할 수 있습니다. 이 쿠키의 목적은 귀하의 이전 방문 및 선택에 따라 당사 사이트에서 더 개인화된 경험을 제공하는 것입니다. 예를 들어, 기능 쿠키를 사용하면 사용자 이름, 기본 언어 또는 지역을 기억할 수 있습니다. 기능 쿠키는 당사에 의해 또는 당사가 당사의 페이지에 서비스를 추가한 제 3자 제공업체에 의해 설정될 수 있으며, 이는 웹 채팅, 비디오 재생 또는 댓글 및 평가 시스템과 같은 기능이 구동되도록 하는 데에도 사용됩니다. 이 쿠키가 허용되지 않으면 일부 또는 모든 서비스가 제대로 작동하지 않을 수 있습니다.쿠키 세부 정보타겟팅 및 광고 쿠키 타겟팅 및 광고 쿠키 비활성화이 쿠키에는 특히 당사 및 기타 웹사이트에서 당사의 제품과 고객의 디지털 상호 작용에 대한 정보를 수집하는 데 함께 사용되는 태그와 픽셀이 포함되어 있습니다. 이 데이터는 당사가 당사의 광고 캠페인의 효과를 측정하는 데 도움이 되며, 다른 채널(이메일, Volvo Cars app, SMS, 소셜 미디어 및 디지털 광고)에서 귀하와 당사와의 상호 작용 정보를 결합하여 귀하의 관심 분야 프로필을 구축할 수 있습니다. 그다음 해당 프로필을 사용하여 여러 채널을 통해 귀하에게 개인화된 Volvo Cars 광고를 전달할 수 있습니다. 
+Volvo Car Corporation은 당사의 디지털 광고 파트너와 함께 마케팅 및 광고 목적의 개인 정보 처리에 대한 공동 책임이 있습니다. 특히:
+- Facebook Ireland Limited에서 타겟 광고 전달, 광고 타겟팅 개선 및 게재 최적화, 수집 단계 및 Facebook으로의 후속 전송에 대한 내용이 있습니다. Facebook이 개인 데이터를 처리하는 방법에 대한 자세한 내용은 개인 정보 보호 정책(https://www.facebook.com/privacy/policy)을 참조하십시오.
+이러한 쿠키를 허용하지 않으면 인터넷을 탐색할 때 광고(당사 포함)가 계속 표시됩니다. 귀하가 동의하였더라도 귀하의 개인적인 관심사 및 상호 작용에 국한되지 않으므로 관련성이 떨어지는 마케팅 커뮤니케이션이 전송될 수 있습니다.쿠키 세부 정보소셜 미디어 쿠키 소셜 미디어 쿠키 비활성화이 쿠키는 회사의 콘텐츠를 귀하의 친구와 네트워크에서 공유할 수 있도록 사이트에 추가된 일부 소셜 미디어 서비스가 설정한 것입니다. 이 쿠키는 여러 사이트에 걸쳐 귀하의 브라우저를 추적할 수 있으며 귀하의 관심 영역을 프로파일로 만들 수 있습니다. 이는 귀하가 방문하는 다른 웹사이트에서 보는 콘텐츠와 메시지에 영향을 미칠 수 있습니다. 본 쿠키를 허용하지 않으면 본 공유 도구를 사용하지 못하거나 확인하지 못할 수 있습니다.쿠키 세부 정보통계 쿠키 통계 쿠키 비활성화Volvo Cars는 귀하가 당사 웹사이트 및 서비스를 사용하고 상호 작용하는 방식에 대한 통찰력을 제공하는 분석 도구를 사용합니다. 이 데이터는 예를 들어 귀하가 본 페이지로 구성됩니다. 귀하가 클릭한 링크; 한 페이지에서 보낸 시간; 당사 컨피규레이터에서 제작한 차량; 그리고 어떤 장치를 사용했는지; 이러한 인사이트는 콘텐츠를 개선하고 경험을 향상시키는 더 나은 기능을 구축하는 데 사용됩니다.
+귀하가 광고와 분석 쿠키에 동시에 동의한 경우, 당사는 광고 최적화를 위해 분석 데이터를 사용합니다. Volvo Cars 광고에 대한 자세한 내용은 일반 개인 정보 보호 고지를 참조하십시오. [ 일반 개인 정보 보호 공지 | Volvo Cars].쿠키 세부 정보Back Button쿠키 목록 Search IconFilter IconClear checkbox label labelApply CancelConsent Leg.Interest checkbox label label checkbox label label checkbox label label모두 허용모두 거부 설정 저장

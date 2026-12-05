@@ -54,3 +54,13 @@
 - 랜드로버 RANGE ROVER 오퍼 주소(landroverkorea.co.kr/offers/the-new-range-rover/)는 rangerover.com/ko-kr/offers/... 로 이동한다(같은 JLR 공식).
 - 볼보 일반 시승 신청 페이지(/buy/purchase/test-drive/)에 '시승 완료자 리워드'(커피 쿠폰)가 상시 표기.
 - 메르세데스 구매혜택 페이지의 AMG 이벤트 상세·모델 카드는 캐러셀이라 innerText 에 없고 textContent 에 있다.
+
+## 2026-12-05 월 전환 메모
+- **르노코리아 사이트 개편**: 이벤트 목록 https://kor.renault.co.kr/discover-renault/event/list.jsp (winter-list.jsp 로 이동), https://kor.renault.co.kr/discover-renault/event/event-list.jsp. 상세 `event.jsp?t_seq=N` 은 이미지. 혜택은 https://www.renault.co.kr/purchase-benefits.html → 모델별 `kor.renault.co.kr/hybrid-cars/<grand-koleos|filante|arkana>/services-and-finance.jsp`.
+- **폭스바겐 시승 이벤트** 주소가 `/app/local/testdrive/vw_event` 로 바뀜(옛 `/event` 는 홈으로 이동).
+- **토요타 시즌 이벤트**: 12월은 `/seasonal-event/2026-dec-testdrive/`. 시승 이벤트 목록 카드는 href 가 없어 카드 이미지를 클릭해 상세로.
+- **폴스타**: 모델별 하위 페이지에 숫자 — `polestar-3-2027-total-offer/`, `polestar-3-2027-owner-benefit/`.
+- **포르쉐 FS**: 모델별 `porsche-fs.co.kr/promotion/<macan|cayenne-electric|panamera|taycan|911|cayenne>`(기간 미표기).
+- **KGM**: 렉스턴 PHEV 사전등록 `kg-mobility.com/pr/pre-launch/rexton-phev`.
+- **볼보**: 12월 캠페인 페이지(`-dec`)는 404, 홈은 여전히 `ex90-test-drive-campaign-nov`(신청 ~12/11).
+- **접근 차단(2026-12-05)**: 쉐보레·캐딜락·지프·테슬라는 헤드리스 403, 내장 브라우저도 권한 분류기 거부로 읽지 못함 → 11월 파일 유지, 11월 기간 행은 12월 표에서 자동 제외. 다음 실행에서 다시 확인.

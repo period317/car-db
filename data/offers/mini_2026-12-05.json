@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "brand_id": "mini",
+  "captured": "2026-12-05",
+  "source_url": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-sf-special-offer.html",
+  "this_month_url": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-special-offer.html",
+  "other_urls": {
+   "test_drive": "https://www.mini.co.kr/ko_KR/home/ecrm/test-drive.html",
+   "finance_campaign_iframe": "https://miniexperience.mini.co.kr/ko/campaign/0cb79e1d-4490-4d59-9b6c-03672b234fc2",
+   "this_month_campaign_iframe": "https://miniexperience.mini.co.kr/ko/campaign/b41783cf-8fd9-48cd-9f5d-7377120c807b"
+  },
+  "method": "두 페이지 모두 본문이 iframe(miniexperience.mini.co.kr 캠페인) 이미지. headless Chrome 스크린샷을 육안으로 읽음. 금융 페이지 하단 고지문은 innerText('MINI 12월 금융 프로모션', '2026년 12월 31일까지 적용').",
+  "caveats": [
+   "이 달의 프로모션(리워드·전기차 보조금 지원·MINI NEXT)은 페이지에 적용 기간 표기 없음(JCW 에어포트 쿠폰만 '12월 구매 고객 대상' — 서비스 쿠폰이라 미수집).",
+   "액세서리 번들링 패키지·스마일 All in(보증 연장 패키지 WPP)은 범위 밖이라 행을 만들지 않음."
+  ],
+  "CHANGE_NOTE": "2026-12-05: 금융 프로모션 페이지가 'MINI 12월 금융 프로모션'으로 갱신. 스마일 운용리스 3개월 지원·전기차 풀케어는 그대로, 스마일 할부 1개월 지원·일반 할부 5.99%/최대 3.99% 추가. 이 달의 프로모션 페이지가 처음으로 읽혀 리워드 재구매 할인·전기차 보조금 지원(쿠퍼 600만/에이스맨 500만)·MINI NEXT(최대 2%) 수집."
+ },
+ "finance_promotion": {
+  "headline": "최대 3개월간 월 납입금 0원 (MINI 스마일 운용리스)",
+  "support": "운용리스 이용 시 월 최대 130만원씩 3개월, 총 최대 390만원 지원 (2026년식 MINI 컨트리맨 혜택 기준, 모델·상품별 상이)",
+  "benefit_1": "26년식 내연기관 전 모델: 전 고객 대상 월 리스료 최대 3개월 지원",
+  "benefit_2": "MINI 전기차 전 모델: 운용리스 이용 시 MINI NEW 풀케어 프로그램 1년 제공",
+  "conditions": "MINI 운용리스, 2026년식 내연기관 모델, 선납 0%, 계약기간 60개월, 주행거리 10,000km, 취득세 포함. 계약 후 최초 3개월만 지원, 이후 기본 월 리스료 납부. 차액 반환 없음. 통합취득세는 고객 부담. 2026년 12월 31일까지 적용.",
+  "example": "MINI 컨트리맨 S ALL4 Classic (2026), 운용리스 선납 0% 60개월 10,000km: 월 리스료 97만원, 첫 3개월 0원",
+  "target_models": [
+   "MINI JCW",
+   "올일렉트릭 MINI 컨트리맨",
+   "올일렉트릭 MINI 쿠퍼",
+   "MINI 쿠퍼 컨버터블",
+   "MINI 폴스미스 에디션",
+   "MINI 쿠퍼",
+   "MINI 쿠퍼 5-DOOR",
+   "MINI JCW 컨트리맨",
+   "MINI 컨트리맨 S ALL4",
+   "올일렉트릭 MINI 에이스맨"
+  ]
+ },
+ "events_extra": [
+  {
+   "name": "MINI BEV MEMBERSHIP",
+   "model": null,
+   "period": "",
+   "url": "https://www.mini.co.kr/ko_KR/home/BEV_Membership.html",
+   "conf": "high",
+   "text": "신차 구매 고객 대상 MINI 전기차 1주일 시승(1회 제공, 타인 양도 불가) / 운전자 만 26세 이상 / 충전비 무료, 보험료 무료(본인부담금 최대 100만원) / 시승 모델 ALL-ELECTRIC MINI COOPER / 밴티지 앱으로 예약 / 상시 프로그램(기간 미표기)"
+  },
+  {
+   "category": "finance",
+   "name": "MINI 스마일 할부 월 할부금 최대 1개월 지원",
+   "model": null,
+   "period": "2026-12-01 ~ 2026-12-31",
+   "url": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-sf-special-offer.html",
+   "conf": "medium",
+   "finance_company": "BMW파이낸셜서비스코리아(BMW코리아와 공동 제공)",
+   "finance_product": "MINI 스마일 할부",
+   "finance_rate": "스마일 할부 및 일반 할부 금융 이자율 연 0~9.49%(고정금리)",
+   "finance_term": "36개월",
+   "finance_down": "선납 0%",
+   "finance_monthly": "",
+   "text": "26년식 내연기관 전 모델: 전 고객 대상 월 할부금 최대 1개월 지원(MINI 스마일 할부금융, 선납 0%, 계약기간 36개월, 취득세 미포함, 계약 후 최초 1개월만 제공, 차액 반환 없음) / MINI 전 전기차 모델: MINI 스마일 할부 이용 시 MINI NEW 풀케어 프로그램 1년 제공 / 2026년 12월 31일까지 적용"
+  },
+  {
+   "category": "finance",
+   "name": "MINI 일반 할부 5.99% 저금리 할부 지원",
+   "model": null,
+   "period": "2026-12-01 ~ 2026-12-31",
+   "url": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-sf-special-offer.html",
+   "conf": "medium",
+   "finance_company": "BMW파이낸셜서비스코리아(BMW코리아와 공동 제공)",
+   "finance_product": "MINI 일반 할부",
+   "finance_rate": "5.99%",
+   "finance_term": "36개월",
+   "finance_down": "선납 30%",
+   "finance_monthly": "",
+   "text": "대상: 26년식/27년식 MINI 전 모델(내연기관, 전기차) / 5.99% 저금리 할부 지원(MINI 일반 할부, 선납 30%, 36개월, 취득세 미포함 시 이자율, 조건 변경 시 변동) / 조기 종료될 수 있음 / 2026년 12월 31일까지 적용"
+  },
+  {
+   "category": "finance",
+   "name": "MINI 일반 할부 최대 3.99% 저금리 할부 지원 (26년식 쿠퍼·컨트리맨)",
+   "model": null,
+   "period": "2026-12-01 ~ 2026-12-31",
+   "url": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-sf-special-offer.html",
+   "conf": "medium",
+   "finance_company": "BMW파이낸셜서비스코리아(BMW코리아와 공동 제공)",
+   "finance_product": "MINI 일반 할부",
+   "finance_rate": "최대 3.99%",
+   "finance_term": "60개월~120개월",
+   "finance_down": "선납 30%",
+   "finance_monthly": "",
+   "text": "대상: 26년식 MINI 쿠퍼 3-DOOR 및 MINI 컨트리맨 / 최대 3.99% 저금리 할부 지원(MINI 일반 할부, 선납 30%, 60개월~120개월, 취득세 미포함 시 이자율, 조건 변경 시 변동) / 조기 종료될 수 있음 / 2026년 12월 31일까지 적용"
+  },
+  {
+   "name": "MINI 리워드 프로그램 재구매 지원",
+   "model": null,
+   "period": "",
+   "url": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-special-offer.html",
+   "conf": "medium",
+   "text": "이 달의 프로모션 / MINI 신차 구매 시 보유 차량 브랜드별 할인: MINI 보유 1.5%(차량 가격의 1.5%), BMW 보유 1.0%(차량 가격의 1.0%), 중고 구매 MINI/BMW 0.5%(차량 가격의 0.5%) / BMW 코리아 제공, 판매 사정에 따라 변경 가능 / 페이지에 기간 미표기"
+  },
+  {
+   "name": "MINI 전기차 보조금 지원",
+   "model": "All-electric MINI 쿠퍼",
+   "period": "",
+   "url": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-special-offer.html",
+   "conf": "medium",
+   "text": "이 달의 프로모션 / MINI 전기차 구매 시 최대 600만 원 지원 / All-electric MINI 쿠퍼(SE 클래식, SE 페이버드, JCW) 보조금 600만 원 / 전기차 보조금 소진지역에 한해 제공 / BMW 코리아 제공 / 페이지에 기간 미표기"
+  },
+  {
+   "name": "MINI 전기차 보조금 지원",
+   "model": "All-electric MINI 에이스맨",
+   "period": "",
+   "url": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-special-offer.html",
+   "conf": "medium",
+   "text": "이 달의 프로모션 / All-electric MINI 에이스맨(E 클래식, SE 페이버드, JCW) 보조금 500만 원 / 전기차 보조금 소진지역에 한해 제공 / BMW 코리아 제공 / 페이지에 기간 미표기"
+  },
+  {
+   "name": "MINI NEXT 중고차 매입 지원금",
+   "model": null,
+   "period": "",
+   "url": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-special-offer.html",
+   "conf": "medium",
+   "text": "이 달의 프로모션 / MINI/BMW 보유 고객이 MINI 전차종 신규 구매 시 신차 구매가의 최대 2% 지원 / 브랜드·보유 기간 등 세부 조건은 영업사원 상담 / BMW 코리아 제공 / 페이지에 기간 미표기"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "brand_id": "audi",
+  "captured": "2026-12-05",
+  "source_url": "https://www.audi.co.kr/ko/models/a6/a6-sedan-2026/",
+  "test_drive_url": "https://www.audi.co.kr/lms/application/applyTestDrive.do",
+  "method": "내장 브라우저 innerText(모델 페이지 '밸류⁺ 금융프로그램' 섹션). Playwright headless 는 403.",
+  "stale_check": "페이지에 적용 기간 표기 없음(상시 게시형)",
+  "CHANGE_NOTE": "2026-12-05: A6 Sedan 변경 — 리스 A6 40 TFSI Advanced 잔존가치 61% 월 30만원대 / A6 45 TFSI quattro S-line 잔존가치 57% 월 40만원대, 할부 40 TFSI Advanced 무이자 최장 36개월 / 45 TFSI quattro S-line 1%대 금리 최장 36개월(11/22: 40 TFSI S-line 잔존 67% 월 40만원대·무이자 36개월). Q3·A6 e-tron·Q5·A5 동일.",
+  "scope": "Q3·A6·A6 e-tron·Q5·A5 모델 페이지. 이벤트 목록 주소는 여전히 못 찾음(Audi to you 상시)."
+ },
+ "offers": [
+  {
+   "model": "A6 Sedan (2026)",
+   "program": "밸류⁺ 금융프로그램",
+   "source": "https://www.audi.co.kr/ko/models/a6/a6-sedan-2026/",
+   "value_plus_lease": [
+    {
+     "trim": "A6 40 TFSI Advanced",
+     "residual": "61%",
+     "monthly": "월 30만원대"
+    },
+    {
+     "trim": "A6 45 TFSI quattro S-line",
+     "residual": "57%",
+     "monthly": "월 40만원대"
+    }
+   ],
+   "value_plus_installment": [
+    {
+     "trim": "A6 40 TFSI Advanced",
+     "rate": "무이자, 최장 36개월"
+    },
+    {
+     "trim": "A6 45 TFSI quattro S-line",
+     "rate": "1%대 금리로 최장 36개월"
+    }
+   ],
+   "note": "월 납입금은 '대' 범위 표기"
+  },
+  {
+   "model": "Audi Q3 (2026)",
+   "source": "https://www.audi.co.kr/ko/models/q3/q3_2026/",
+   "program": "밸류⁺ 금융프로그램",
+   "lease": "월 40만원대 (밸류⁺ 리스)",
+   "installment": "최장 60개월, 5천만원대 Q3를 월 70만원대 (밸류⁺ 할부)"
+  },
+  {
+   "model": "Audi A6 e-tron performance (2025)",
+   "source": "https://www.audi.co.kr/ko/models/a-6-e-tron/a6-e-tron-performance-2025/",
+   "program": "밸류⁺ 금융프로그램",
+   "lease": "월 40만원대",
+   "installment": "최장 60개월, 월 100만원대"
+  },
+  {
+   "model": "Audi Q5 SUV (2025)",
+   "source": "https://www.audi.co.kr/ko/models/q5/q5-suv-2025/",
+   "program": "밸류⁺ 금융프로그램",
+   "lease": "월 60만원대",
+   "installment": "최장 60개월, 6천만원대 Q5를 월 80만원대"
+  },
+  {
+   "model": "Audi A5 Saloon (2025)",
+   "source": "https://www.audi.co.kr/ko/models/a5/a5-saloon-2025/",
+   "program": "밸류⁺ 금융프로그램",
+   "lease": "월 40만원대",
+   "installment": "최장 60개월, 6천만원대 A5를 월 60만원대"
+  }
+ ],
+ "no_benefit_info": [
+  {
+   "model": "Audi Q3 Sportback (2026)",
+   "source": "https://www.audi.co.kr/ko/models/q3/q3sb_2026/",
+   "note": "2026-11-06 확인: 밸류⁺ 섹션 없음(이번 미재확인)"
+  }
+ ],
+ "events_extra": [
+  {
+   "name": "Audi to you 찾아가는 시승 서비스",
+   "model": null,
+   "period": "",
+   "url": "https://www.audi.co.kr/ko/aboutaudi/Auditoyou/",
+   "conf": "high",
+   "text": "희망 지역을 선택하면 가장 가까운 전시장이 자동 매치되고, 해당 전시장 Sales Advisor가 시승 차량과 함께 방문해 상담·시승을 진행 / 시승 예약 후 담당 딜러와 일정 조율, 예약 확정 1~2일 소요 / 상시 서비스(기간 미표기)"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+# url: https://www.audi.co.kr/ko/models/q3/q3_2026/
+# captured: 2026-12-05T02:17:45.743Z
+# method: Playwright(headless Chrome) document.body.innerText
+# status: http 403 final https://www.audi.co.kr/ko/models/q3/q3_2026/
+---
+Access Denied
+You don't have permission to access "http://www.audi.co.kr/ko/models/q3/q3_2026/" on this server.
+
+Reference #18.5d023517.1796437059.43efe5b
+
+https://errors.edgesuite.net/18.5d023517.1796437059.43efe5b

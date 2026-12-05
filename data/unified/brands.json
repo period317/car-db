@@ -290,8 +290,7 @@
     "status": null,
     "note": null,
     "collected_categories": [
-      "benefit",
-      "event"
+      "benefit"
     ],
     "has_data": true
   },
@@ -342,7 +341,6 @@
     "note": null,
     "collected_categories": [
       "benefit",
-      "event",
       "finance"
     ],
     "has_data": true
@@ -480,7 +478,8 @@
     "status": null,
     "note": null,
     "collected_categories": [
-      "benefit"
+      "benefit",
+      "event"
     ],
     "has_data": true
   },
@@ -508,8 +507,7 @@
     "status": null,
     "note": null,
     "collected_categories": [
-      "benefit",
-      "event"
+      "benefit"
     ],
     "has_data": true
   },
@@ -756,8 +754,7 @@
     "status": null,
     "note": null,
     "collected_categories": [
-      "event",
-      "price"
+      "event"
     ],
     "has_data": true
   },

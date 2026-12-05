@@ -38,19 +38,24 @@
    "brand_id": "renault",
    "brand_ko": "르노코리아",
    "event_list": [
-    "https://www.renault.co.kr/ko/inside/salesfesta_list.jsp"
+    "https://kor.renault.co.kr/discover-renault/event/list.jsp",
+    "https://kor.renault.co.kr/discover-renault/event/event-list.jsp"
    ],
    "benefit_pages": [
-    "https://www.renault.co.kr/ko/buy/tm_purchasing.jsp"
+    "https://www.renault.co.kr/purchase-benefits.html",
+    "https://kor.renault.co.kr/hybrid-cars/grand-koleos/services-and-finance.jsp",
+    "https://kor.renault.co.kr/hybrid-cars/filante/services-and-finance.jsp",
+    "https://kor.renault.co.kr/hybrid-cars/arkana/services-and-finance.jsp"
    ],
-   "note": "카드를 클릭하면 event_view.jsp(이미지). 구매혜택은 '열기' 아코디언을 모두 열어 읽기. 모델 이벤트 /ko/model/<model>_event.jsp"
+   "note": "2026-12 사이트 개편: 이벤트 목록 kor.renault.co.kr/discover-renault/event/*, 상세 event.jsp?t_seq=N(이미지). 혜택은 모델별 services-and-finance.jsp(textContent 앞 CSS 주석 제거). 옛 salesfesta_list.jsp·tm_purchasing.jsp 는 404/이동"
   },
   {
    "brand_id": "kgm",
    "brand_ko": "KG모빌리티",
    "event_list": [
     "https://www.kg-mobility.com/",
-    "https://www.kg-mobility.com/br/news/event"
+    "https://www.kg-mobility.com/br/news/event",
+    "https://www.kg-mobility.com/pr/pre-launch/rexton-phev"
    ],
    "benefit_pages": [
     "https://www.kg-mobility.com/od/promotion/monthly-benefits"
@@ -70,7 +75,7 @@
    "brand_id": "volkswagen",
    "brand_ko": "폭스바겐",
    "event_list": [
-    "https://www.volkswagen.co.kr/app/local/testdrive/event"
+    "https://www.volkswagen.co.kr/app/local/testdrive/vw_event"
    ],
    "benefit_pages": [
     "https://www.volkswagen.co.kr/ko/promotion_news/ongoing-promotion.html"
@@ -82,7 +87,8 @@
    "brand_ko": "토요타",
    "event_list": [
     "https://www.toyota.co.kr/seasonal-event/",
-    "https://www.toyota.co.kr/test-drive/event/"
+    "https://www.toyota.co.kr/test-drive/event/",
+    "https://www.toyota.co.kr/seasonal-event/2026-dec-testdrive/"
    ],
    "benefit_pages": [
     "https://www.toyota.co.kr/benefit/monthly/"
@@ -133,7 +139,7 @@
     "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-sf-special-offer.html",
     "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-special-offer.html"
    ],
-   "note": "본문이 이미지(스크롤 스크린샷)"
+   "note": "본문이 이미지(스크롤 스크린샷) / 2026-12: 프로모션 본문은 miniexperience.mini.co.kr/ko/campaign/<id> iframe(id가 바뀜) 이미지"
   },
   {
    "brand_id": "audi",
@@ -170,7 +176,9 @@
    ],
    "benefit_pages": [
     "https://www.polestar.com/kr/offers/polestar-4-coupe-2027-total-offer/",
-    "https://www.polestar.com/kr/offers/new/polestar-3/"
+    "https://www.polestar.com/kr/offers/new/polestar-3/",
+    "https://www.polestar.com/kr/offers/polestar-3-2027-total-offer/",
+    "https://www.polestar.com/kr/offers/polestar-3-2027-owner-benefit/"
    ],
    "note": "쿠키 배너 '전체 거부'"
   },
@@ -220,9 +228,15 @@
    "brand_ko": "포르쉐",
    "event_list": [],
    "benefit_pages": [
-    "https://www.porsche-fs.co.kr/"
+    "https://www.porsche-fs.co.kr/",
+    "https://www.porsche-fs.co.kr/promotion/macan",
+    "https://www.porsche-fs.co.kr/promotion/cayenne-electric",
+    "https://www.porsche-fs.co.kr/promotion/panamera",
+    "https://www.porsche-fs.co.kr/promotion/taycan",
+    "https://www.porsche-fs.co.kr/promotion/911",
+    "https://www.porsche-fs.co.kr/promotion/cayenne"
    ],
-   "note": "이벤트는 딜러사별 사이트(dealer.porsche.com/kr/<딜러>/...). /korea/ko/taycanpromotion/ 은 2024년 페이지라 제외"
+   "note": "이벤트는 딜러사별 사이트(dealer.porsche.com/kr/<딜러>/...). /korea/ko/taycanpromotion/ 은 2024년 페이지라 제외 / 2026-12: 모델별 /promotion/<모델> 상세(기간 미표기). 3번쯤 연속 로딩하면 시간 초과"
   },
   {
    "brand_id": "tesla",

@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "brand_id": "renault",
+  "captured": "2026-12-05",
+  "source_url": "https://www.renault.co.kr/purchase-benefits.html",
+  "event_label": "이달의 구매 혜택",
+  "campaign": "이달의 구매 혜택 (2026-12-01 ~ 2026-12-31, 페이지 '해당 혜택은 2026년 12월 1일 ~ 12월 31일 까지 유효')",
+  "method": "2026-12 사이트 개편: 이달의 구매 혜택(purchase-benefits.html)에서 모델별 '혜택 자세히 보기'(kor.renault.co.kr/hybrid-cars/<model>/services-and-finance.jsp)를 내장 브라우저 textContent로 읽음. 이벤트 목록은 kor.renault.co.kr/discover-renault/event/list.jsp → winter-list.jsp(윈터페스타), event-list.jsp. 모델별 혜택은 항목별 URL이 달라 events_extra(category=benefit)로 넣음.",
+  "finance_company": "모빌라이즈파이낸셜서비스(알씨아이파이낸셜서비스코리아). 할부 금리 0~10.5% 고정, 신용점수에 따라 자동 적용. 금리 산출 시점 12월",
+  "customer_center": "080-300-3000",
+  "other_urls": {
+   "event_list": "https://kor.renault.co.kr/discover-renault/event/list.jsp",
+   "winter_list": "https://kor.renault.co.kr/discover-renault/event/winter-list.jsp",
+   "event_all": "https://kor.renault.co.kr/discover-renault/event/event-list.jsp",
+   "test_drive": "https://kor.renault.co.kr/vehicle/book-a-test-drive/model.jsp"
+  },
+  "not_included": "르노 안심가득 골든벨(12/1~12/15, 7년 14만큼km 보증 O,X 퀴즈 정답자 커피 쿠폰 선착순 1,000명: 퀴즈 경품이라 구매 혜택 범위 밖), 르노 케어 서비스 위크(11/16~12/31, 정비 서비스라 범위 밖), '이달의 특별 혜택' 7년 14만km 보증 연장(보증 프로그램이라 범위 밖). 필랑트 누아르 에디션 출시 기념 이벤트(~11/30)·세일 페스타 시승 이벤트(~11/30)는 목록에 '종료'."
+ },
+ "events": [],
+ "models": [],
+ "events_extra": [
+  {
+   "category": "benefit",
+   "name": "Grand Koleos 12월 이달의 구매 혜택",
+   "model": "Grand Koleos",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "url": "https://kor.renault.co.kr/hybrid-cars/grand-koleos/services-and-finance.jsp",
+   "conf": "high",
+   "text": "차량가: 가솔린 35,810,000원부터(27년형 techno), 하이브리드 39,059,000원부터(27년형 techno, 친환경차 세제 혜택 적용) / 월 할부금 가솔린 252,000원부터, 하이브리드 274,000원부터(27년형 iconic, 스마트유예 할부 36개월, 금리 5.9%, 유예율 70%, 선수율 20%) / 금리: 정액불 할부 3.99%(~36개월)·4.5%(~60개월), 바이백 할부 5.4%(36개월)·5.99%(48개월)·5.99%(60개월), 스마트 유예 할부 5.9%(36개월)·6.5%(48개월)·6.5%(60개월), 마음대로 할부 5.9%(12개월)·5.9%(24개월) / 바이백·스마트 유예 할부(모빌라이즈파이낸셜서비스) 이용 시 엔진 오일 세트 5회 제공 / 26년형 한정 특별 할인: 26년 6월까지 생산분 250만 원, 26년 7월 생산분 200만 원(esprit Alpine 한정), 26년 7,8,9월 생산분 100만 원 / 기본 혜택: 전시차 할인 20만 원, 재구매 고객 최대 130만 원(신차 구매 또는 중고차 구매·보유 이력 4회 이하 50만 원 / 5회 이상 100만 원 / 신차 제휴 할부 서비스 재이용 시 30만 원)"
+  },
+  {
+   "category": "benefit",
+   "name": "Filante 12월 이달의 구매 혜택",
+   "model": "Filante",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "url": "https://kor.renault.co.kr/hybrid-cars/filante/services-and-finance.jsp",
+   "conf": "high",
+   "text": "차량가 43,949,000원부터(techno, 친환경차 세제 혜택 적용) / 월 할부금 306,000원부터(iconic, 바이백형 36개월, 금리 5.4%, 잔가율 69%, 선수율 20%) / 금리: 정액불 할부 3.99%(~36개월)·4.5%(~60개월), 바이백 할부 5.4%(36개월)·5.99%(48개월)·5.99%(60개월), 스마트 유예 할부 5.9%(36개월)·6.5%(48개월)·6.5%(60개월), 마음대로 할부 5.9%(12개월)·5.9%(24개월) / 바이백·스마트 유예 할부 이용 시 엔진 오일 세트 5회 제공 / 한정 수량 특별 할인: 26년 4월까지 생산분 200만 원(iconic 한정), 26년 4월 생산분 최대 100만 원(iconic 제외), 26년 5,6,7,8,9월 생산분 최대 70만 원 / 기본 혜택: 전시차 할인 20만 원, 재구매 고객 최대 130만 원(신차 구매 또는 중고차 구매·보유 이력 4회 이하 50만 원 / 5회 이상 100만 원 / 신차 제휴 할부 서비스 재이용 시 30만 원)"
+  },
+  {
+   "category": "benefit",
+   "name": "Arkana 12월 이달의 구매 혜택",
+   "model": "Arkana",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "url": "https://kor.renault.co.kr/hybrid-cars/arkana/services-and-finance.jsp",
+   "conf": "high",
+   "text": "차량가 가솔린 26,770,000원부터(iconic) / 월 할부금 254,000원부터(가솔린 iconic, 바이백형 36개월, 금리 6.9%, 잔가율 59%, 선수율 20%) / 금리: 정액불 할부 0%(~36개월)·5.6%(~36개월)·6.4%(~60개월)·6.6%(~72개월), 바이백 할부 6.9%(36개월)·7.5%(48개월)·7.5%(60개월), 마음대로 할부 6.9%(12개월)·6.9%(24개월) / 모빌라이즈파이낸셜서비스 할부(정액불·바이백) 이용 시 가솔린 100만 원 혜택 / 이달의 특별 혜택: 유류비 100만 원 지원 / 기본 혜택: 전시차 할인 20만 원, 재구매 고객 최대 130만 원(신차 구매 또는 중고차 구매·보유 이력 4회 이하 50만 원 / 5회 이상 100만 원 / 신차 제휴 할부 서비스 재이용 시 30만 원)"
+  },
+  {
+   "category": "event",
+   "name": "르노 X CGV 단독 시승 이벤트",
+   "model": "Filante",
+   "period": "2026-12-04 ~ 2026-12-31",
+   "url": "https://kor.renault.co.kr/discover-renault/event.jsp?t_seq=9528",
+   "conf": "high",
+   "text": "르노 필랑트 누아르 에디션 CGV 단독 시승 이벤트 / 시승 신청(이벤트 페이지 '시승 신청' 완료) 고객 중 매일 40명 추첨 CGV 팝콘 콤보 쿠폰(12월 4일~31일) / 2027년 1월 31일까지 시승 완료 고객 중 추첨 45명 CGV 영화관람권(일반 2D, 1인 2매) / 르노 안심가득 윈터페스타 이벤트"
+  }
+ ]
+}

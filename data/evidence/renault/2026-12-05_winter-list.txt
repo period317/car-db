@@ -1,0 +1,11 @@
+# url: https://kor.renault.co.kr/discover-renault/event/winter-list.jsp
+# captured: 2026-12-05T11:45:00
+# method: 내장 브라우저 innerText. 홈 '이벤트' 메뉴(kor.renault.co.kr/discover-renault/event/list.jsp)가 이 페이지(르노 안심가득 윈터페스타)로 이동. 2026-12 사이트 개편(예전 /ko/inside/salesfesta_list.jsp 는 404)
+---
+르노 안심가득 윈터페스타
+이벤트
+당첨자발표
+르노 X CGV 단독 시승 이벤트
+기간 : 2026년 12월 4일 ~ 31일
+르노 안심가득 골든벨
+기간 : 2026년 12월 1일 ~ 15일

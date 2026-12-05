@@ -87,9 +87,10 @@ def won(n):
     return f"{n / 10000:,.0f}만원" if n >= 10000 else f"{n:,}원"
 
 def month_of(r):
-    """기준년월 = 수집한 달. 혜택 기간이 그 달과 겹치는지는 period_status로 따로 적는다."""
+    """기준년월 = 대상 월(가장 최근 수집 월, TARGET_YM). 혜택 기간이 그 달과 겹치는지는 period_status로 따로 적는다.
+    (2026-12-05: 예전에는 파일별 수집 월로 판정해, 새 달에 다시 읽지 못한 브랜드의 지난달 혜택이 '기준월 해당'으로 남았다)"""
     c = r.get("captured") or ""
-    ym = c[:7] if c else None
+    ym = TARGET_YM if c else None
     ps, pe = r.get("period_start"), r.get("period_end")
     if not ym or not (ps or pe):
         return ym, "기간 미표기"
@@ -330,7 +331,7 @@ SCOPE = json.load(open(scope_path, encoding="utf-8")).get("rules", []) if os.pat
 def scope_reason(x):
     for r_ in SCOPE:
         if r_["brand_id"] == x["brand_id"] and r_["name_contains"] in (x.get("event_name") or x.get("title") or ""):
-            return "범위 밖(11월 구매 혜택이 아님): " + r_["reason"]
+            return "범위 밖(월별 신차 구매 혜택이 아님): " + r_["reason"]
     return None
 excluded = []
 kept = []

@@ -1,0 +1,478 @@
+{
+ "meta": {
+  "brand_id": "hyundai",
+  "source_url": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
+  "page_updated": "2026년 12월 출고기준 ('26.11.30 업데이트)",
+  "captured": "2026-12-05",
+  "method": "Playwright(headless Chrome) innerText(이달의 구매 혜택, 이벤트 상세 15건) + 내장 브라우저 javascript_tool(이벤트 목록 3페이지 33건 전수 확인).",
+  "scope": "승용 차종 탭 38개(11월 37개 → 12월 38개). 상용 탭, 모델별 열기 상세는 미수집.",
+  "units": "price_min_manwon=시작가(만원), max_benefit_manwon=최대혜택(만원). 금리할인은 전 모델 '-'.",
+  "related_events": [
+   {
+    "name": "더현대트래블 여행 할인쿠폰",
+    "period": "2026-06-05 ~ 2026-12-31",
+    "url": "https://www.hyundai.com/kr/ko/event"
+   },
+   {
+    "name": "채비 충전 제휴 상품",
+    "period": "2026-05-08 ~ 2026-12-31",
+    "url": "https://www.hyundai.com/kr/ko/event"
+   }
+  ],
+  "other_urls": {
+   "purchase_consult": "https://www.hyundai.com/kr/ko/e/vehicles/purchase-consult",
+   "eco_incentive": "https://www.hyundai.com/kr/ko/e/vehicles/eco-incentive",
+   "purchase_guide": "https://www.hyundai.com/kr/ko/e/vehicles/purchase-guide",
+   "branches": "https://www.hyundai.com/kr/ko/e/customer/branch"
+  },
+  "recheck_2026_12_05": "12월 전환: 이달의 구매 혜택 26.11.30 업데이트. 이벤트 목록 33건. 신규: 그랜저·싼타페·포터 LPDI 무이자, 아반떼 무료 시승권(시승), 싼타페 Early Pass, 아반떼 N 모노크롬 출시, WISHING STAR, 파킹프렌즈 연말 쿠폰. 11월로 끝나 목록에서 빠진 것: 싼타페·팰리세이드 무이자, 트럭/버스 K-세일페스타, 부산엑스더스카이, 앱 리뷰, 아반떼 입고 기념 등."
+ },
+ "offers": [
+  {
+   "model": "쏘나타 디 엣지",
+   "price_min_manwon": 2876,
+   "max_benefit_manwon": 170
+  },
+  {
+   "model": "쏘나타 디 엣지 Hybrid",
+   "price_min_manwon": 3328,
+   "max_benefit_manwon": 170
+  },
+  {
+   "model": "디 올 뉴 아반떼",
+   "price_min_manwon": 2398,
+   "max_benefit_manwon": 400,
+   "k_sale_festa": true
+  },
+  {
+   "model": "디 올 뉴 아반떼 Hybrid",
+   "price_min_manwon": 2942,
+   "max_benefit_manwon": 293,
+   "k_sale_festa": true
+  },
+  {
+   "model": "더 뉴 그랜저",
+   "price_min_manwon": 4245,
+   "max_benefit_manwon": 360,
+   "k_sale_festa": true
+  },
+  {
+   "model": "더 뉴 그랜저 Hybrid",
+   "price_min_manwon": 4833,
+   "max_benefit_manwon": 510,
+   "k_sale_festa": true
+  },
+  {
+   "model": "그랜저",
+   "price_min_manwon": 3852,
+   "max_benefit_manwon": 610
+  },
+  {
+   "model": "그랜저 Hybrid",
+   "price_min_manwon": 4417,
+   "max_benefit_manwon": 510
+  },
+  {
+   "model": "아반떼",
+   "price_min_manwon": 2062,
+   "max_benefit_manwon": 120
+  },
+  {
+   "model": "아반떼 Hybrid",
+   "price_min_manwon": 2555,
+   "max_benefit_manwon": 120
+  },
+  {
+   "model": "디 올 뉴 투싼",
+   "price_min_manwon": 3140,
+   "max_benefit_manwon": 50
+  },
+  {
+   "model": "디 올 뉴 투싼 Hybrid",
+   "price_min_manwon": 3615,
+   "max_benefit_manwon": 50
+  },
+  {
+   "model": "팰리세이드",
+   "price_min_manwon": 4478,
+   "max_benefit_manwon": 380
+  },
+  {
+   "model": "팰리세이드 Hybrid",
+   "price_min_manwon": 5077,
+   "max_benefit_manwon": 430
+  },
+  {
+   "model": "베뉴",
+   "price_min_manwon": 1994,
+   "max_benefit_manwon": 100
+  },
+  {
+   "model": "코나",
+   "price_min_manwon": 2393,
+   "max_benefit_manwon": 120
+  },
+  {
+   "model": "코나 Hybrid",
+   "price_min_manwon": 2938,
+   "max_benefit_manwon": 120
+  },
+  {
+   "model": "싼타페",
+   "price_min_manwon": 3657,
+   "max_benefit_manwon": 400,
+   "k_sale_festa": true
+  },
+  {
+   "model": "싼타페 Hybrid",
+   "price_min_manwon": 4022,
+   "max_benefit_manwon": 450,
+   "k_sale_festa": true
+  },
+  {
+   "model": "더 뉴 스타리아 리무진 Hybrid",
+   "price_min_manwon": 5980,
+   "max_benefit_manwon": 230
+  },
+  {
+   "model": "ST1",
+   "price_min_manwon": 5738,
+   "max_benefit_manwon": 260
+  },
+  {
+   "model": "더 뉴 스타리아 라운지",
+   "price_min_manwon": 4772,
+   "max_benefit_manwon": 180
+  },
+  {
+   "model": "넥쏘",
+   "price_min_manwon": 7647,
+   "max_benefit_manwon": 470
+  },
+  {
+   "model": "더 뉴 스타리아 라운지 Hybrid",
+   "price_min_manwon": 4499,
+   "max_benefit_manwon": 230
+  },
+  {
+   "model": "더 뉴 스타리아",
+   "price_min_manwon": 3259,
+   "max_benefit_manwon": 180
+  },
+  {
+   "model": "더 뉴 스타리아 Hybrid",
+   "price_min_manwon": 3625,
+   "max_benefit_manwon": 230
+  },
+  {
+   "model": "코나 Electric",
+   "price_min_manwon": 4152,
+   "max_benefit_manwon": 280
+  },
+  {
+   "model": "아이오닉 5",
+   "price_min_manwon": 4735,
+   "max_benefit_manwon": 260
+  },
+  {
+   "model": "더 뉴 스타리아 Electric",
+   "price_min_manwon": 5792,
+   "max_benefit_manwon": 50
+  },
+  {
+   "model": "더 뉴 스타리아 라운지 Electric",
+   "price_min_manwon": 6359,
+   "max_benefit_manwon": 50
+  },
+  {
+   "model": "더 뉴 스타리아 리무진 Electric",
+   "price_min_manwon": 8482,
+   "max_benefit_manwon": 50
+  },
+  {
+   "model": "아반떼 N",
+   "price_min_manwon": 3564,
+   "max_benefit_manwon": 120
+  },
+  {
+   "model": "아이오닉 9",
+   "price_min_manwon": 6759,
+   "max_benefit_manwon": 400
+  },
+  {
+   "model": "더 뉴 아이오닉 6",
+   "price_min_manwon": 4856,
+   "max_benefit_manwon": 260
+  },
+  {
+   "model": "포터 II Electric",
+   "price_min_manwon": 4350,
+   "max_benefit_manwon": 250
+  },
+  {
+   "model": "아이오닉 6 N",
+   "price_min_manwon": 7990,
+   "max_benefit_manwon": 280
+  },
+  {
+   "model": "아이오닉 5 N",
+   "price_min_manwon": 7879,
+   "max_benefit_manwon": 280
+  },
+  {
+   "model": "포터 II",
+   "price_min_manwon": 2141,
+   "max_benefit_manwon": 240
+  }
+ ],
+ "events_extra": [
+  {
+   "name": "그랜저 무이자 프로모션",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "text": "대상: 2026년 12월 1일~12월 31일 그랜저(HEV 포함) 출고 고객(영업용·그랜저 택시 제외) / 모빌리티 표준형 할부 36·48·60개월 무이자(기존 5.4%/5.5%/5.6%) / 고객혜택(이자절감) 더 뉴 그랜저 약 360만·약 490만·약 630만, 더 뉴 그랜저 하이브리드 약 400만·약 550만·약 700만(캘리그래피 트림 차량가 5,310만/5,899만, 선수율 20% 기준) / 현대자동차 전용카드 또는 현대카드 M계열로 선수금 전액 결제(최소 선수율 20%) 필수",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-grandeur-interest-free-2612",
+   "model": "그랜저",
+   "conf": "high"
+  },
+  {
+   "name": "싼타페 무이자 프로모션",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "text": "대상: 2026년 12월 1일~12월 31일 싼타페(Hybrid 포함) 출고 개인/개인사업자 / 60개월 표준형 모빌리티 할부 5.6% → 0% / 고객혜택(이자절감) 싼타페 약 540만, 싼타페 Hybrid 약 580만(캘리그래피 트림 차량가 4,547만/4,877만, 선수율 20% 기준) / 전용카드 또는 현대카드 M계열로 선수금 전액 결제(최소 선수율 20%) 필수",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-santafe-interest-free-2612",
+   "model": "싼타페",
+   "conf": "high"
+  },
+  {
+   "name": "포터 LPDI 무이자 프로모션",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "text": "대상: 2026년 12월 1일~12월 31일 포터 LPDI 출고 개인/개인사업자 / 모빌리티 표준형 저금리 36~60개월 무이자(기존 5.4%/5.5%/5.6%) / 고객혜택(이자절감) 36개월 약 140만, 48개월 약 190만, 60개월 약 250만(차량가 2,380만, 선수율 30% 기준) / 선수금 전액 카드 결제(최소 선수율 30%) 필수",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-porter-lpdi-interest-free-2612",
+   "model": "포터 LPDI",
+   "conf": "high"
+  },
+  {
+   "name": "현대자동차 K-세일 페스타 프로모션",
+   "period": "2026-10-31 ~ 2026-12-31",
+   "text": "혜택 기간 2026년 11월 1일~12월 31일 / 아반떼: 기본 혜택① 기본 100만 할인(가솔린 한정) + 기본 혜택②(100만 상당) 인기사양 무상장착 + 추가 혜택(20만 상당) 바디케어 or 워런티 플러스 + 토탈 카 케어 혜택(60만 상당), 총 최대 약 280만 / 그랜저: 기본 혜택(140만 상당) 인기사양 무상장착 + 추가 혜택(100만 상당) 최대 100만 할인(하이브리드 한정) + 토탈 카 케어 혜택(60만 상당), 총 최대 약 300만, 그랜저 캘리그래피 100만 추가 할인 / 싼타페: 기본 100만 할인 + 추가 혜택(100만 상당) 최대 100만 할인 + 토탈 카 케어 혜택(60만 상당), 총 최대 약 260만 / 그랜저·싼타페 추가 혜택은 즉시 출고 가능 모델 한정 / 올해까지 하이브리드 구매 시 최대 106만 수준 세제 혜택 추가 적용 가능 / 현대자동차 전시장 방문 이벤트(2026년 12월 1일~12월 31일): 1등 2명 LG전자 하이드로타워(12월 출고 고객 대상 추첨), 2등 50명 오토카지 프리미엄 손세차 1회 이용권, 3등 200명 조구만 스페셜 에디션 4종 세트, 4등 전원 현대자동차 고급 브랜딩 담요",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-k-sale-festa-202611",
+   "model": null,
+   "conf": "high"
+  },
+  {
+   "name": "더 뉴 싼타페 Early Pass(사전등록) 이벤트",
+   "period": "2026-12-03 ~ 2026-12-31",
+   "text": "일정: 2026년 12월 3일~계약개시 당일, 싼타페에 관심 있는 고객 누구나 사전등록 / 경품: 국민관광상품권 500만원(1명), 닌텐도 스위치 2(5명), 주유상품권 5만원(50명) / 구매고객 추가 혜택: 27년 1월 31일까지 더 뉴 싼타페 출고 완료 고객 전원(개인/개인사업자) 한정판 양 허그벨트 증정",
+   "url": "https://www.hyundai.com/kr/ko/event/event-the-new-santafe-earlypass-202612",
+   "model": "더 뉴 싼타페",
+   "conf": "high"
+  },
+  {
+   "name": "쏘나타 디 엣지 • 더 뉴 스타리아 X 현대차 전용카드 프로모션",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "text": "대상: 2026년 12월 1일~12월 31일 쏘나타 디 엣지/쏘나타 디 엣지 Hybrid/더 뉴 스타리아/더 뉴 스타리아 Hybrid 출고 개인·개인사업자(쏘나타 택시, 더 뉴 스타리아 Electric 제외) / 현대자동차 전용카드로 1천만원 이상 결제 및 블루 세이브-오토 이용 시 25만 차량가 즉시 할인 + 25만 카드 캐시백 = 50만 / 다른 카드 프로모션과 중복 불가",
+   "url": "https://www.hyundai.com/kr/ko/event/event-sonata-staria-hyundaicard-special-benefit",
+   "model": "쏘나타 디 엣지, 더 뉴 스타리아",
+   "conf": "high"
+  },
+  {
+   "name": "내 차 지금 시세는 얼마? 트레이드인 12월 혜택 안내",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "text": "현대인증중고차 트레이드인 최대 250만원 추가 혜택 / 10년·15만Km 이내 중고차 매각 시(현대·제네시스 매각 / 타사 매각): 현대 내연기관 승용·RV 50만원 / 30만원, 현대 하이브리드(그랜저, 싼타페, 팰리세이드, 스타리아) 100만원 / 50만원, 현대 전기차(아이오닉5, 아이오닉6, 코나, 아이오닉9) 100만원 / 50만원, 넥쏘 200만원 / 100만원, 제네시스 내연기관·전기차 200만원 / 100만원 / 제네시스 한정 전용카드 천만원 이상 결제·세이브오토 이용 시 50만원(25만원 차량 할인 + 25만원 캐시백), 표준형 오토할부 -0.5%p / 노후차(10년 or 15만Km 초과~15년/25만Km 이내): 현대 내연기관 20만원, 아이오닉5·아이오닉6·코나 40만원, 아이오닉9 20만원, 넥쏘 20만원, 제네시스 20만원 / 캐스퍼, 디 올 뉴 투싼, GV80 HEV, GV90, 스타리아 EV, 중대형 상용 신차는 적용 불가",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-tradein-202612",
+   "model": null,
+   "conf": "high"
+  },
+  {
+   "name": "디 올 뉴 아반떼 무료 시승권 이벤트",
+   "period": "2026-12-01 ~ 2026-12-20",
+   "text": "기간: 2026년 12월 1일~12월 20일 / 혜택: 롯데렌터카 G car 아반떼 8시간 무료 시승권(600명 추첨) / 방법: 현대자동차 전시장 방문 후 QR코드 촬영 / 결과 발표 12월 4주차 당첨자 쿠폰 발송 / 아반떼(CN8) 27년식 전용, 제주 지역 및 G car Biz 제외, 대여요금에 한해 적용",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-avante-free-test-drive-pass-2612",
+   "model": "디 올 뉴 아반떼",
+   "conf": "high"
+  },
+  {
+   "name": "디 올 뉴 아반떼 퍼스트 무브 플랜 (First Move Plan)",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "text": "대상: 2026년 12월 1일~12월 31일 디 올 뉴 아반떼(HEV 포함) 출고 개인·개인사업자 / 모빌리티 차량 반납 유예형 할부 36개월 2.8% / 월 납입금 예시: 디 올 뉴 아반떼 모던 월 14만원~, 하이브리드 모던 월 18만~ (차량가 70% 유예·10% 선수율, 트레이드-인 혜택 50만원, 가솔린 D/C 100만원 적용 기준) / 선수금 전액 카드 결제(최소 선수율 1%) 필수",
+   "url": "https://www.hyundai.com/kr/ko/event/event-the-all-new-avante-first-move-plan",
+   "model": "디 올 뉴 아반떼",
+   "conf": "high"
+  },
+  {
+   "name": "현대 EV 렌트/리스 프로모션",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "text": "대상: 아이오닉 5, 아이오닉 6, 아이오닉 9, 코나 일렉트릭 / 24·36·48·60개월 신차 렌트/리스(약정 주행거리 1만km~무제한km/년), ’26년 12월 31일 이전 출고 시 적용 / 기존 렌트/리스 대비 월 납입금 인하, 지자체 보조금이 소진돼도 당사명의 리스 이용 시 렌트/리스 추가보조금 지원(차종별 60개월 예상 월 납입금 기존가·프로모션가 표는 원문 참고)",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-ev-rent-lease",
+   "model": null,
+   "conf": "high"
+  },
+  {
+   "name": "N 고객의, N 고객에 의한, N 고객을 위한 N-FINANCE 렌트/리스",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "text": "대상: 2026년 12월 1일~12월 31일 아반떼 N, 아이오닉 5 N, 아이오닉 6 N 출고 렌트/리스 고객 / 할인: N-FINANCE 전 고객 특별 할인, 12·24개월 선택 시 추가 할인(N-DOUBLE PICK) / 추가 혜택: N 키케이스, 26FW 신상 맨투맨, the Nthusiast 멤버십 이용권, N 퍼포먼스 세차키트(월 납입금 비교표는 원문 참고)",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hmc-n-finance-rent-lease",
+   "model": null,
+   "conf": "high"
+  },
+  {
+   "name": "현대 EV 부담 DOWN + 포터 EV 부담 DOWN + 넥쏘 부담 DOWN",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "text": "대상: 2026년 12월 1일~12월 31일 아이오닉 5, 아이오닉 6, 코나 일렉트릭, 포터 일렉트릭, 넥쏘 출고 개인·개인사업자 / 모빌리티 차량반납 유예형 할부 36개월 2.8%(아이오닉 5·6, 코나 일렉트릭, 포터 일렉트릭), 39개월 1.8%(넥쏘) / 월 납입금 코나 일렉트릭 16만원~, 아이오닉 6 17만원~, 아이오닉 5 20만원~ / 스트레스-프리 패키지: 3년형 EV 바디케어 총 3회 최대 120만원, 자기부담금 지원 총 3회 회당 최대 50만원(아이오닉 5·6, 코나 일렉트릭 대상)",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hmc-ev-burden-promotion",
+   "model": null,
+   "conf": "high"
+  },
+  {
+   "name": "12월 전용카드 신차 구매 혜택",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "text": "대상 카드: Hyundai Mobility카드, Hyundai EV카드, Hyundai Mobility카드(상용차), Hyundai Mobility Platinum카드 / 일시불 최대 2% 블루멤버스 포인트 적립 또는 최대 1% 캐시백(캐시백은 블루 세이브-오토 이용 시, 중복 불가) / 카드 할부: 2~3개월 무이자, 4~15개월 1.0%, 20·30·40·50개월 5.7%, 60개월 5.9% / 블루 세이브-오토(선지급 포인트) 차종별 20만/30만/50만원, 차량 금액 최대 50만원 차감",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hc-purchase-benefits-202612",
+   "model": null,
+   "conf": "high"
+  },
+  {
+   "name": "2027 아반떼 N 모노크롬 트림 출시",
+   "period": "2026-11-27 ~ 2026-12-31",
+   "text": "기간: 2026년 11월 27일~12월 31일 / 대상: 이벤트 기간 내 아반떼 N 모노크롬 트림 계약 후 ’27년 1월 내 출고 고객(개인/개인사업자) 응모 / 경품: 26 FW N 퍼포먼스 소프트쉘 1벌(추첨 50명) / 당첨자 2027년 2월 중 개별 안내",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai_monochrome-launch-202611",
+   "model": "아반떼 N",
+   "conf": "high"
+  },
+  {
+   "name": "N 고객의, N 고객에 의한, N 고객을 위한 N-FINANCE 할부",
+   "period": "2026-11-27 ~ 2026-12-31",
+   "text": "대상: 2026년 12월 1일~12월 31일 아반떼 N, 아이오닉 5 N, 아이오닉 6 N 출고 개인·개인사업자 / 모빌리티 36개월 차량 반납 유예형 할부(최대 유예율 89.7% 아반떼 N, 89.9% 아이오닉 5 N·아이오닉 6 N) / 월 납입금 아반떼 N 월 17만원~, 아이오닉 5 N 월 34만원~, 아이오닉 6 N 월 32만원~(아반떼 N 금리 6.3%, 아이오닉 5N·6N 금리 5.8%·D/C 100만원 기준) / 현대캐피탈 신차할부 금리 5.6~8.4%, 중도상환 수수료 0~2% / 최소 선수율 10%",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hmc-n-finance-easy-terms",
+   "model": null,
+   "conf": "high"
+  },
+  {
+   "name": "현대자동차가 준비한 운전결심만의 전용혜택!",
+   "period": "2026-10-01 ~ 2026-12-31",
+   "text": "혜택: 운전결심 운전연수 결제 시 3만원 즉시 할인(신용카드 결제) / 연수 고객이 아반떼·쏘나타·코나(코나 EV 포함) 구매 시 20만원 캐시백(2026-12-31까지 출고, 현대차 전용카드 소지 고객) / 500만원 이상 결제·블루 세이브-오토 30만 이용 시 블루핸즈 정비할인 5만원 쿠폰 2매, 마이현대 카라이프 5만원 쿠폰 2매 / 국민카드 신차 1천만원 이상 결제 시 1.3% 청구할인 / 보험 가입 혜택 최대 3만원(원문 참고)",
+   "url": "https://www.hyundai.com/kr/ko/event/event-app-yesdrive-benefit-only-hmc-2026-4q",
+   "model": null,
+   "conf": "high"
+  },
+  {
+   "name": "현대자동차 어드밴티지 프로그램",
+   "period": "2026-01-01 ~ 2026-12-31",
+   "text": "대상: 순수 개인 고객(사업자 등록 고객 제외), 승용/RV 전 차종(제네시스·전기차·수소전기차·상용 제외) / 차종교환: 출고 후 30일 이내, 주행 3,000km 이내, 수리비·원상복구비 30만원 미만 / 신차교환: 출고 후 1년 이내 차대차 사고, 수리비가 신차 구입가의 30% 이상, 본인과실 50% 미만 / 안심할부: 표준형 선수율 10% 이상·할부 최대 36개월·연 20,000km 이내, 반납 시 잔여할부금 면제",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-adventage-program-2026",
+   "model": null,
+   "conf": "high"
+  },
+  {
+   "name": "현대자동차 X 직트럭 트레이드인 프로모션",
+   "model": null,
+   "period": "2026-10-20 ~ 2026-12-31",
+   "url": "https://www.hyundai.com/kr/ko/event/event-zigrtruck-tradein-2610",
+   "conf": "high",
+   "text": "대상: 직트럭으로 2.5톤 이상 중고트럭을 매각하고 현대 트럭(마이티, 파비스, 뉴파워트럭, 엑시언트) 신차를 구매하는 고객 / 현대 구매 할인 100만원 + 출고 후 직트럭 캐시백: 직접매입 100만원(총 200만원), 개인거래 30만원(총 130만원) / 기간 2026-10-20~12-31"
+  },
+  {
+   "name": "N 택시 인제스피디움 차량 구매 혜택",
+   "model": null,
+   "period": "2026-05-08 ~ 2026-12-30",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-n-taxi-2605.html",
+   "conf": "high",
+   "text": "대상: 인제스피디움 'N 서킷 택시' 또는 'N 드리프트 택시' 체험 후 2026년 N 차량(아반떼 N, 아이오닉 5 N, 아이오닉 6 N)을 구매·출고한 고객 / 혜택: 인제스피디움 호텔 숙박권 1매(수페리어 더블/트윈), 인제스피디움 스포츠 주행권 3매, the Nthusiast 멤버십 유료 회원권(멤버십 혜택은 2026년 6월까지 출고자 한정) / 프로모션 기간 2026년 4월~12월"
+  },
+  {
+   "name": "차차 알아보기 룰렛 이벤트",
+   "model": "디 올 뉴 투싼",
+   "period": "2026-11-16 ~ 2026-12-21",
+   "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-roulette-2611-event",
+   "conf": "high",
+   "text": "퀴즈 풀기 + 체험 택 1(디 올 뉴 투싼 견적내기 / 시승해보기 / 전시장 방문 예약하기) 완료 후 캡처본 업로드하면 룰렛 응모 / 경품: 에어팟 5 3명, 배달의 민족 기프티콘 100명, 커피 기프티콘 300명(선착순, 경품 소진 시 조기 종료) / 응모 기간 26년 11월 12일 ~ 26년 12월 21일(목록 게시 기간 2026-11-16 ~ 2026-12-21) / 디 올 뉴 투싼 외 차종 무관하게 참여 가능 / 시승·전시장 방문 신청 후 취소·미방문 시 경품 지급 취소"
+  },
+  {
+   "name": "WISHING STAR 별똥별의 귀환 이벤트",
+   "period": "2026-12-02 ~ 2026-12-31",
+   "text": "브랜드 캠페인 영상·소원 남기기 경품 이벤트(차량 구매 조건 없음)",
+   "url": "https://www.hyundai.com/kr/ko/event/event-wishing-star-2026",
+   "model": null,
+   "conf": "medium"
+  },
+  {
+   "name": "파킹프렌즈 연말 기념 쿠폰 증정 이벤트",
+   "period": "2026-12-01 ~ 2027-01-31",
+   "text": "(상세 미수집) 블루멤버스 회원 대상 제휴 쿠폰 이벤트",
+   "url": "https://www.hyundai.com/kr/ko/event",
+   "model": null,
+   "conf": "medium"
+  },
+  {
+   "name": "르르르 디스플레이 테마 구매 인증 이벤트!!",
+   "period": "2026-11-09 ~ 2026-12-06",
+   "text": "(상세 미수집) 디스플레이 테마 구매 인증 이벤트",
+   "url": "https://www.hyundai.com/kr/ko/event",
+   "model": null,
+   "conf": "medium"
+  },
+  {
+   "name": "홈충전기 구독 서비스, 마이홈차저",
+   "period": "2026-09-30 ~ 2026-12-31",
+   "text": "(상세 미수집)",
+   "url": "https://www.hyundai.com/kr/ko/event",
+   "model": null,
+   "conf": "medium"
+  },
+  {
+   "name": "현대 제네시스 셀렉션 친구초대 이벤트",
+   "period": "2026-07-27 ~ 2026-12-10",
+   "text": "(상세 미수집)",
+   "url": "https://www.hyundai.com/kr/ko/event",
+   "model": null,
+   "conf": "medium"
+  },
+  {
+   "name": "현대차증권 X 현대자동차 제휴 프로모션 출시 이벤트",
+   "period": "2026-07-10 ~ 2026-12-11",
+   "text": "(상세 미수집)",
+   "url": "https://www.hyundai.com/kr/ko/event",
+   "model": null,
+   "conf": "medium"
+  },
+  {
+   "name": "한화손보 캐롯 전기차 긴급 출동 충전 특약 런칭",
+   "period": "2026-05-25 ~ 2026-12-31",
+   "text": "(상세 미수집)",
+   "url": "https://www.hyundai.com/kr/ko/event",
+   "model": null,
+   "conf": "medium"
+  },
+  {
+   "name": "블루링크 스토어 X 현대해상 제휴 프로모션",
+   "period": "2026-04-06 ~ 2027-03-31",
+   "text": "(상세 미수집)",
+   "url": "https://www.hyundai.com/kr/ko/event",
+   "model": null,
+   "conf": "medium"
+  },
+  {
+   "name": "현대 EV, 넥쏘 오너 대상 현대백화점 우수고객 혜택 제공 이벤트",
+   "period": "2026-01-19 ~ 2026-12-31",
+   "text": "(상세 미수집)",
+   "url": "https://www.hyundai.com/kr/ko/event",
+   "model": null,
+   "conf": "medium"
+  },
+  {
+   "name": "KB손해보험 다이렉트 자동차보험 가입하고 주유권 받아가세요.",
+   "period": "2026-01-01 ~ 2026-12-31",
+   "text": "(상세 미수집)",
+   "url": "https://www.hyundai.com/kr/ko/event",
+   "model": null,
+   "conf": "medium"
+  },
+  {
+   "name": "드라이빙라운지 X 다이치 안전 캠페인",
+   "period": "2025-12-08 ~ 2026-12-07",
+   "text": "(상세 미수집)",
+   "url": "https://www.hyundai.com/kr/ko/event",
+   "model": null,
+   "conf": "medium"
+  }
+ ]
+}

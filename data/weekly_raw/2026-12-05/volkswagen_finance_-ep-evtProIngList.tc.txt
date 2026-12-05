@@ -1,0 +1,358 @@
+
+ .main_menu_list>li:not(:first-child) {max-height: 30px; overflow: hidden; transition: max-height 0.4s ease;}
+ .menu_list>li:not(:last-child) {margin-right: 10px;}
+ #_header { height: calc(80vw * 9 / 16 - 140px);}
+}
+ /* 2025.05.23 [Enhancement] [AP-000445] 브랜드 웹사이트 업데이트 요청 - 연관성 부서 없음 by ksyoon */
+ $( document ).ready(function() {
+ vwfsCommon.doAjax({
+ url : "/mn/mainImage",
+ data : {"BRDCLSCDE" : "DPCD00105", "MNUCLSCDE" : "WEB"},
+ contentType: vwfsCommon.JsonContentType
+ }, sCallbackFn = function(data){
+ if( data.FNMFLDVAL == null || data.FNMFLDVAL == "" ){
+ $("#header_bg").prop("src", "/audi/brand/images/content/header_bg.jpg");
+ }else{
+ $("#header_bg").prop("src", "/upload/wm/"+data.FNMFLDVAL);
+ }
+ if( data.URL != null && data.URL != "" ){
+ $("#header_bg").wrapAll("<a href="+ data.URL + ">");
+ }
+ }, eCallbackFn = function(error) {
+ alert('type :' + error.type + '\r\n' + 'code : ' + error.code + '\r\n' + 'message : ' + error.message);
+ });
+ });
+ /*//2025.05.23 [Enhancement] [AP-000445] 브랜드 웹사이트 업데이트 요청 - 연관성 부서 없음 by ksyoon */
+ /* R-007754 [WCS 업데이트] 웹사이트 메인 이미지 변경 기능 개발 - 연관성 부서 없음 by ksYoon
+ 2025.05.23 [Enhancement] [AP-000445] 브랜드 웹사이트 업데이트 요청 - 연관성 부서 없음 by ksyoon -- 기존 로직 주석처리
+ $( document ).ready(function() {
+ if( "" == null || "" == "" ){
+ $("#header_bg").prop("src", "/audi/brand/images/content/header_bg.jpg");
+ }else{
+ $("#header_bg").prop("src", "/upload/wm/");
+ }
+ });
+ */
+ Home
+ 상품 안내
+ 할부상품
+ 클래식 할부금융
+ Buy back 할부금융
+ 리스상품
+ 금융리스
+ 운용리스
+ 렌트상품
+ 장기렌트
+ 프리미엄 케어 서비스
+ 바디 프로텍션
+ 파츠 프로텍션
+ 자기부담금 지원 프로그램
+ 세이프플랜
+ 신차 교환 프로그램
+ 상품 비교
+ 이벤트 프로모션
+ 진행 중인 이벤트/프로모션
+ 종료된 이벤트/프로모션
+ V-견적내기
+ V-견적내기
+ V-click
+ V-click 안내
+ V-click 시작하기
+ APP 다운로드
+ 마이페이지
+ 계약 관리
+ 계약리스트
+ 거래내역 조회
+ 확인서 발급
+ 계약정보 변경
+ 회원정보 관리
+ 차량정보 관리
+ 차량관리/등록
+ 운행현황
+ 점검항목
+ 견적/상담 관리
+ 내 견적 보관함
+ 상담/문의 내역
+ 1:1 문의하기
+ 개인(신용)정보 동의·조회
+ 개인(신용)정보 동의 현황
+ 이용/제공 현황 조회 및 기타
+ 고객센터
+ 공지사항
+ FAQ
+ 고객 상담/문의
+ 리콜안내
+ 채무조정 안내
+ 기한이익상실예정공시
+ 메뉴
+ 상품 안내
+ |
+ 이벤트 프로모션
+ |
+ V-견적내기
+ |
+ V-click
+ |
+ 마이페이지
+ |
+ 로그인
+ |
+ 회원가입
+ |
+ 인증서관리
+ const windowWidth = window.innerWidth;
+ const windowHeight = window.innerHeight;
+ //alert(window.innerWidth);
+ //alert(window.innerHeight);
+ $(".premiumCareService_list").one("click",function(){
+ $(this).addClass("active");
+ $(this).css("max-height","180px");
+ });
+ $(".premiumCareService_list").click(function(){
+ //$(this).addClass("active");
+ var hasClass = $("li").hasClass("active");
+ if(windowHeight <= 1280 || windowWidth <= 558){
+ if(hasClass){
+ $(this).css("max-height","300px");
+ // $(this).removeClass("active");
+ }else{
+ $(this).removeClass("active");
+ $(this).css("max-height","30px");
+ }
+ }else{
+ if(hasClass){
+ $(this).css("max-height","180px");
+ // $(this).removeClass("active");
+ }else{
+ $(this).removeClass("active");
+ $(this).css("max-height","25px");
+ }
+ }
+ });
+ $(document).ready(function(){
+ $("#listEvent li a").on("click", function(e){
+ e.preventDefault ? e.preventDefault() : (e.returnValue = false);
+ $("#evtPmtSeq").val($(this).attr('href'));
+ $("#evtProIngListForm").attr('action','/ep/evtProIngView');
+ vwfsCommon.doSubmit("evtProIngListForm");
+ }); 
+ $("#event").on("change", function(){
+ $('#page').val(1);
+ $("#evtProIngListForm").attr('action','/ep/evtProIngList');
+ vwfsCommon.doSubmit("evtProIngListForm");
+ });
+ });
+var goPage = function(page){
+ $('#page').val(page);
+ $("#evtProIngListForm").attr('action','/ep/evtProIngList');
+ vwfsCommon.doSubmit("evtProIngListForm");
+ };
+ 진행중인 이벤트/프로모션
+ 아우디 파이낸셜 서비스의 특별한 금융 프로모션과 고객 이벤트입니다.
+ HOME/Event/Promotion/진행 중인 이벤트/프로모션
+ 전체
+ 이벤트
+ 프로모션
+ 전체
+ E
+ 아우디파이낸셜서비스 재구매 이벤트
+ 2025.12.08 ~ 2026.12.31
+<iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K33WHMD"
+height="0" width="0" style="display:none;visibility:hidden"></iframe>
+ /************************************** 관리자팝업 시작 *********************************************/
+ // 오늘하루보지않기
+ var closePopAdmin = function(obj){
+ var id = $(obj).attr('id');
+ var seq = $(obj).attr('data-seq');
+ //쿠키관련 로직 제거 R-017296 by sjham
+ //setCookie('popupSeq'+seq,'popupSeq' + seq,1440); //분단위 호출
+ popup.close($('#popupSeq'+seq));
+ };
+ // 쿠키체크
+ var checkCookieAdminPopup = function(cookieName){
+ var startIndex;
+ //쿠키관련 로직 제거 R-017296 by sjham
+ /*
+ var cookie = document.cookie;
+ if(cookie.length > 0){
+ startIndex = cookie.indexOf(cookieName);
+ if(startIndex != -1){
+ return true;
+ }else{
+ return false;
+ }
+ }else{
+ return false;
+ }
+ */
+ return false;
+ };
+ /************************************** 관리자팝업 종료 *********************************************/
+ $(function(){
+ //2024.06.21 R-006615_홈페이지 로그인후 영업사원 & FA의 경우 팝업 미노출-관련부서 없음 by ksYoon
+ var gCUSFLDCFN20 = '' == "" ? "N" : '';
+ var gCUSFLDCFN21 = '' == "" ? "N" : '';
+ if( gCUSFLDCFN20 == "N" && gCUSFLDCFN21 == "N" ){
+ vwfsCommon.doAjax({
+ url : "/company/selectPopAdminAjaxCompany",
+ data : {"dspEvtCde":"DPCD06004"}
+ }, 
+ callbackFn = function(data){
+ if (data != null && data.resultList != null &&data.resultList.length > 0) {
+ for (var i=0;i<data.resultList.length;i++) {
+ var popObj = data.resultList[i];
+ var nWidth = 400;
+ var nHeight = 450;
+ if (popObj.sizBasYon == "N") {
+ nWidth = popObj.widSizVal;
+ nHeight = popObj.heiSizVal;
+ }
+ var nTop = 100;
+ var nLeft = 100;
+ if (data.resultList.length == 1) {
+ if (popObj.pntBasYon == "Y") {
+ nTop = Math.ceil(( window.screen.height - nHeight) /2);
+ nLeft = Math.ceil(( window.screen.width - nWidth) /2);
+ } else {
+ nTop = popObj.topPntVal;
+ nLeft = popObj.lftPntVal;
+ }
+ } else {
+ nLeft = nLeft+(nWidth*i)+(i > 0 ? 10 : 0);
+ }
+ var html = "";
+ html += "<div id='popupSeq"+(i+1)+"' class='popup-wrap popup-admin-write' style='top:"+nTop+"px;left:"+nLeft+"px;'> ";
+ html += " <div class='popup-section'> ";
+ html += " <div class='inner' > ";
+ html += " <div class='content' style='width:"+nWidth+"px;height:"+nHeight+"px'> ";
+ html += " <a href='"+popObj.trgLnkVal+"'> ";
+ html += " <img src='/upload/wm/"+popObj.pceImgVal+"' style='width:"+nWidth+"px;height:"+nHeight+"px'alt=''> ";
+ html += " </a> ";
+ html += " </div> ";
+ html += " <div class='footer'> ";
+ html += " <div class='inp'> ";
+ html += " </div> ";
+ html += " <a class='close' href='#' onClick='popup.close($(\"#popupSeq"+(i+1)+"\")); return false;'>닫기</a> ";
+ html += " </div> ";
+ html += " </div> ";
+ html += " </div> ";
+ html += "</div> ";
+ $('#adminPopDiv').html($('#adminPopDiv').html()+html);
+ }
+ }
+ $('#adminPopDiv').show();
+ });
+ }
+ });
+ 온라인 상담 문의
+ 고객센터
+ 1588-8310
+ V-click 전용상담
+ 1588-0173
+ 온라인 1:1 문의 진행
+ 자세히 보기
+ 2026년 7월 기준으로 폭스바겐파이낸셜서비스코리아㈜가 제공하는 금융 브랜드인 아우디파이낸셜서비스 이용 시 해당 월에만 적용되며, 조기 마감 및 기간에 따라 변동될 수 있습니다.
+ 상기 견적은 실제 견적과 일부 차이가 발생할 수 있습니다.
+ 계약 체결 전 상품설명서 및 약관 내용을 반드시 확인해 주시기 바랍니다.
+ 할부금융 조건
+ 신차대상 할부 금융상품은 최저금리 0% / 최고금리 10.2% /중도상환수수료 최대 1.59% / 연체이자율: 약정금리 + 최대 3%, 법정 최고금리 20% 이내(고객의 신용도에 따라 차등)
+ 신차대상 잔가보장형 할부 금융상품은 최저금리 0% / 최고금리 10.2% /중도상환수수료 최대 1.59% / 연체이자율: 약정금리 + 최대 3%, 법정 최고금리 20% 이내(고객의 신용도에 따라 차등)
+ 중고차 대상 할부금융상품은 최저금리 0% / 최고금리 19.9% / 중도상환수수료 최대 1.59% / 연체이자율: 약정금리 + 최대 3%, 법정 최고금리 20% 이내(고객의 신용도에 따라 차등)
+ 금융리스 조건
+ 신차 대상 금융리스 최저금리는 연 0% / 최고 금리는 연 10.2% / 연체이자율: 약정금리 + 최대 3%, 법정 최고금리 20% 이내 (고객의 신용도에 따라 차등)
+ 중고차 대상 금융리스 최저금리는 연 0% / 최고 금리는 연 19.9% / 연체이자율: 약정금리 + 최대 3%, 법정 최고금리 20% 이내 (고객의 신용도에 따라 차등)
+ 금융리스 규정손해 배상금은 미회수원금의 최고 2.2 %이며, 1개월 경과 시마다 0.01% 차감 적용됩니다. (약정금리는 상법상 상사법정이율과 상호금융 가계자금대출금리*중 높은 금리 적용, *한국은행에서 매월 발표하는 가장 최근의 비은행 금융기관 가중평균대출금리, 신규대출 기준)
+ 운용리스 조건
+ 운용리스 중도 해지 및 차량 매입 시: 규정손해배상금 [미회수원금x10%] (1개월 경과 시마다 0.05%p 차감)
+ 운용리스 중도 해지 및 차량 반환 시: 중도해지손해배상금 [미회수원금x40%](1개월 경과 시마다 0.5%p 차감)
+ 운용리스 연체이자율: 24% 단, 할부, 리스 상품의 연체발생 시점에 약정금리가 없는 경우 아래와 같이 적용함
+ 원리금 상환방법: 분할상환(원리금균등) 
+ 이자율 산출기준: 대출금리는 원가요소와 마진(목표이익률)을 반영하여 결정됩니다. 원가요소는 신용원가, 업무원가, 조달원가 및 자본원가 등으로 구분하여 금융회사가 합리적인 기준에 따라 체계적으로 산정하며, 기준금리는 이러한 원가요소에 목표이익률을 감안하여 산정합니다. 고객에게 실제 적용되는 약정금리는 기준금리에 프로모션 등에 의한 조정금리 등을 반영하여 적용합니다. 결정된 대출금리는 고정 / 변동 금리이며, 개별약정에 의해 별도로 정한 항목(변동금리대출의 기준금리 등) 이외에는 대출만기일까지 동일하게 적용 됩니다.
+ 금리정보는 금리 산출시점 기준으로 산정됐으며, 정확한 최신 금리정보는 해당 금융기관 홈페이지 또는 영업점에서 확인해 주시기 바랍니다.
+ 이자 부과시기: 이자 납입일을 정하여 일정주기(매월 등)마다 이자를 납입하며,기타 이자납입방법은 대출거래약정서 참조하여 주시기 바랍니다.
+ 별도 취급 수수료 없음
+ 리스승계수수료: 최소 0원 ~ 최대 250만원 / 미회수원금 x 승계수수료율(1.2%) x (1개월 경과 시마다 0.01%p 차감)
+ 반환지연금: [일리스료+(일리스료 x 반환지연금율(24%)] x 경과일 수
+ 근저당 설정은 고객의 개인신용평점에 따라 차등 적용 될 수 있으며, 근저당 설정비용은 당사부담, 해지비용은 고객부담입니다. • 인지세는 5천만원 초과시 당사와 고객이 각 50%씩 부담합니다.
+ 자세한 사항은 가까운 전시장 및 금융상담전문가에게 문의해 주시기 바랍니다.
+ 상환능력에 비해 대출금이 과도할 경우, 귀하의 개인신용평점이 하락할 수 있습니다.
+ 개인신용평점 하락 시 금융거래와 관련된 불이익이 발생할 수 있습니다.
+ 일정기간 원리금(또는 대출금, 납부대금 등)을 연체할 경우, 모든 원리금을 변제할 의무가 발생할 수 있습니다.
+ 대출취급이 부적정한 경우(연체금 보유, 신용점수 등 낮음) 대출이 제한될 수 있습니다.
+ 담보 물건, 담보 종류 등에 따라 대출조건이 차등 적용되며, 담보물이 부적합할 경우 대출이 제한될 수 있습니다.
+ 금융소비자는 금소법 제19조 제1항에 따라 해당상품 또는 서비스에 대하여 설명을 받을 권리가 있으며, 그 설명을 듣고 내용을 충분히 이해한 후 거래하시기 바랍니다.
+ 당사는 법령 및 내부통제기준에 따른 광고 관련 절차를 준수합니다.
+ 금리산출시점 : 2026.07
+ 여신금융협회 심의필 제 2026 – C1h – 08834호(2026.07.01 ~ 2027.06.30)
+ 폭스바겐파이낸셜서비스코리아㈜ 준법감시인 심의필 제 20260608-001 
+ Volkswagen Financial Services Korea
+ 회사 소개
+ 회사소개
+ Integrity
+ 행동강령
+ 법률 정보
+ 공시자료
+ 이용약관
+ 고객정보보호
+ 영상정보처리기기 운영 관리방침
+ 내부 고발자 제도
+ 채무자 금융지원 운영방안
+ 방문판매원 신원조회(위탁계약을 맺은 수탁자)
+ 금리인하요구권
+ 고객 센터
+ 민원절차안내
+ 상품이용 절차 안내
+ 구비서류 안내
+ 소비자정보포털
+ 고객센터
+ 고객센터
+ 1588-8310
+ V-click 전용상담
+ 1588-0173
+ 09~18시 (토/일요일, 공휴일 휴무)
+ ⓒ2017. Volkswagen Financial Services Korea. All rights reserved.
+ * "Audi Financial Services"는 독일법인인 Volkswagen Financial Services AG 자회사의 통합 브랜드명이며, 폭스바겐파이낸셜서비스코리아
+ 주식회사는 Finance, Leasing, Mobility 서비스를 제공하고, 보험대리점인 폭스바겐인슈어런스서비스코리아 주식회사는 Insurance 서비스를 제공하고 있습니다.
+ 서울특별시 중구 을지로 51, 교원내외빌딩 13층 (04539)
+ //initFamSite();
+ $(function(){
+ $('.popBottom').on('click', function(){
+ var pageUrl = '/brand/tmpl/pop/';
+ var layerId = '';
+ switch ( $(this).attr('id') ) {
+ case 'btmPuNoticeLaw':
+ layerId = 'btmLayerPuNoticeLaw';
+ pageUrl = pageUrl + 'puNoticeLaw.html'; // 법적고지
+ break;
+ case 'btmPuEmailDeny':
+ layerId = 'btmLayerPuEmailDeny';
+ pageUrl = pageUrl + 'puEmailDeny.html'; // 이메일무단수집거부
+ break;
+ }
+ //popup.open($('#' + layerId));
+ viewTemplate(pageUrl, '#' + layerId, '', function(data) {
+ $.templates({tmpl : data});//호출
+ $('#' + layerId).html($.render.tmpl());
+ popup.open($('#' + layerId));
+ $("#btnClose").off("click").on("click", function(){
+ popup.close($('#' + layerId));
+ $('#' + layerId).empty();
+ });
+ });
+ });
+ });
+ //R-005054 아우디 브랜드 웹사이트 업데이트 -연관 부서 없음 by tgkim start
+ //R-004363 홈페이지 및 모바일 홈페이지 방문판매원 신원조회 추가-Sales 메일 추가 by tgkim
+ function visitSalesSearch(){
+ if(!confirm("모집인의 등록번호를 입력해야 조회가 가능하며 해당 정보 조회 시 시차에 따라 조회되는 모집인 정보가 다를 수 있습니다.")){
+ return false;
+ }else{
+ window.open('https://creditloanagent.crefia.or.kr/search/userSearchPage');
+ }
+ }
+ //R-005054 아우디 브랜드 웹사이트 업데이트 -연관 부서 없음 by tgkim end
+ .f_div_module {float:left;margin-right:50px;}
+ .f_title2 {color : #fff; line-height : 21px; font-size : 25px; margin-bottom : 3px;}
+ .f_list2 {margin-top : 20px;}
+ .f_list2 li a span {color : #fff; line-height : 21px; font-size : 15px;}
+ .f_list2 li {margin-bottom : 11px;}

@@ -1,0 +1,23 @@
+{
+ "meta": {
+  "brand_id": "bmw",
+  "captured": "2026-12-05",
+  "index_url": "https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion.html",
+  "test_drive_url": "https://www.bmw.co.kr/ko/fastlane/tda-experience.html",
+  "finance_url": "https://www.bmw.co.kr/ko/bmw-financial-services.html",
+  "method": "Playwright(headless) innerText + 내장 브라우저 fetch",
+  "valid_period_on_page": "2026-12-05 확인: bmw.co.kr 금융 프로모션 하위 8페이지(X 패밀리·iX3·1/2시리즈·X3·5시리즈·XM·7·전기차) 전부 '2026년 11월 30일까지 적용' 문구 그대로 → 12월 혜택으로 쓰지 않음. 12월 모델별 금융 혜택은 BMW파이낸셜서비스(bmwfs.co.kr) 목록에 2026-12-01~12-31로 게시되어 data/offers/finance_bmwfs_2026-12-05.json 에 수집.",
+  "units": "offers 비움(구 핸들러가 10월 기간을 하드코딩하므로 모델별 금융 행은 finance_bmwfs 파일의 events_extra 로만 수집)"
+ },
+ "offers": [],
+ "events_extra": [
+  {
+   "name": "BMW BEV MEMBERSHIP",
+   "model": null,
+   "period": "",
+   "url": "https://www.bmw.co.kr/ko/discover/bmw-bev-membership.html",
+   "conf": "high",
+   "text": "신차 구매 고객 대상 BMW BEV 1주일 시승 기회(타인 양도 불가) / 운전자 만 26세 이상 / 충전비 무료, 통행료 무료, 보험료 무료(본인부담금 최대 100만원) / 시승 라인업: BMW i5 eDrive40, BMW i4 eDrive40 그란 쿠페, BMW iX xDrive45 M 스포츠, BMW iX2 eDrive20 / 상시 프로그램(기간 미표기)"
+  }
+ ]
+}

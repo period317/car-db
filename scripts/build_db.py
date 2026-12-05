@@ -59,10 +59,10 @@ for path in sorted(glob.glob(os.path.join(D, "offers", "*.json"))):
             add("kia", fn, "price", f"{o['model']} 최다판매 트림 가격", o["model"], price=o.get("price"), url=src, conf="high")
             t = flat([o.get("basic"), o.get("special"), o.get("raw_other")])
             add("kia", fn, "benefit", f"{o['model']} 구매혜택", o["model"], text=t, url=src, conf="medium",
-                note="기본혜택은 26년 6~9월 생산분 기준 표기. 라벨 일부 모호")
+                note="기본혜택의 생산월 조건은 페이지 표기를 따름(2026-12: 26년 9월 생산분). 라벨 일부 모호")
     elif bid == "hyundai":
         for o in d["offers"]:
-            add("hyundai", fn, "benefit", f"{o['model']} 11월 구매혜택", o["model"], price=man(o["price_min_manwon"]),
+            add("hyundai", fn, "benefit", f"{o['model']} {_mo}월 구매혜택", o["model"], price=man(o["price_min_manwon"]),
                 maxb=man(o["max_benefit_manwon"]), text=("K-세일 페스타 대상" if o.get("k_sale_festa") else ""),
                 start=MS, end=ME, url=src, conf="high")
         for e in m.get("related_events", []):
@@ -70,12 +70,12 @@ for path in sorted(glob.glob(os.path.join(D, "offers", "*.json"))):
             add("hyundai", fn, "event", e["name"], text=e["period"], start=p[0] if p else None, end=p[1] if len(p) > 1 else None, url=e["url"], conf="high")
     elif bid == "genesis":
         for o in d["offers"]:
-            add("genesis", fn, "benefit", f"{o['model']} 11월 구매혜택", o["model"], price=man(o["base_price_manwon"]),
+            add("genesis", fn, "benefit", f"{o['model']} {_mo}월 구매혜택", o["model"], price=man(o["base_price_manwon"]),
                 maxb=man(o["max_benefit_manwon"]), text=flat([o.get("special_offer"), o.get("tradein")]), start=MS, end=ME, url=src, conf="high")
         for e in d.get("events", []):
             add("genesis", fn, "event", e["name"], text=flat([e.get("event1"), e.get("event2")]), start=MS, end=ME, url=e["url"], conf="high")
     elif bid == "kgm":
-        add("kgm", fn, "finance", "11월 공통 금융 프로모션", text=flat(d["finance_promotion"]) + " | " + flat(d["other_benefits"]), start=MS, end=ME, url=src, conf="high")
+        add("kgm", fn, "finance", f"{_mo}월 공통 금융 프로모션", text=flat(d["finance_promotion"]) + " | " + flat(d["other_benefits"]), start=MS, end=ME, url=src, conf="high")
         for o in d["models"]:
             add("kgm", fn, "price", f"{o['model']} 시작가", o["model"], price=o["price_from"], text=o.get("trims"), url=src, conf="high")
             if o.get("special_benefit"):
@@ -90,7 +90,7 @@ for path in sorted(glob.glob(os.path.join(D, "offers", "*.json"))):
     elif bid == "renault":
         for o in d["models"]:
             p = o.get("price_from") or o.get("price_gasoline_from")
-            add("renault", fn, "benefit", f"{o['model']} 11월 르노 세일 페스타", o["model"], price=p,
+            add("renault", fn, "benefit", f"{o['model']} {_mo}월 {d['meta'].get('event_label') or '르노 세일 페스타'}", o["model"], price=p,
                 text=flat([o.get("installment"), o.get("limited_discount_26MY") or o.get("limited_discount"), o.get("special")]), start=MS, end=ME, url=src, conf="high")
         for e in d.get("events", []):
             ps_ = re.findall(r"\d{4}-\d{2}-\d{2}", e["period"])
@@ -114,7 +114,7 @@ for path in sorted(glob.glob(os.path.join(D, "offers", "*.json"))):
     elif bid == "chevrolet":  # 혜택이 적용되는 모델별로 레코드를 나눈다
         for o in d["offers"]:
             for mdl in o["models"]:
-                add("chevrolet", fn, "benefit", f"{mdl} 11월 구매혜택", mdl, maxb=man(o.get("max_benefit_manwon")),
+                add("chevrolet", fn, "benefit", f"{mdl} {_mo}월 구매혜택", mdl, maxb=man(o.get("max_benefit_manwon")),
                     text=flat({"offers_faq_detail": o.get("offers_faq_detail"), "breakdown_manwon": o.get("breakdown_manwon"), "trade_in": o.get("trade_in")}),
                     start=MS, end=ME, url=src, conf="high", note=o.get("breakdown_note"))
     elif bid == "mini":  # 내연기관 / 전기차 대상을 나눈다
@@ -154,7 +154,7 @@ for path in sorted(glob.glob(os.path.join(D, "offers", "*.json"))):
                 text=f"공식 사이트 프로모션 페이지에 진행 중인 이벤트 없음. 종료된 캠페인: {ended}. 판매 모델: {', '.join(d['models'][bi])}", url=m["urls"].get(f"{bi}_promotion") or src, conf="medium")
     elif bid == "cadillac":
         for o in d["offers"]:
-            add("cadillac", fn, "benefit", f"{o['model']} 11월 프로모션", o["model"], text=flat({k: v for k, v in o.items() if k != "model"}), start=MS, end=ME, url=src, conf="high")
+            add("cadillac", fn, "benefit", f"{o['model']} {_mo}월 프로모션", o["model"], text=flat({k: v for k, v in o.items() if k != "model"}), start=MS, end=ME, url=src, conf="high")
     elif bid == "landrover":
         for o in d["offers"]:
             add("landrover", fn, "finance", f"{o['model']} 금융 예시", o["model"], price=o.get("price_from_krw"), text=flat({k: v for k, v in o.items() if k not in ("model", "price_from_krw")}),
@@ -174,7 +174,9 @@ for path in sorted(glob.glob(os.path.join(D, "offers", "*.json"))):
                     cat = "event" if k == "events" else ("finance" if k == "finance_promotion" else "benefit")
                     if isinstance(it, dict):
                         name = it.get("model") or it.get("name") or it.get("program") or it.get("title") or label(bid0, k)
-                        add(bid0, fn, cat, str(name), it.get("model"), text=flat({a: b for a, b in it.items() if a not in ("model", "name")}), url=it.get("url") or (it.get("source") if str(it.get("source") or "").startswith("http") else None) or src, conf="medium")
+                        _pp = re.findall(r"\d{4}-\d{2}-\d{2}", str(it.get("period") or ""))  # 항목에 공식 기간이 있으면 옮긴다(2026-12-05 폴스타)
+                        add(bid0, fn, cat, str(name), it.get("model"), text=flat({a: b for a, b in it.items() if a not in ("model", "name")}),
+                            start=_pp[0] if _pp else None, end=_pp[1] if len(_pp) > 1 else None, url=it.get("url") or (it.get("source") if str(it.get("source") or "").startswith("http") else None) or src, conf="medium")
                         made += 1
                     elif isinstance(it, str) or k == "finance_promotion":
                         add(bid0, fn, cat, label(bid0, k), text=flat(items if isinstance(d[k], list) else d[k]), url=src, conf="medium")

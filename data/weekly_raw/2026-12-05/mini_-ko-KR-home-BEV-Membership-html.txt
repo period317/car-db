@@ -1,0 +1,271 @@
+# url: https://www.mini.co.kr/ko_KR/home/BEV_Membership.html
+# captured: 2026-12-05T02:16:35.217Z
+# method: Playwright(headless Chrome) document.body.innerText
+# status: http 200 final https://www.mini.co.kr/ko_KR/home/BEV_Membership.html
+---
+Skip to main content
+모델
+구매
+서비스 & 액세서리
+디지털 익스피리언스
+브랜드 & 뉴스
+Mini dealer partner
+MyMini login
+Shopping cart
+MINI 프로액티브 케어
+MINI BEV MEMBERSHIP
+MINI BEV MEMBERSHIP.
+
+더 짜릿해진 MINI를 만나다.
+
+MINI 전기차 알아보기
+MINI 밴티지
+자주 묻는 질문
+소개
+MINI BEV MEMBERSHIP
+
+전기차 체험 프로그램의 새로운 기준.
+당신의 드라이빙에 새로운 가능성을 더해보세요.
+
+한순간의 체험을 넘어선 7일의 경험으로
+더 짜릿한 MINI 라이프가 나의 일상이 됩니다.
+
+오직 MINI에서만 가능한 
+MINI BEV MEMBERSHIP과 함께
+프리미엄 전기차 라이프스타일을 직접 경험해 보세요.
+
+MINI BEV MEMBERSHIP 소개.
+
+MINI BEV MEMBERSHIP은 MINI 전기차를 보다 깊이 있게 경험할 수 있는 장기 시승 프로그램 입니다. 단순한 시승을 넘어, 일주일 동안 내차처럼 운행하며 MINI 전기차의 성능과 기술을 직접 경험할 수 있습니다. 새로운 전기차 라이프를 누리며, All-electric MINI Cooper의 짜릿한 매력에 빠져보세요.
+
+
+오직 MINI BEV MEMBERSHIP에서만 누릴 수 있는 경험.
+01. MINI 고객만이 누릴 수 있는 전기차 주행의 진정한 즐거움
+02. MINI 전기차의 성능과 차징 인프라를 직접 경험할 수 있는 기회
+03. 나의 라이프 스타일에 맞는 전기차를 탐색할 수 있는 스마트한 방법
+혜택 안내.
+
+- 1주일 간 MINI BEV 시승차 1회 제공
+- 신차 구매 고객에게 제공하는 혜택으로, 타인 양도 불가
+- 운전자 나이 기준 : 만 26세 이상
+- 충전비 무료, 보험료 무료 (본인부담금 최대 100만원)
+
+시승 모델 라인업
+시승 모델 안내.
+ALL-ELECTRIC MINI COOPER.
+심플하지만 더 아이코닉한 디자인
+최신 인포테인먼트 시스템
+짜릿한 일렉트릭 고-카트 필링
+다양한 운전자 보조 시스템
+
+더 알아보기
+멤버십 예약 가이드
+MINI BEV MEMBERSHIP 예약 가이드.
+Show previous slides
+Show next slides
+STEP 4.
+
+보유하신 운전면허증을 등록해 주세요.
+
+STEP 5.
+
+원하는 시승 모델과 전시장을 선택 후, 시승 시작 날짜와 시간을 눌러주세요.
+
+[예약 가능일]
+
+월요일 ~ 금요일 (공휴일 제외)﻿
+10시, 11시, 14시, 15시, 16시 예약 가능
+(12시~ 14시 사이 픽업 불가)
+STEP 6.
+
+예약 신청을 눌러 시승 예약을 완료해주세요.
+
+STEP 7.
+
+시승 예약이 완료되면 예약 확정 메시지를 발송해드립니다.
+
+STEP 1.
+
+MINI BEV MEMBERSHIP은 밴티지 앱을 통해 예약하실 수 있습니다. 밴티지 앱 가입 후, MINI BEV MEMBERSHIP 배너를 눌러주세요.
+
+[MINI 밴티지 회원 가입 방법]
+
+Step 1: 앱 다운로드 후 MINI ID 가입 진행
+Step 2: 가입한 메일 주소로 MINI 밴티지 ‘계정 활성화’ 메일 수신
+
+Step 3: 수신 메일 내 활성화 버튼 클릭
+Step 4: MINI 밴티지에서 MINI ID로 로그인
+Step 5: 이용약관 동의
+Step 6: 휴대폰 본인인증
+Step 7: 회원 가입 완료
+
+MINI 밴티지 가입하기
+STEP 2.
+
+이용권 보유 여부를 확인하고 시승 예약하기를 눌러주세요.
+
+STEP 3.
+
+시승 신청 및 서비스 이용 약관 동의해 주세요.
+
+STEP 4.
+
+보유하신 운전면허증을 등록해 주세요.
+
+STEP 5.
+
+원하는 시승 모델과 전시장을 선택 후, 시승 시작 날짜와 시간을 눌러주세요.
+
+[예약 가능일]
+
+월요일 ~ 금요일 (공휴일 제외)﻿
+10시, 11시, 14시, 15시, 16시 예약 가능
+(12시~ 14시 사이 픽업 불가)
+STEP 6.
+
+예약 신청을 눌러 시승 예약을 완료해주세요.
+
+STEP 7.
+
+시승 예약이 완료되면 예약 확정 메시지를 발송해드립니다.
+
+STEP 1.
+
+MINI BEV MEMBERSHIP은 밴티지 앱을 통해 예약하실 수 있습니다. 밴티지 앱 가입 후, MINI BEV MEMBERSHIP 배너를 눌러주세요.
+
+[MINI 밴티지 회원 가입 방법]
+
+Step 1: 앱 다운로드 후 MINI ID 가입 진행
+Step 2: 가입한 메일 주소로 MINI 밴티지 ‘계정 활성화’ 메일 수신
+
+Step 3: 수신 메일 내 활성화 버튼 클릭
+Step 4: MINI 밴티지에서 MINI ID로 로그인
+Step 5: 이용약관 동의
+Step 6: 휴대폰 본인인증
+Step 7: 회원 가입 완료
+
+MINI 밴티지 가입하기
+STEP 2.
+
+이용권 보유 여부를 확인하고 시승 예약하기를 눌러주세요.
+
+STEP 3.
+
+시승 신청 및 서비스 이용 약관 동의해 주세요.
+
+STEP 4.
+
+보유하신 운전면허증을 등록해 주세요.
+
+STEP 5.
+
+원하는 시승 모델과 전시장을 선택 후, 시승 시작 날짜와 시간을 눌러주세요.
+
+[예약 가능일]
+
+월요일 ~ 금요일 (공휴일 제외)﻿
+10시, 11시, 14시, 15시, 16시 예약 가능
+(12시~ 14시 사이 픽업 불가)
+STEP 6.
+
+예약 신청을 눌러 시승 예약을 완료해주세요.
+
+STEP 7.
+
+시승 예약이 완료되면 예약 확정 메시지를 발송해드립니다.
+
+1 - 4 / 7
+멤버십 이용 가이드
+MINI BEV MEMBERSHIP 이용 가이드.
+차량 픽업
+
+충전 안내
+시승 중 문의 안내
+차량 반납
+이용 약관
+자주 묻는 질문
+자주 묻는 질문.
+
+MINI BEV MEMBERSHIP에 대해 자주 묻는 질문을 확인해 보세요.
+
+더 알아보기
+AI 생성 콘텐츠
+이 아이콘은 인공지능(AI)을 통해 생성되거나 일부 개선 및 수정된 콘텐츠임을 표시합니다.
+To The Top
+
+뉴 MINI 패밀리
+
+MINI Paul Smith Edition
+All-electric MINI Cooper
+All-electric MINI Aceman
+All-electric MINI Countryman
+MINI Countryman
+MINI Cooper
+MINI Cooper 5-Door
+MINI Cooper Convertible
+MINI JCW
+
+프로모션 & 금융
+
+이 달의 프로모션
+금융 프로모션
+MINI 금융 프로그램
+MINI 보험 서비스
+
+오너 전용 메뉴
+
+MINI 커넥티드 소개
+MINI 앱
+MINI 텔레서비스
+MINI 맵 업데이트
+MINI 부품 정보 조회
+MINI 오리지널 액세서리
+MINI 모빌리티 서비스
+고장 및 사고 관리
+MINI 서비스 센터
+리콜 대상 확인
+
+법률약관정보
+
+법적고지
+쿠키정책
+고정형 영상정보처리기기 운영•관리 방침
+MINI Connected 이용약관
+MINI Connected 이용약관 개정 안내
+MINI 워런티 플러스 이용약관
+MINI 코리아 한국형 레몬법 적용
+MINI 리콜 서비스
+MINI 전기차 배터리 정보
+
+MINI Editions
+
+MINI Cooper Oxford Edition
+
+MINI 더 알아보기
+
+MINI 전시장
+MINI 시승 신청
+MINI 샵온라인
+MINI 커뮤니케이션센터
+자주 묻는 질문
+
+브랜드 & 뉴스
+
+MINI 뉴스레터
+THE NEW EXCITEMENT++
+10 Rules to Love MINI
+
+MINI 채널 바로 가기
+
+DISCLAIMERS
+
+- 잘못 표시된 정보 및 내용이 있을 수 있으니 보다 정확한 정보는 MINI공식 딜러 전시장에 문의하시기 바랍니다.
+- 본 웹사이트에 기재된 내용, 이미지 및 영상은 사전에 예고 없이 변경될 수 있으며 국내 판매 사양 및 실제 차량과 다를 수 있습니다.
+
+COPYRIGHT © BMW KOREA 2024. ALL RIGHTS RESERVED.
+
+BMW 그룹 
+개인정보 처리방침 
+쿠키정책
+자주 묻는 질문 (FAQ)
+© MINI 2026

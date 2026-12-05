@@ -1,0 +1,14 @@
+# url: https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion.html
+# captured: 2026-12-05T12:00:00
+# method: Playwright innerText(목록) + 내장 브라우저 fetch+DOMParser로 하위 8페이지 적용기간 문구만 추출. 하위 페이지는 모두 11월 문구 그대로라 12월 혜택으로 쓰지 않음(12월분은 bmwfs.co.kr 경로로 수집)
+---
+BMW X 패밀리 구매 혜택. / THE NEW BMW iX3 구매 혜택. / BMW 1시리즈 & 2시리즈 구매 혜택. / BMW X3 구매 혜택. / BMW 5시리즈 구매 혜택. / BMW XM Label 구매 혜택. / THE NEW BMW 7 구매 혜택. / BMW 전기차 구매 혜택.
+(하위 페이지 적용기간 문구, 2026-12-05 확인)
+bmw-x-family-promotion.html: 2026년 11월 1일(일)부터 11월 30일(월)까지 적용됩니다. / 2026년 11월 30일까지 적용.
+bmw-ix3-promotion.html: 2026년 11월 30일까지 적용.
+bmw-1-and-2-series-promotion.html: 2026년 11월 1일(일)부터 11월 30일(월)까지 적용됩니다.
+x3-promotion.html: 2026년 11월 1일(일)부터 11월 30일(월)까지 적용됩니다.
+5-series-promotion.html: 2026년 11월 1일(일)부터 11월 30일(월)까지 적용됩니다.
+special-offer-xm.html: 2026년 11월 1일(일)부터 11월 30일(월)까지 적용됩니다.
+special-offer-bmw-7.html: 2026년 11월 1일(일)부터 11월 30일(월)까지 적용됩니다.
+special-offer-bmw-i-smart.html: 2026년 11월 1일(일)부터 11월 30일(월)까지 적용됩니다.

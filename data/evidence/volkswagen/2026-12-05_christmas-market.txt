@@ -1,0 +1,10 @@
+# url: https://www.volkswagen.co.kr/app/local/testdrive/vw_event
+# captured: 2026-12-05T12:00:00
+# method: 내장 브라우저 innerText. 홈 배너 '크리스마스 마켓 자세히 보기' 링크. 기존 /app/local/testdrive/event(Golf R Roadshow)는 홈(/ko.html)으로 이동함(headless 확인)
+---
+Christmas Market with Volkswagen
+폭스바겐 크리스마스 마켓
+11/27 - 12/25
+크리스마스의 설렘과 따뜻한 연말 분위기를 전국 21개 폭스바겐 전시장에서 만나보세요
+(전시장별 마켓 부스 / DIY 체험 / 방문 예약하기 — 강남 대치, 광주, 구로천왕, 구리, 대구, 대전, 동대문, 동래, 송파, 수원, 순천, 안양, 용산 한강대로, 원주, 인천, 일산, 전주, 창원, 천안, 판교, 해운대)
+(구매 할인·시승 혜택 문구 없음)

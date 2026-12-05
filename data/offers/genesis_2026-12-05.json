@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "brand_id": "genesis",
+  "captured": "2026-12-05",
+  "source_url": "https://www.genesis.com/kr/ko/shopping/monthly-offer.html",
+  "valid": "2026년 12월 기준",
+  "method": "Playwright(headless Chrome) innerText + 내장 브라우저(이벤트 상세 클릭)",
+  "units": "금액 만원. 최대혜택 = 기본혜택 + 스페셜오퍼(%) 등 합산 표기값(페이지 제공 수치).",
+  "scope": "페이지에 표시된 3개 모델만(gv70, g80, g80 black). 다른 모델은 이달의 구매혜택 페이지에 없음.",
+  "notes": [
+   "혜택은 일부 중복적용 불가. 공통 타겟혜택 모두 가능, 중복 타겟혜택은 최대 3개",
+   "세부 타겟 조건은 지점/대리점 문의 (페이지 문구는 '현대자동차 지점/대리점'으로 표기)",
+   "출고센터 출고 후 고객 인도까지 추가 1~5일"
+  ],
+  "other_urls": {
+   "purchase_consult": "https://www.genesis.com/kr/ko/shopping/genesis-purchase.html",
+   "price_catalog": "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html",
+   "events": "https://www.genesis.com/kr/ko/support/genesis-events.html"
+  },
+  "recheck_2026_12_05": "12월 전환: MONTHLY OFFER 3개 모델 금액 동일, 스페셜 오퍼 생산월 조건이 8월 이전→9월 이전 생산으로 바뀜. 이벤트 목록 5건(트레이드인 12월, 마이홈차저, the Honors, 대한항공, 해비치). 11월 고객 감사 이벤트·타이어 안심 교체·E-pit 충전은 11/30 종료로 목록에서 빠짐."
+ },
+ "offers": [
+  {
+   "model": "GV70",
+   "base_price_manwon": 5473,
+   "max_benefit_manwon": 642,
+   "basic_manwon": 200,
+   "special_offer": "즉시 구매 가능한 모델(9월 이전 생산) 3%",
+   "tradein": {
+    "당사 차종": 200,
+    "타사 차종": 100,
+    "노후차 트레이드인": 20
+   }
+  },
+  {
+   "model": "G80",
+   "base_price_manwon": 6063,
+   "max_benefit_manwon": 845,
+   "basic_manwon": 200,
+   "special_offer": "즉시 구매 가능한 모델(9월 이전 생산) 5%",
+   "tradein": {
+    "당사 차종": 200,
+    "타사 차종": 100,
+    "노후차 트레이드인": 20
+   }
+  },
+  {
+   "model": "G80 Black",
+   "base_price_manwon": 8360,
+   "max_benefit_manwon": 861,
+   "basic_manwon": 200,
+   "special_offer": "즉시 구매 가능한 모델(9월 이전 생산) 5%",
+   "tradein": {
+    "당사 차종": 200,
+    "타사 차종": 100,
+    "노후차 트레이드인": 20
+   }
+  }
+ ],
+ "events": [],
+ "events_extra": [
+  {
+   "name": "제네시스 트레이드인 프로그램 12월 혜택 안내",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "text": "대상: 현대/제네시스 인증중고차를 통해 중고차를 판매하고(브랜드 무관) 12월 내 제네시스 신차를 출고하는 개인·개인사업자(법인 제외) / 혜택: 제네시스 신차 구매 시 최대 200만원 할인 / 대상 차종: G70, G70 Shooting Brake, G80, G90, G90 Long Wheel Base, GV70, GV80, GV80 Coupe, GV60, Electrified GV70, Electrified G80 및 Black 에디션(GV80 Hybrid, GV90 Neolun, GV90 적용 불가) / 매각 완료 후 15일 이내 출고, 신차 1대당 중고차 1대 / 윈-백·노후차 혜택과 중복 불가",
+   "url": "https://www.genesis.com/kr/ko/support/genesis-events/detail/0580.html",
+   "model": null,
+   "conf": "high"
+  },
+  {
+   "name": "제네시스 현대카드 the Honors 회원 대상 이벤트",
+   "period": "2026-09-30 ~ 2026-12-31",
+   "text": "대상: 제네시스 현대카드 the Honors 보유 본인 회원 / 혜택: 서울신라호텔 5층 제네시스 라운지 이용(ACCESS), 차와 다과 서비스 무상 월 1회(동반인 2인까지), 다이닝 코스는 유상 / 기간 2026-09-30~12-31, 예약 문의 02-2230-5627",
+   "url": "https://www.genesis.com/kr/ko/support/genesis-events/detail/0620.html",
+   "model": null,
+   "conf": "high"
+  },
+  {
+   "name": "제네시스 전기차 대한항공 마일리지 적립 프로모션",
+   "period": "2026-08-01 ~ 2026-12-31",
+   "text": "대상: Electrified G80, Electrified GV70, GV60 Magma, GV60 구매·출고 개인·개인사업자(기간 내 출고) / 혜택: 대한항공 1만 마일리지 적립(출고일 다음 달 자동 적립) / 추가: 마일리지 적립 신청 고객 대상 푸켓 왕복 항공권 2명(일반석 2매), 괌 왕복 항공권 2명(일반석 2매) 추첨, 당첨자 발표 2027년 2월 중",
+   "url": "https://www.genesis.com/kr/ko/support/genesis-events/detail/0614.html",
+   "model": null,
+   "conf": "high"
+  },
+  {
+   "name": "해비치 호텔&리조트 제주 Honors G 라운지 프로모션",
+   "period": "2025-09-15 ~ 2026-12-31",
+   "text": "대상: G90(Long Wheel Base, Black 포함) 보유 제네시스 멤버십 회원, 또는 G80·GV80·Electrified G80 보유 고객 중 해비치 호텔 멤버십 신청 후 투숙하는 멤버십 회원 / 혜택: 해비치 호텔&리조트 제주 Honors G 라운지 2인 이용권(G90 회원은 비숙박 시에도 월 1회) / 기간 2025-09-15~2026-12-31",
+   "url": "https://www.genesis.com/kr/ko/support/genesis-events/detail/0590.html",
+   "model": null,
+   "conf": "high"
+  },
+  {
+   "name": "제네시스 전기차 홈충전기 구독 서비스, 마이홈차저",
+   "period": "2026-11-03 ~ 2026-12-31",
+   "text": "(상세 미수집) 전기차 홈충전기 구독 서비스",
+   "url": "https://www.genesis.com/kr/ko/support/genesis-events.html",
+   "model": null,
+   "conf": "medium"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "meta": {
+  "brand_id": "volkswagen",
+  "captured": "2026-12-05",
+  "source_url": "https://www.volkswagen.co.kr/ko/promotion_news/ongoing-promotion.html",
+  "test_drive_url": "https://www.volkswagen.co.kr/lms/application/applyTestDrive.do",
+  "other_urls": {
+   "event_page": "https://www.volkswagen.co.kr/app/local/testdrive/vw_event",
+   "news": "https://www.volkswagen.co.kr/ko/promotion_news/News_2026.html"
+  },
+  "method": "Playwright innerText + 내장 브라우저",
+  "caveats": [
+   "이달의 프로모션 페이지에 Touareg·Golf 항목 기간 미표기(내용 11월과 동일). '폭스바겐 서비스 겨울 캠페인'(2026.11.23~12.31)은 서비스 점검이라 범위 밖.",
+   "Golf R Roadshow: 이달의 프로모션 배너에 '2026.02.02 ~'로 남아 있으나 이벤트 상세(/app/local/testdrive/event)는 홈으로 이동, 특별 전시 기간(10/24~11/26) 종료 → 제외.",
+   "홈의 '크리스마스 마켓'(11/27~12/25, 전국 21개 전시장)은 전시장 행사로 구매 혜택 문구가 없어 행을 만들지 않음. 홈의 Atlas·Golf GTI·Golf 프로모션 배너는 모델 페이지에 프로모션 문구가 없음."
+  ]
+ },
+ "promotions": [
+  {
+   "model": "The Touareg",
+   "items": [
+    "60개월 무이자",
+    "5년/15만km 보증 연장",
+    "자기부담금 지원 프로그램",
+    "Welcome Kit 제공",
+    "바디 프로텍션",
+    "파츠 프로텍션"
+   ]
+  },
+  {
+   "model": "The Golf",
+   "items": [
+    "첫 6개월간 월 납입금 7만원대",
+    "5년/15만km 보증 연장",
+    "자기부담금 지원 프로그램",
+    "Welcome Kit 제공",
+    "바디 프로텍션",
+    "파츠 프로텍션"
+   ]
+  }
+ ],
+ "lineup_listed": [
+  "Golf GTI",
+  "Atlas",
+  "ID.5",
+  "Touareg",
+  "Golf",
+  "ID.4"
+ ],
+ "events": [],
+ "events_extra": []
+}

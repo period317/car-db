@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "brand_id": "toyota",
+  "captured": "2026-12-05",
+  "source_url": "https://www.toyota.co.kr/benefit/monthly/",
+  "test_drive": {
+   "apply": "https://www.toyota.co.kr/test-drive/apply/",
+   "event": "https://www.toyota.co.kr/test-drive/event/",
+   "dec_event": "https://www.toyota.co.kr/seasonal-event/2026-dec-testdrive/"
+  },
+  "finance_company": "토요타파이낸셜서비스코리아 (https://tfskr.co.kr)",
+  "method": "Playwright(headless Chrome) innerText(구매혜택·시승 이벤트 목록), 12월 시승 이벤트 상세는 내장 브라우저에서 목록 카드 클릭 후 innerText. 월 표기: 구매혜택 페이지에 구체 월 명시 없음.",
+  "finance_terms": "할부/금융리스 이자율 연 0~최대 15.10%(고정, 신용도에 따라). 할부 중도상환수수료 0~1.80%. 연체 시 약정금리+3%(최고 연 20% 이내). 취급 수수료 없음. 인지세 당사·고객 50%씩.",
+  "caveat": "금액이 있는 건 현금 혜택뿐. 저금리 할부 구체 금리·월 납입금은 전시장 문의.",
+  "recheck_2026_12_05": "2026-12-05 12월 전환 재확인: SIENNA HEV 현금 300만원→500만원(2번 혜택에서 SMS 쿠폰 표기 사라짐, '카카오 T 벤티 제외' 추가). CAMRY·CROWN·HIGHLANDER 동일. 11월 전국 시승 이벤트(11/4~11/30) 종료, 12월 'TOYOTA 연말 감사 시승 이벤트'(12/4~12/31) 신규. /seasonal-event/ 루트는 '페이지를 찾을 수 없습니다'."
+ },
+ "offers": [
+  {
+   "model": "CAMRY HEV",
+   "years": "25·26년형",
+   "choose_one": [
+    "현금 200만원",
+    "토요타파이낸셜 금융 프로그램(저금리 할부) + SMS 쿠폰 1매"
+   ]
+  },
+  {
+   "model": "CROWN HEV",
+   "years": "26년형",
+   "choose_one": [
+    "토요타파이낸셜 금융 프로그램(저금리 할부)",
+    "SMS 쿠폰 1매"
+   ],
+   "note": "어메이징 스위치 할부 제외"
+  },
+  {
+   "model": "SIENNA HEV",
+   "years": "25·26년형",
+   "choose_one": [
+    "현금 500만원",
+    "토요타파이낸셜 금융 프로그램(저금리 할부)"
+   ],
+   "note": "카카오 T 벤티 제외"
+  },
+  {
+   "model": "HIGHLANDER HEV",
+   "years": "25년형 / 26년형",
+   "25MY": "현금 500만원",
+   "26MY_choose_one": [
+    "토요타파이낸셜 금융 프로그램 + SMS 쿠폰 1매",
+    "SMS 쿠폰 2매"
+   ],
+   "note": "어메이징 스위치 할부 제외"
+  },
+  {
+   "model": "ALL-NEW RAV4",
+   "program": "AMAZING SWITCH 잔존가치 보장 할부 프로그램",
+   "note": "구매혜택 페이지 탭 이름만 확인, 상세 수치 미수집"
+  }
+ ],
+ "common": {
+  "선택 규칙": "모델별 1·2번 혜택 중 택1, 어메이징 스위치 할부 제외",
+  "재구매": "토요타/렉서스 오너 및 가족 구매 시 지원금(차종·조건별 상이, 전시장 문의)",
+  "SMS": "스마트 메인터넌스 서비스 패키지 쿠폰"
+ },
+ "events_extra": [
+  {
+   "name": "TOYOTA 연말 감사 시승 이벤트",
+   "model": null,
+   "period": "2026-12-04 ~ 2026-12-31",
+   "url": "https://www.toyota.co.kr/seasonal-event/2026-dec-testdrive/",
+   "conf": "high",
+   "text": "시승 신청 기간 2026-12-04~12-31, 시승 기간 2026-12-04~2027-01-03. 시승 신청 후 시승을 완료한 고객 중 추첨: 1명 경동나비엔 The Care 초슬림 온수매트(EQM540-KS), 3명 네스프레소 버츄오 팝+ 디럭스 타이탄, 30명 투썸플레이스 3만 원권. 당첨자 발표 2027-01-11 개별 안내. 1인 1회. 5만 원 초과 경품 제세공과금(22%)은 한국토요타자동차 부담. 대상 모델 소개: ALL-NEW RAV4, CAMRY, ALPHARD, HIGHLANDER, CROWN, SIENNA"
+  }
+ ]
+}

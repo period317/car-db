@@ -1,25 +1,25 @@
 {
-  "generated": "2026-11-29",
-  "total_records": 367,
+  "generated": "2026-12-05",
+  "total_records": 336,
   "files": {
-    "offers/audi_2026-11-22.json": {
+    "offers/audi_2026-12-05.json": {
       "brand_id": "audi",
       "records": 6,
-      "captured": "2026-11-22",
+      "captured": "2026-12-05",
       "source": "https://www.audi.co.kr/ko/models/a6/a6-sedan-2026/",
       "caveat": null
     },
-    "offers/bmw_2026-11-22.json": {
+    "offers/bmw_2026-12-05.json": {
       "brand_id": "bmw",
-      "records": 16,
-      "captured": "2026-11-22",
+      "records": 1,
+      "captured": "2026-12-05",
       "source": "https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion.html",
       "caveat": null
     },
-    "offers/byd_2026-11-22.json": {
+    "offers/byd_2026-12-05.json": {
       "brand_id": "byd",
-      "records": 13,
-      "captured": "2026-11-22",
+      "records": 1,
+      "captured": "2026-12-05",
       "source": "https://www.bydauto.kr",
       "caveat": "구매 혜택/할인/금융 프로모션 페이지는 사이트에서 찾지 못함. 견적내기(구성) 페이지는 이벤트 텍스트 외 정보 없음. 금융사 미확인."
     },
@@ -37,33 +37,33 @@
       "source": "https://www.chevrolet.co.kr/events/trax-trailblazer-promotion",
       "caveat": null
     },
-    "offers/finance_bmwfs2_2026-11-22.json": {
+    "offers/finance_bmwfs2_2026-12-05.json": {
       "brand_id": [
         "bmw",
         "mini"
       ],
       "records": 3,
-      "captured": "2026-11-22",
+      "captured": "2026-12-05",
       "source": "https://www.bmwfs.co.kr/kr/promotion/list?search=true&page=2",
       "caveat": null
     },
-    "offers/finance_bmwfs_2026-11-22.json": {
+    "offers/finance_bmwfs_2026-12-05.json": {
       "brand_id": [
         "bmw"
       ],
-      "records": 9,
-      "captured": "2026-11-22",
+      "records": 10,
+      "captured": "2026-12-05",
       "source": "https://www.bmwfs.co.kr/kr/promotion/list",
       "caveat": null
     },
-    "offers/finance_hyundaicapital_2026-11-22.json": {
+    "offers/finance_hyundaicapital_2026-12-05.json": {
       "brand_id": [
         "hyundai",
         "kia",
         "genesis"
       ],
       "records": 63,
-      "captured": "2026-11-22",
+      "captured": "2026-12-05",
       "source": "https://www.hyundaicapital.com/nwcafn/prchprgm/CPNCPP0101.hc",
       "caveat": null
     },
@@ -76,12 +76,12 @@
       "source": "https://www.mobilize-fs.co.kr/micro/event/eventView.jsp?idx=1301",
       "caveat": null
     },
-    "offers/finance_vwfs_2026-11-22.json": {
+    "offers/finance_vwfs_2026-12-05.json": {
       "brand_id": [
         "volkswagen"
       ],
-      "records": 3,
-      "captured": "2026-11-22",
+      "records": 2,
+      "captured": "2026-12-05",
       "source": "https://www.vwfs.co.kr/ep/evtProIngList",
       "caveat": null
     },
@@ -95,17 +95,17 @@
       "source": "https://flak.co.kr",
       "caveat": "프로모션 페이지가 이미지 1장 기반일 수 있으나 목록상 '종료'로 표기돼 스크린샷 스캔 생략. 뉴스/보도 기준 2026-06 신차(올-뉴 익스페디션) 출시 등은 별도 확인 필요."
     },
-    "offers/genesis_2026-11-22.json": {
+    "offers/genesis_2026-12-05.json": {
       "brand_id": "genesis",
-      "records": 10,
-      "captured": "2026-11-22",
+      "records": 8,
+      "captured": "2026-12-05",
       "source": "https://www.genesis.com/kr/ko/shopping/monthly-offer.html",
       "caveat": null
     },
-    "offers/hyundai_2026-11-22.json": {
+    "offers/hyundai_2026-12-05.json": {
       "brand_id": "hyundai",
       "records": 71,
-      "captured": "2026-11-22",
+      "captured": "2026-12-05",
       "source": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
       "caveat": null
     },
@@ -123,53 +123,54 @@
       "source": "https://www.jeep.co.kr/shopping_tools/incentive_offer.html",
       "caveat": "'최대 1,270만원'은 제휴 금융상품 이용 시 합산 최대치. 트림·색상·재고별 조건 상이. 적용 기간 미표기(85주년 구매 프로그램)."
     },
-    "offers/kgm_2026-11-22.json": {
+    "offers/kgm_2026-12-05.json": {
       "brand_id": "kgm",
-      "records": 20,
-      "captured": "2026-11-22",
+      "records": 16,
+      "captured": "2026-12-05",
       "source": "https://www.kg-mobility.com/od/promotion/monthly-benefits",
       "caveat": null
     },
-    "offers/kia_2026-11-05.json": {
+    "offers/kia_2026-12-05.json": {
       "brand_id": "kia",
-      "records": 59,
-      "captured": "2026-11-05",
+      "records": 60,
+      "captured": "2026-12-05",
       "source": "https://www.kia.com/kr/buy/special-offers",
       "caveat": [
-        "basic은 '기본 혜택'(생산월 조건 포함). 생산월이 26년 6~9월분으로 표기돼 11월 기준 유효성은 현장 확인 필요.",
-        "raw_other는 '특별/기타/트레이드인' 라벨을 일부 제거한 원문 값이라 어느 항목의 금액인지 모호함. 일반적 순서: 세이브 오토 → 기아멤버스 포인트(1/2/3/4회) → 트레이드인(인증중고차 내차팔기, 50~70만원). 확정 필요 시 페이지 원문 재확인.",
+        "basic은 '기본 혜택'(생산월 조건). 12월 페이지는 '26년 9월 생산분으로 표기.",
+        "special의 '신기록 달성 기념'은 이벤트 '12월 기아 구매 혜택'(eventId=579)의 '친환경차 신기록 기념 혜택'과 같은 혜택(택시 제외, 하이브리드 무이자 할부와 중복 불가).",
+        "raw_other는 기타 혜택(세이브 오토 / 기아멤버스 포인트 1/2/3/4회 적립 기준 / 트레이드인 인증중고차 내차팔기) 원문 값.",
         "전기차는 보조금 제외 가격 기준."
       ]
     },
-    "offers/landrover_2026-11-22.json": {
+    "offers/landrover_2026-12-05.json": {
       "brand_id": "landrover",
       "records": 2,
-      "captured": "2026-11-22",
+      "captured": "2026-12-05",
       "source": "https://www.landroverkorea.co.kr (landrover.co.kr 아님)",
       "caveat": "랜드로버는 현금 할인이 아니라 모델별 '월 납입금 예시'(운용리스/할부) 방식. 적용 기간 미표기. 가격 PDF는 2026-04-08 버전. 수집 모델: Defender, Range Rover만. 나머지 모델 페이지는 미수집."
     },
-    "offers/lexus_2026-11-22.json": {
+    "offers/lexus_2026-12-05.json": {
       "brand_id": "lexus",
-      "records": 9,
-      "captured": "2026-11-22",
+      "records": 8,
+      "captured": "2026-12-05",
       "source": "https://www.lexus.co.kr/purchase-benefit/monthly/",
       "caveat": "ES, 밸류플러스, 하이브리드 혜택 페이지는 이번에도 이달의 구매혜택만 숫자로 수집. 하이브리드 혜택 페이지(혼잡통행료·공영주차장 할인, 배터리 보증 연장)는 브랜드 프로모션이 아닌 친환경차 일반 정책이라 수집 범위 밖으로 보고 제외. 밸류플러스 페이지는 숫자 없는 설명 페이지라 제외."
     },
-    "offers/mercedes_2026-11-22.json": {
+    "offers/mercedes_2026-12-05.json": {
       "brand_id": "mercedes",
-      "records": 12,
-      "captured": "2026-11-22",
+      "records": 8,
+      "captured": "2026-12-05",
       "source": "https://www.mercedes-benz.co.kr/passengercars/buy/new-car/promotion.html",
       "caveat": null
     },
-    "offers/mini_2026-11-22.json": {
+    "offers/mini_2026-12-05.json": {
       "brand_id": "mini",
-      "records": 3,
-      "captured": "2026-11-22",
+      "records": 10,
+      "captured": "2026-12-05",
       "source": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-sf-special-offer.html",
       "caveat": [
-        "'이 달의 프로모션' 페이지는 이미지가 로딩 안 된 회색 영역이 많아 내용 미확인(2025 유로 NCAP 올일렉트릭 쿠퍼 소개 배너 정도만 확인).",
-        "프로모션 적용 기간 표기는 확인하지 못함(금융 프로모션 하단 문구에 '2026년식 모델 한정')."
+        "이 달의 프로모션(리워드·전기차 보조금 지원·MINI NEXT)은 페이지에 적용 기간 표기 없음(JCW 에어포트 쿠폰만 '12월 구매 고객 대상' — 서비스 쿠폰이라 미수집).",
+        "액세서리 번들링 패키지·스마일 All in(보증 연장 패키지 WPP)은 범위 밖이라 행을 만들지 않음."
       ]
     },
     "offers/others_2026-11-05.json": {
@@ -186,25 +187,25 @@
       "source": "https://www.epeugeot.co.kr",
       "caveat": "공식 사이트의 '이 달의 프로모션'(/Sales/promotion)이 404(페이지를 찾을 수 없음)로 표시됨 → 사이트에서 혜택 확인 불가. 푸조는 네이버 공식 스토어에서 전 차종 온라인 판매(예약금 100만원)하며 프로모션도 거기서 게시되는 것으로 보도됨."
     },
-    "offers/polestar_2026-11-22.json": {
+    "offers/polestar_2026-12-05.json": {
       "brand_id": "polestar",
-      "records": 3,
-      "captured": "2026-11-22",
+      "records": 4,
+      "captured": "2026-12-05",
       "source": "https://www.polestar.com/kr/",
       "caveat": null
     },
-    "offers/porsche_2026-11-22.json": {
+    "offers/porsche_2026-12-05.json": {
       "brand_id": "porsche",
-      "records": 2,
-      "captured": "2026-11-22",
+      "records": 4,
+      "captured": "2026-12-05",
       "source": "https://www.porsche-fs.co.kr/",
-      "caveat": "월 납입금 '125만원 ~'의 모델/조건은 배너 텍스트상 카이엔 일렉트릭 기준으로 보이나 정확한 조건 미확인."
+      "caveat": null
     },
-    "offers/renault_2026-11-22.json": {
+    "offers/renault_2026-12-05.json": {
       "brand_id": "renault",
-      "records": 7,
-      "captured": "2026-11-22",
-      "source": "https://www.renault.co.kr/ko/buy/tm_purchasing.jsp",
+      "records": 4,
+      "captured": "2026-12-05",
+      "source": "https://www.renault.co.kr/purchase-benefits.html",
       "caveat": null
     },
     "offers/tesla_2026-11-05.json": {
@@ -223,28 +224,28 @@
       "source": "https://www.tesla.com/ko_kr/support/vehicle-financing-options",
       "caveat": null
     },
-    "offers/toyota_2026-11-22.json": {
+    "offers/toyota_2026-12-05.json": {
       "brand_id": "toyota",
-      "records": 5,
-      "captured": "2026-11-22",
+      "records": 6,
+      "captured": "2026-12-05",
       "source": "https://www.toyota.co.kr/benefit/monthly/",
       "caveat": "금액이 있는 건 현금 혜택뿐. 저금리 할부 구체 금리·월 납입금은 전시장 문의."
     },
-    "offers/volkswagen_2026-11-22.json": {
+    "offers/volkswagen_2026-12-05.json": {
       "brand_id": "volkswagen",
-      "records": 4,
-      "captured": "2026-11-22",
+      "records": 2,
+      "captured": "2026-12-05",
       "source": "https://www.volkswagen.co.kr/ko/promotion_news/ongoing-promotion.html",
       "caveat": [
-        "이달의 프로모션 페이지에 월/기간 명시 없음(Golf R Roadshow는 특별 전시 10/24~11/26). 11월 유효 여부 불명.",
-        "금액·이자율 상세는 페이지에 없고 항목명만 게시. 세부는 전시장 문의.",
-        "홈에는 Atlas·Golf GTI·Golf 프로모션 배너도 있으나 상세 미수집(이달의 프로모션에는 Touareg·Golf만 게시)."
+        "이달의 프로모션 페이지에 Touareg·Golf 항목 기간 미표기(내용 11월과 동일). '폭스바겐 서비스 겨울 캠페인'(2026.11.23~12.31)은 서비스 점검이라 범위 밖.",
+        "Golf R Roadshow: 이달의 프로모션 배너에 '2026.02.02 ~'로 남아 있으나 이벤트 상세(/app/local/testdrive/event)는 홈으로 이동, 특별 전시 기간(10/24~11/26) 종료 → 제외.",
+        "홈의 '크리스마스 마켓'(11/27~12/25, 전국 21개 전시장)은 전시장 행사로 구매 혜택 문구가 없어 행을 만들지 않음. 홈의 Atlas·Golf GTI·Golf 프로모션 배너는 모델 페이지에 프로모션 문구가 없음."
       ]
     },
-    "offers/volvo_2026-11-22.json": {
+    "offers/volvo_2026-12-05.json": {
       "brand_id": "volvo",
       "records": 12,
-      "captured": "2026-11-22",
+      "captured": "2026-12-05",
       "source": null,
       "caveat": "일반 할인·금융 프로모션 페이지는 찾지 못함(미게시 또는 다른 경로). 고객센터 1644-6633 / 전시장 문의 필요."
     },

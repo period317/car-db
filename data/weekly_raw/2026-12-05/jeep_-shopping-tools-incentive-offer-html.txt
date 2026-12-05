@@ -1,0 +1,11 @@
+# url: https://www.jeep.co.kr/shopping_tools/incentive_offer.html
+# captured: 2026-12-05T02:19:51.353Z
+# method: Playwright(headless Chrome) document.body.innerText
+# status: http 403 final https://www.jeep.co.kr/shopping_tools/incentive_offer.html
+---
+Access Denied
+You don't have permission to access "http://www.jeep.co.kr/shopping_tools/incentive_offer.html" on this server.
+
+Reference #18.7ee9fbcb.1796437185.348bce97
+
+https://errors.edgesuite.net/18.7ee9fbcb.1796437185.348bce97

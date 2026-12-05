@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "brand_ids": [
+   "volkswagen"
+  ],
+  "captured": "2026-12-05",
+  "source_url": "https://www.vwfs.co.kr/ep/evtProIngList",
+  "finance_company": "폭스바겐파이낸셜서비스코리아",
+  "method": "VW FS 목록(내장 브라우저) + 상세 이미지 스크린샷",
+  "not_collected": [
+   "재구매 이벤트(VW FS·Audi FS 상시 로열티 2025.12.08~2026.12.31, 월 구매 혜택 아님)"
+  ],
+  "CHANGE_NOTE": "2026-12-05: 진행중 프로모션이 12월 투아렉·골프TDI(2026.12.01~12.31)로 갱신. 11월 The Atlas(주유쿠폰)·ID.4(보증연장) 프로모션은 목록에서 사라짐(종료). 이번에는 상세 이미지의 견적 예시(금리·선수율·월 납입금)를 읽어 넣음. Audi FS 는 재구매 이벤트뿐."
+ },
+ "events_extra": [
+  {
+   "brand_id": "volkswagen",
+   "category": "finance",
+   "name": "12월 폭스바겐 투아렉 특별 금융 프로모션",
+   "model": "투아렉",
+   "url": "https://www.vwfs.co.kr/ep/evtProIngView?vo.evtPmtSeq=255",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "conf": "high",
+   "finance_company": "폭스바겐파이낸셜서비스코리아",
+   "finance_product": "잔가보장할부",
+   "finance_rate": "고객금리 2.99%",
+   "finance_term": "36개월(잔존가치 52.00%)",
+   "finance_down": "선수금 31.82%(28,879,607원)",
+   "finance_monthly": "월 299,000원",
+   "vehicle_price_krw": 108530000,
+   "text": "12월 폭스바겐 투아렉 특별 금융 프로모션 2026.12.01 ~ 2026.12.31 / The TOUAREG Prestige 잔가보장할부 예시: 차량 가격 108,530,000원, 고객금리 2.99%, 선수금 31.82%(28,879,607원), 계약기간 36개월, 잔존가치 52.00%, 월 납입금 299,000원 / 바디&파츠 프로텍션 서비스 1년 제공 / 등록비용 별도, 상세 견적은 전시장 상담"
+  },
+  {
+   "brand_id": "volkswagen",
+   "category": "finance",
+   "name": "12월 폭스바겐 골프 TDI 특별 금융 프로모션",
+   "model": "골프 TDI",
+   "url": "https://www.vwfs.co.kr/ep/evtProIngView?vo.evtPmtSeq=256",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "conf": "high",
+   "finance_company": "폭스바겐파이낸셜서비스코리아",
+   "finance_product": "일반할부",
+   "finance_rate": "고객금리 0.0%",
+   "finance_term": "48개월",
+   "finance_down": "선수금 46.37%(20,712,996원)",
+   "finance_monthly": "월 499,000원",
+   "vehicle_price_krw": 46400000,
+   "text": "12월 폭스바겐 골프TDI 특별 금융 프로모션 2026.12.01 ~ 2026.12.31 / The Golf TDI 일반할부 예시: 차량 가격 46,400,000원, 고객금리 0.0%, 선수금 46.37%(20,712,996원), 계약기간 48개월, 월 납입금 499,000원 / 등록비용 별도, 상세 견적은 전시장 상담"
+  }
+ ]
+}

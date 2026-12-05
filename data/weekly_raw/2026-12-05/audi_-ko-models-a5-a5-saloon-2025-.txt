@@ -1,0 +1,11 @@
+# url: https://www.audi.co.kr/ko/models/a5/a5-saloon-2025/
+# captured: 2026-12-05T02:17:20.848Z
+# method: Playwright(headless Chrome) document.body.innerText
+# status: http 403 final https://www.audi.co.kr/ko/models/a5/a5-saloon-2025/
+---
+Access Denied
+You don't have permission to access "http://www.audi.co.kr/ko/models/a5/a5-saloon-2025/" on this server.
+
+Reference #18.5d023517.1796437034.43ee184
+
+https://errors.edgesuite.net/18.5d023517.1796437034.43ee184
