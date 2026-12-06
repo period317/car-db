@@ -1,0 +1,478 @@
+[
+ {
+  "bid": "kia",
+  "u": "https://www.kia.com/kr/event/list",
+  "slug": "kia_-kr-event-list",
+  "status": "http 200 final https://www.kia.com/kr/event/list",
+  "len": 1193
+ },
+ {
+  "bid": "kia",
+  "u": "https://www.kia.com/kr/buy/special-offers",
+  "slug": "kia_-kr-buy-special-offers",
+  "status": "http 200 final https://www.kia.com/kr/buy/special-offers",
+  "len": 3788
+ },
+ {
+  "bid": "hyundai",
+  "u": "https://www.hyundai.com/kr/ko/event",
+  "slug": "hyundai_-kr-ko-event",
+  "status": "http 200 final https://www.hyundai.com/kr/ko/event",
+  "len": 2080
+ },
+ {
+  "bid": "hyundai",
+  "u": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
+  "slug": "hyundai_-kr-ko-e-vehicles-monthly-benefit",
+  "status": "http 200 final https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
+  "len": 6758
+ },
+ {
+  "bid": "genesis",
+  "u": "https://www.genesis.com/kr/ko/support/genesis-events.html",
+  "slug": "genesis_-kr-ko-support-genesis-events-html",
+  "status": "http 200 final https://www.genesis.com/kr/ko/support/genesis-events.html",
+  "len": 661
+ },
+ {
+  "bid": "genesis",
+  "u": "https://www.genesis.com/kr/ko/shopping/monthly-offer.html",
+  "slug": "genesis_-kr-ko-shopping-monthly-offer-html",
+  "status": "http 200 final https://www.genesis.com/kr/ko/shopping/monthly-offer.html",
+  "len": 915
+ },
+ {
+  "bid": "renault",
+  "u": "https://kor.renault.co.kr/discover-renault/event/list.jsp",
+  "slug": "renault_-discover-renault-event-list-jsp",
+  "status": "http 200 final https://kor.renault.co.kr/discover-renault/event/winter-list.jsp",
+  "len": 833
+ },
+ {
+  "bid": "renault",
+  "u": "https://kor.renault.co.kr/discover-renault/event/event-list.jsp",
+  "slug": "renault_-discover-renault-event-event-list-jsp",
+  "status": "http 200 final https://kor.renault.co.kr/discover-renault/event/event-list.jsp",
+  "len": 1417
+ },
+ {
+  "bid": "renault",
+  "u": "https://www.renault.co.kr/purchase-benefits.html",
+  "slug": "renault_-purchase-benefits-html",
+  "status": "http 200 final https://www.renault.co.kr/purchase-benefits.html",
+  "len": 912
+ },
+ {
+  "bid": "renault",
+  "u": "https://kor.renault.co.kr/hybrid-cars/grand-koleos/services-and-finance.jsp",
+  "slug": "renault_-hybrid-cars-grand-koleos-services-and-finance-jsp",
+  "status": "http 200 final https://kor.renault.co.kr/hybrid-cars/grand-koleos/services-and-finance.jsp",
+  "len": 3247
+ },
+ {
+  "bid": "renault",
+  "u": "https://kor.renault.co.kr/hybrid-cars/filante/services-and-finance.jsp",
+  "slug": "renault_-hybrid-cars-filante-services-and-finance-jsp",
+  "status": "http 200 final https://kor.renault.co.kr/hybrid-cars/filante/services-and-finance.jsp",
+  "len": 3170
+ },
+ {
+  "bid": "renault",
+  "u": "https://kor.renault.co.kr/hybrid-cars/arkana/services-and-finance.jsp",
+  "slug": "renault_-hybrid-cars-arkana-services-and-finance-jsp",
+  "status": "http 200 final https://kor.renault.co.kr/hybrid-cars/arkana/services-and-finance.jsp",
+  "len": 2680
+ },
+ {
+  "bid": "kgm",
+  "u": "https://www.kg-mobility.com/",
+  "slug": "kgm_-",
+  "status": "http 200 final https://www.kg-mobility.com/",
+  "len": 1727
+ },
+ {
+  "bid": "kgm",
+  "u": "https://www.kg-mobility.com/br/news/event",
+  "slug": "kgm_-br-news-event",
+  "status": "http 200 final https://www.kg-mobility.com/br/news/event",
+  "len": 924
+ },
+ {
+  "bid": "kgm",
+  "u": "https://www.kg-mobility.com/pr/pre-launch/rexton-phev",
+  "slug": "kgm_-pr-pre-launch-rexton-phev",
+  "status": "http 200 final https://www.kg-mobility.com/pr/pre-launch/rexton-phev",
+  "len": 1678
+ },
+ {
+  "bid": "kgm",
+  "u": "https://www.kg-mobility.com/od/promotion/monthly-benefits",
+  "slug": "kgm_-od-promotion-monthly-benefits",
+  "status": "http 200 final https://www.kg-mobility.com/od/promotion/monthly-benefits",
+  "len": 1210
+ },
+ {
+  "bid": "byd",
+  "u": "https://www.bydauto.kr/brand/events",
+  "slug": "byd_-brand-events",
+  "status": "http 200 final https://www.bydauto.kr/brand/events",
+  "len": 784
+ },
+ {
+  "bid": "volkswagen",
+  "u": "https://www.volkswagen.co.kr/app/local/testdrive/vw_event",
+  "slug": "volkswagen_-app-local-testdrive-vw-event",
+  "status": "http 200 final https://www.volkswagen.co.kr/app/local/testdrive/vw_event",
+  "len": 2165
+ },
+ {
+  "bid": "volkswagen",
+  "u": "https://www.volkswagen.co.kr/ko/promotion_news/ongoing-promotion.html",
+  "slug": "volkswagen_-ko-promotion-news-ongoing-promotion-html",
+  "status": "http 200 final https://www.volkswagen.co.kr/ko/promotion_news/ongoing-promotion.html",
+  "len": 1952
+ },
+ {
+  "bid": "toyota",
+  "u": "https://www.toyota.co.kr/seasonal-event/",
+  "slug": "toyota_-seasonal-event-",
+  "status": "http 200 final https://www.toyota.co.kr/seasonal-event/",
+  "len": 769
+ },
+ {
+  "bid": "toyota",
+  "u": "https://www.toyota.co.kr/test-drive/event/",
+  "slug": "toyota_-test-drive-event-",
+  "status": "http 200 final https://www.toyota.co.kr/test-drive/event/",
+  "len": 885
+ },
+ {
+  "bid": "toyota",
+  "u": "https://www.toyota.co.kr/seasonal-event/2026-dec-testdrive/",
+  "slug": "toyota_-seasonal-event-2026-dec-testdrive-",
+  "status": "http 200 final https://www.toyota.co.kr/seasonal-event/2026-dec-testdrive/",
+  "len": 2878
+ },
+ {
+  "bid": "toyota",
+  "u": "https://www.toyota.co.kr/benefit/monthly/",
+  "slug": "toyota_-benefit-monthly-",
+  "status": "http 200 final https://www.toyota.co.kr/benefit/monthly/",
+  "len": 3012
+ },
+ {
+  "bid": "lexus",
+  "u": "https://www.lexus.co.kr/purchase-benefit/",
+  "slug": "lexus_-purchase-benefit-",
+  "status": "http 200 final https://www.lexus.co.kr/purchase-benefit/monthly/",
+  "len": 3659
+ },
+ {
+  "bid": "lexus",
+  "u": "https://www.lexus.co.kr/purchase-benefit/monthly/",
+  "slug": "lexus_-purchase-benefit-monthly-",
+  "status": "http 200 final https://www.lexus.co.kr/purchase-benefit/monthly/",
+  "len": 3659
+ },
+ {
+  "bid": "lexus",
+  "u": "https://www.lexus.co.kr/purchase-benefit/amazing-switch/es-financial/",
+  "slug": "lexus_-purchase-benefit-amazing-switch-es-financial-",
+  "status": "http 200 final https://www.lexus.co.kr/purchase-benefit/amazing-switch/es-financial/",
+  "len": 6420
+ },
+ {
+  "bid": "mercedes",
+  "u": "https://www.mercedes-benz.co.kr/passengercars/buy/new-car/promotion.html",
+  "slug": "mercedes_-passengercars-buy-new-car-promotion-html",
+  "status": "http 200 final https://www.mercedes-benz.co.kr/passengercars/buy/new-car/promotion.html",
+  "len": 5171
+ },
+ {
+  "bid": "bmw",
+  "u": "https://www.bmw.co.kr/ko/discover/bmw-bev-membership.html",
+  "slug": "bmw_-ko-discover-bmw-bev-membership-html",
+  "status": "http 200 final https://www.bmw.co.kr/ko/discover/bmw-bev-membership.html#faq",
+  "len": 2756
+ },
+ {
+  "bid": "bmw",
+  "u": "https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion.html",
+  "slug": "bmw_-ko-finance-special-offer-financial-promotion-html",
+  "status": "http 200 final https://www.bmw.co.kr/ko/finance/special-offer/financial-promotion.html",
+  "len": 1080
+ },
+ {
+  "bid": "mini",
+  "u": "https://www.mini.co.kr/ko_KR/home/BEV_Membership.html",
+  "slug": "mini_-ko-KR-home-BEV-Membership-html",
+  "status": "http 200 final https://www.mini.co.kr/ko_KR/home/BEV_Membership.html",
+  "len": 3817
+ },
+ {
+  "bid": "mini",
+  "u": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-sf-special-offer.html",
+  "slug": "mini_-ko-KR-home-offers-special-offers-this-month-sf-special-offer-html",
+  "status": "http 200 final https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-sf-special-offer.html",
+  "len": 1174
+ },
+ {
+  "bid": "mini",
+  "u": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-special-offer.html",
+  "slug": "mini_-ko-KR-home-offers-special-offers-this-month-special-offer-html",
+  "status": "http 200 final https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-special-offer.html",
+  "len": 1191
+ },
+ {
+  "bid": "audi",
+  "u": "https://www.audi.co.kr/ko/aboutaudi/Auditoyou/",
+  "slug": "audi_-ko-aboutaudi-Auditoyou-",
+  "status": "http 403 final https://www.audi.co.kr/ko/aboutaudi/Auditoyou/",
+  "len": 217
+ },
+ {
+  "bid": "audi",
+  "u": "https://www.audi.co.kr/ko/models/a6/a6-sedan-2026/",
+  "slug": "audi_-ko-models-a6-a6-sedan-2026-",
+  "status": "http 403 final https://www.audi.co.kr/ko/models/a6/a6-sedan-2026/",
+  "len": 221
+ },
+ {
+  "bid": "audi",
+  "u": "https://www.audi.co.kr/ko/models/a5/a5-saloon-2025/",
+  "slug": "audi_-ko-models-a5-a5-saloon-2025-",
+  "status": "http 403 final https://www.audi.co.kr/ko/models/a5/a5-saloon-2025/",
+  "len": 222
+ },
+ {
+  "bid": "audi",
+  "u": "https://www.audi.co.kr/ko/models/a-6-e-tron/a6-e-tron-performance-2025/",
+  "slug": "audi_-ko-models-a-6-e-tron-a6-e-tron-performance-2025-",
+  "status": "http 403 final https://www.audi.co.kr/ko/models/a-6-e-tron/a6-e-tron-performance-2025/",
+  "len": 242
+ },
+ {
+  "bid": "audi",
+  "u": "https://www.audi.co.kr/ko/models/q5/q5-suv-2025/",
+  "slug": "audi_-ko-models-q5-q5-suv-2025-",
+  "status": "http 403 final https://www.audi.co.kr/ko/models/q5/q5-suv-2025/",
+  "len": 219
+ },
+ {
+  "bid": "audi",
+  "u": "https://www.audi.co.kr/ko/models/q3/q3_2026/",
+  "slug": "audi_-ko-models-q3-q3-2026-",
+  "status": "http 403 final https://www.audi.co.kr/ko/models/q3/q3_2026/",
+  "len": 215
+ },
+ {
+  "bid": "volvo",
+  "u": "https://www.volvocar.co.kr/buy/purchase/ex90-test-drive-campaign-nov/",
+  "slug": "volvo_-buy-purchase-ex90-test-drive-campaign-nov-",
+  "status": "http 200 final https://www.volvocar.co.kr/buy/purchase/ex90-test-drive-campaign-nov/",
+  "len": 2134
+ },
+ {
+  "bid": "volvo",
+  "u": "https://www.volvocar.co.kr/buy/purchase/test-drive/",
+  "slug": "volvo_-buy-purchase-test-drive-",
+  "status": "http 200 final https://www.volvocar.co.kr/buy/purchase/test-drive/",
+  "len": 2018
+ },
+ {
+  "bid": "volvo",
+  "u": "https://www.volvocar.co.kr/buy/purchase/family_repurchase/",
+  "slug": "volvo_-buy-purchase-family-repurchase-",
+  "status": "http 200 final https://www.volvocar.co.kr/buy/purchase/family_repurchase/",
+  "len": 1663
+ },
+ {
+  "bid": "polestar",
+  "u": "https://www.polestar.com/kr/offers/new/",
+  "slug": "polestar_-kr-offers-new-",
+  "status": "http 200 final https://www.polestar.com/kr/offers/new/",
+  "len": 2227
+ },
+ {
+  "bid": "polestar",
+  "u": "https://www.polestar.com/kr/offers/polestar-4-coupe-2027-total-offer/",
+  "slug": "polestar_-kr-offers-polestar-4-coupe-2027-total-offer-",
+  "status": "http 200 final https://www.polestar.com/kr/offers/polestar-4-coupe-2027-total-offer/",
+  "len": 5797
+ },
+ {
+  "bid": "polestar",
+  "u": "https://www.polestar.com/kr/offers/new/polestar-3/",
+  "slug": "polestar_-kr-offers-new-polestar-3-",
+  "status": "http 200 final https://www.polestar.com/kr/offers/new/polestar-3/",
+  "len": 2490
+ },
+ {
+  "bid": "polestar",
+  "u": "https://www.polestar.com/kr/offers/polestar-3-2027-total-offer/",
+  "slug": "polestar_-kr-offers-polestar-3-2027-total-offer-",
+  "status": "http 200 final https://www.polestar.com/kr/offers/polestar-3-2027-total-offer/",
+  "len": 4710
+ },
+ {
+  "bid": "polestar",
+  "u": "https://www.polestar.com/kr/offers/polestar-3-2027-owner-benefit/",
+  "slug": "polestar_-kr-offers-polestar-3-2027-owner-benefit-",
+  "status": "http 200 final https://www.polestar.com/kr/offers/polestar-3-2027-owner-benefit/",
+  "len": 1660
+ },
+ {
+  "bid": "chevrolet",
+  "u": "https://www.chevrolet.co.kr/",
+  "slug": "chevrolet_-",
+  "status": "http 403 final https://www.chevrolet.co.kr/",
+  "len": 201
+ },
+ {
+  "bid": "chevrolet",
+  "u": "https://www.chevrolet.co.kr/events",
+  "slug": "chevrolet_-events",
+  "status": "http 403 final https://www.chevrolet.co.kr/events",
+  "len": 207
+ },
+ {
+  "bid": "chevrolet",
+  "u": "https://www.chevrolet.co.kr/events/trax-trailblazer-promotion",
+  "slug": "chevrolet_-events-trax-trailblazer-promotion",
+  "status": "http 403 final https://www.chevrolet.co.kr/events/trax-trailblazer-promotion",
+  "len": 234
+ },
+ {
+  "bid": "chevrolet",
+  "u": "https://www.chevrolet.co.kr/purchase/offers-faq.gm",
+  "slug": "chevrolet_-purchase-offers-faq-gm",
+  "status": "http 403 final https://www.chevrolet.co.kr/purchase/offers-faq.gm",
+  "len": 223
+ },
+ {
+  "bid": "cadillac",
+  "u": "https://www.cadillac.co.kr/campaign/request-test-drive.gm",
+  "slug": "cadillac_-campaign-request-test-drive-gm",
+  "status": "http 403 final https://www.cadillac.co.kr/campaign/request-test-drive.gm",
+  "len": 228
+ },
+ {
+  "bid": "landrover",
+  "u": "https://www.landroverkorea.co.kr/offers/new-defender/index.html",
+  "slug": "landrover_-offers-new-defender-index-html",
+  "status": "http 200 final https://www.landroverkorea.co.kr/offers/new-defender/index.html",
+  "len": 5831
+ },
+ {
+  "bid": "landrover",
+  "u": "https://www.landroverkorea.co.kr/offers/the-new-range-rover/index.html",
+  "slug": "landrover_-offers-the-new-range-rover-index-html",
+  "status": "http 200 final https://www.rangerover.com/ko-kr/offers/the-new-range-rover/index.html",
+  "len": 5157
+ },
+ {
+  "bid": "jeep",
+  "u": "https://www.jeep.co.kr/shopping_tools/incentive_offer.html",
+  "slug": "jeep_-shopping-tools-incentive-offer-html",
+  "status": "http 403 final https://www.jeep.co.kr/shopping_tools/incentive_offer.html",
+  "len": 231
+ },
+ {
+  "bid": "porsche",
+  "u": "https://www.porsche-fs.co.kr/",
+  "slug": "porsche_-",
+  "status": "http 200 final https://www.porsche-fs.co.kr/",
+  "len": 1312
+ },
+ {
+  "bid": "porsche",
+  "u": "https://www.porsche-fs.co.kr/promotion/macan",
+  "slug": "porsche_-promotion-macan",
+  "status": "ERR page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.porsche-fs.co.kr/promotion/macan",
+  "len": 0
+ },
+ {
+  "bid": "porsche",
+  "u": "https://www.porsche-fs.co.kr/promotion/cayenne-electric",
+  "slug": "porsche_-promotion-cayenne-electric",
+  "status": "http 200 final https://www.porsche-fs.co.kr/promotion/cayenne-electric",
+  "len": 3013
+ },
+ {
+  "bid": "porsche",
+  "u": "https://www.porsche-fs.co.kr/promotion/panamera",
+  "slug": "porsche_-promotion-panamera",
+  "status": "ERR page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.porsche-fs.co.kr/promotion/panamera",
+  "len": 0
+ },
+ {
+  "bid": "porsche",
+  "u": "https://www.porsche-fs.co.kr/promotion/taycan",
+  "slug": "porsche_-promotion-taycan",
+  "status": "http 200 final https://www.porsche-fs.co.kr/promotion/taycan",
+  "len": 3382
+ },
+ {
+  "bid": "porsche",
+  "u": "https://www.porsche-fs.co.kr/promotion/911",
+  "slug": "porsche_-promotion-911",
+  "status": "ERR page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.porsche-fs.co.kr/promotion/911",
+  "len": 0
+ },
+ {
+  "bid": "porsche",
+  "u": "https://www.porsche-fs.co.kr/promotion/cayenne",
+  "slug": "porsche_-promotion-cayenne",
+  "status": "http 200 final https://www.porsche-fs.co.kr/promotion/cayenne",
+  "len": 2923
+ },
+ {
+  "bid": "tesla",
+  "u": "https://www.tesla.com/events/tesla-special-test-drive-event",
+  "slug": "tesla_-events-tesla-special-test-drive-event",
+  "status": "http 403 final https://www.tesla.com/events/tesla-special-test-drive-event",
+  "len": 232
+ },
+ {
+  "bid": "hyundai_finance",
+  "u": "https://www.hyundaicapital.com/nwcafn/prchprgm/CPNCPP0101.hc",
+  "slug": "hyundai_finance_hyundaicapital-com-nwcafn-prchprgm-CPNCPP0101-hc",
+  "status": "ERR page.goto: Timeout 45000ms exceeded.",
+  "len": 0
+ },
+ {
+  "bid": "hyundai_finance",
+  "u": "https://www.hyundaicapital.com/mbrssvc/evnt/CPMSEV0402.hc",
+  "slug": "hyundai_finance_hyundaicapital-com-mbrssvc-evnt-CPMSEV0402-hc",
+  "status": "ERR page.goto: Timeout 45000ms exceeded.",
+  "len": 0
+ },
+ {
+  "bid": "hyundai_finance",
+  "u": "https://www.hyundaicapital.com/mbrssvc/evnt/CPMSEV0401.hc",
+  "slug": "hyundai_finance_hyundaicapital-com-mbrssvc-evnt-CPMSEV0401-hc",
+  "status": "ERR page.goto: Timeout 45000ms exceeded.",
+  "len": 0
+ },
+ {
+  "bid": "bmw_finance",
+  "u": "https://www.bmwfs.co.kr/kr/promotion/list",
+  "slug": "bmw_finance_bmwfs-co-kr-kr-promotion-list",
+  "status": "http 200 final https://www.bmwfs.co.kr/kr/promotion/list",
+  "len": 2824
+ },
+ {
+  "bid": "volkswagen_finance",
+  "u": "https://www.vwfs.co.kr/ep/evtProIngList",
+  "slug": "volkswagen_finance_vwfs-co-kr-ep-evtProIngList",
+  "status": "http 200 final https://www.vwfs.co.kr/ep/evtProIngList",
+  "len": 3289
+ },
+ {
+  "bid": "volkswagen_finance",
+  "u": "https://www.audifs.co.kr/ep/evtProIngList",
+  "slug": "volkswagen_finance_audifs-co-kr-ep-evtProIngList",
+  "status": "http 200 final https://www.audifs.co.kr/ep/evtProIngList",
+  "len": 3608
+ }
+]

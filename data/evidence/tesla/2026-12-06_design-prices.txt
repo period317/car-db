@@ -1,0 +1,16 @@
+# url: https://www.tesla.com/ko_kr/modely/design
+# captured: 2026-12-06T12:50:00
+# method: 내장 브라우저 접근성 트리 텍스트(가격이 텍스트로 노출됨, headless는 403). Model 3 는 https://www.tesla.com/ko_kr/model3/design 같은 방식. '연료비 절감 전' 가격
+---
+[Model Y /ko_kr/modely/design]
+Model Y 400 주행 가능 거리 201 km/h 최고 속도 5.9 0-100 km/h
+Model Y 프리미엄 ₩49,990,000 RWD(후륜 구동)
+Model Y 프리미엄 ₩66,990,000 Long Range AWD(사륜구동)
+Model Y L 프리미엄 ₩72,990,000 상시 사륜구동(AWD)
+₩49,990,000 연료비 절감 전
+[Model 3 /ko_kr/model3/design]
+Model 3 430 주행 가능 거리 201 km/h 최고 속도 6.2 0-100 km/h
+Model 3 ₩46,990,000 RWD(후륜 구동)
+Model 3 Premium ₩59,990,000 Long Range RWD(후륜 구동)
+Model 3 Performance ₩69,990,000 AWD(사륜 구동)
+₩46,990,000 연료비 절감 전

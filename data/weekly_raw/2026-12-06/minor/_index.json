@@ -1,0 +1,104 @@
+[
+ {
+  "id": "ford",
+  "u": "https://flak.co.kr/ford/owner/event",
+  "st": "http 200 final https://flak.co.kr/ford/owner/event title 에프엘오토코리아",
+  "len": 1050
+ },
+ {
+  "id": "lincoln",
+  "u": "https://flak.co.kr/lincoln/owner/event",
+  "st": "http 200 final https://flak.co.kr/lincoln/owner/event title 프리미엄 SUV, 럭셔리 SUV 모델",
+  "len": 939
+ },
+ {
+  "id": "jaguar",
+  "u": "https://www.jaguar.com/ko-kr/index.html",
+  "st": "http 200 final https://www.jaguar.com/ko-kr/index.html title 재규어 한국 Copy Nothing.",
+  "len": 1073
+ },
+ {
+  "id": "peugeot",
+  "u": "https://www.epeugeot.co.kr/Sales/promotion",
+  "st": "http 404 final https://www.epeugeot.co.kr/Sales/promotion title 페이지를 찾을 수 없음 | Peugeot",
+  "len": 1548
+ },
+ {
+  "id": "peugeot_home",
+  "u": "https://www.epeugeot.co.kr",
+  "st": "http 200 final https://www.epeugeot.co.kr/ title 푸조 코리아 공식 홈페이지 I PEUGEOT KOREA",
+  "len": 4149
+ },
+ {
+  "id": "ds",
+  "u": "https://www.dsautomobiles.co.kr",
+  "st": "http 200 final https://www.dsautomobiles.co.kr/ title Index",
+  "len": 829
+ },
+ {
+  "id": "maserati",
+  "u": "https://www.maserati.com/kr/ko",
+  "st": "http 200 final https://www.maserati.com/kr/ko title 마세라티 공식 웹사이트 - 럭셔리 이탈리아 자동차 - Maserati KR",
+  "len": 1761
+ },
+ {
+  "id": "citroen",
+  "u": "https://www.citroen.co.kr",
+  "st": "ERR page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.citroen.co.kr/",
+  "len": 0
+ },
+ {
+  "id": "ferrari",
+  "u": "https://www.ferrari.com/ko-KR",
+  "st": "http 202 final https://www.ferrari.com/ko-KR title 페라리 공식 웹사이트",
+  "len": 50
+ },
+ {
+  "id": "lamborghini",
+  "u": "https://www.lamborghini.com/ko-en",
+  "st": "http 200 final https://www.lamborghini.com/ko-en title Automobili Lamborghini - Official Website | Lamborghini.com",
+  "len": 3014
+ },
+ {
+  "id": "bentley",
+  "u": "https://www.bentleymotors.com/en/",
+  "st": "http 403 final https://www.bentleymotors.com/en/ title Access Denied",
+  "len": 204
+ },
+ {
+  "id": "rolls_royce",
+  "u": "https://www.rolls-roycemotorcars.com/ko_KR/home.html",
+  "st": "http 200 final https://www.rolls-roycemotorcars.com/ko_KR/home.html title 롤스로이스 모터카: Inspiring Greatness",
+  "len": 566
+ },
+ {
+  "id": "mclaren",
+  "u": "https://cars.mclaren.com/kr-ko",
+  "st": "http 200 final https://www.mclaren.com/cars/kr-ko title Page Not Found",
+  "len": 733
+ },
+ {
+  "id": "aston_martin",
+  "u": "https://www.astonmartin.com/en/dealers",
+  "st": "http 200 final https://www.astonmartin.com/en/dealers title Aston Martin Dealer Search - Find a Dealer | Aston Martin",
+  "len": 1029
+ },
+ {
+  "id": "lotus",
+  "u": "https://www.lotuscars.com/ko-KR",
+  "st": "http 200 final https://www.lotuscars.com/ko-KR title Lotus Cars Official Website | Lotus Cars",
+  "len": 1096
+ },
+ {
+  "id": "tesla_y",
+  "u": "https://www.tesla.com/ko_kr/modely/design",
+  "st": "http 403 final https://www.tesla.com/ko_kr/modely/design title Access Denied",
+  "len": 214
+ },
+ {
+  "id": "tesla_3",
+  "u": "https://www.tesla.com/ko_kr/model3/design",
+  "st": "http 403 final https://www.tesla.com/ko_kr/model3/design title Access Denied",
+  "len": 214
+ }
+]

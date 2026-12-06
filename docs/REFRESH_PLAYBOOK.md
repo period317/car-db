@@ -24,6 +24,7 @@ python -I scripts/check_stale.py
 - (3)에 나온 항목은 페이지에서 아직 보이는지 확인해 종료된 것은 기간을 정정한다.
 - **매월 1~7일 첫 실행**은 전 브랜드를 구매혜택 상세까지 전체 갱신(월 단위 프로모션이 바뀜).
 - 새 페이지 주소를 알게 되면 `data/watch_pages.json` 에 추가한다.
+- **빠른 전수 점검**: `node scripts/weekly_fetch.mjs <오늘>` 로 감시 페이지 전체를 `data/weekly_raw/<오늘>/` 에 저장한 뒤 지난 실행본과 숫자 지문을 비교한다. 403·시간 초과 페이지와 탭/이미지 페이지는 내장 브라우저로 한 번씩 연다(`docs/LESSONS.md` 2026-12-06).
 
 ## 2. 브랜드별 갱신
 각 `data/offers/<브랜드>_*.json`의 `meta.source_url`(또는 `site`, `urls`)을 다시 열어 같은 필드 구조로 새 파일을 저장한다.

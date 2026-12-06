@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-05",
-  "total_records": 336,
+  "generated": "2026-12-06",
+  "total_records": 350,
   "files": {
     "offers/audi_2026-12-05.json": {
       "brand_id": "audi",
@@ -23,17 +23,17 @@
       "source": "https://www.bydauto.kr",
       "caveat": "구매 혜택/할인/금융 프로모션 페이지는 사이트에서 찾지 못함. 견적내기(구성) 페이지는 이벤트 텍스트 외 정보 없음. 금융사 미확인."
     },
-    "offers/cadillac_2026-11-22.json": {
+    "offers/cadillac_2026-12-06.json": {
       "brand_id": "cadillac",
-      "records": 2,
-      "captured": "2026-11-22",
+      "records": 3,
+      "captured": "2026-12-06",
       "source": "https://www.cadillac.co.kr/purchase/current-offers.gm",
-      "caveat": "다른 모델(리릭 등)은 이 페이지에 오퍼 미게시. 금융사 명칭 미표기('제휴할부/제휴오토리스')."
+      "caveat": "금융사 명칭 미표기(제휴할부/제휴오토리스). 2027 VISTIQ는 공통 재구매 할인 2%만 표기."
     },
-    "offers/chevrolet_2026-11-22.json": {
+    "offers/chevrolet_2026-12-06.json": {
       "brand_id": "chevrolet",
-      "records": 4,
-      "captured": "2026-11-22",
+      "records": 5,
+      "captured": "2026-12-06",
       "source": "https://www.chevrolet.co.kr/events/trax-trailblazer-promotion",
       "caveat": null
     },
@@ -85,13 +85,13 @@
       "source": "https://www.vwfs.co.kr/ep/evtProIngList",
       "caveat": null
     },
-    "offers/ford_lincoln_2026-11-05.json": {
+    "offers/ford_lincoln_2026-12-06.json": {
       "brand_id": [
         "ford",
         "lincoln"
       ],
       "records": 2,
-      "captured": "2026-11-05",
+      "captured": "2026-12-06",
       "source": "https://flak.co.kr",
       "caveat": "프로모션 페이지가 이미지 1장 기반일 수 있으나 목록상 '종료'로 표기돼 스크린샷 스캔 생략. 뉴스/보도 기준 2026-06 신차(올-뉴 익스페디션) 출시 등은 별도 확인 필요."
     },
@@ -109,17 +109,17 @@
       "source": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
       "caveat": null
     },
-    "offers/jaguar_2026-11-05.json": {
+    "offers/jaguar_2026-12-06.json": {
       "brand_id": "jaguar",
       "records": 1,
-      "captured": "2026-11-05",
+      "captured": "2026-12-06",
       "source": "https://www.jaguar.com/ko-kr/index.html",
       "caveat": "'판매 중단'은 사이트 구조에서 추정한 것이며 공식 발표로 확인하지 못함. 기존 오너 서비스는 계속될 수 있음."
     },
-    "offers/jeep_2026-11-22.json": {
+    "offers/jeep_2026-12-06.json": {
       "brand_id": "jeep",
       "records": 2,
-      "captured": "2026-11-22",
+      "captured": "2026-12-06",
       "source": "https://www.jeep.co.kr/shopping_tools/incentive_offer.html",
       "caveat": "'최대 1,270만원'은 제휴 금융상품 이용 시 합산 최대치. 트림·색상·재고별 조건 상이. 적용 기간 미표기(85주년 구매 프로그램)."
     },
@@ -173,19 +173,19 @@
         "액세서리 번들링 패키지·스마일 All in(보증 연장 패키지 WPP)은 범위 밖이라 행을 만들지 않음."
       ]
     },
-    "offers/others_2026-11-05.json": {
+    "offers/others_2026-12-06.json": {
       "brand_id": null,
       "records": 10,
-      "captured": "2026-11-05",
+      "captured": "2026-12-06",
       "source": null,
       "caveat": null
     },
-    "offers/peugeot_2026-11-05.json": {
+    "offers/peugeot_2026-12-06.json": {
       "brand_id": "peugeot",
-      "records": 1,
-      "captured": "2026-11-05",
-      "source": "https://www.epeugeot.co.kr",
-      "caveat": "공식 사이트의 '이 달의 프로모션'(/Sales/promotion)이 404(페이지를 찾을 수 없음)로 표시됨 → 사이트에서 혜택 확인 불가. 푸조는 네이버 공식 스토어에서 전 차종 온라인 판매(예약금 100만원)하며 프로모션도 거기서 게시되는 것으로 보도됨."
+      "records": 10,
+      "captured": "2026-12-06",
+      "source": "https://base.epeugeot.co.kr/Sales/promotion",
+      "caveat": "'최대 N만원 혜택*'의 *는 '제휴 금융상품 이용 시'. 금융사 미표기. 구매 혜택 및 혜택 적용 후 가격은 전시장 문의."
     },
     "offers/polestar_2026-12-05.json": {
       "brand_id": "polestar",
@@ -194,10 +194,10 @@
       "source": "https://www.polestar.com/kr/",
       "caveat": null
     },
-    "offers/porsche_2026-12-05.json": {
+    "offers/porsche_2026-12-06.json": {
       "brand_id": "porsche",
-      "records": 4,
-      "captured": "2026-12-05",
+      "records": 7,
+      "captured": "2026-12-06",
       "source": "https://www.porsche-fs.co.kr/",
       "caveat": null
     },
@@ -208,20 +208,20 @@
       "source": "https://www.renault.co.kr/purchase-benefits.html",
       "caveat": null
     },
-    "offers/tesla_2026-11-05.json": {
-      "brand_id": "tesla",
-      "records": 6,
-      "captured": "2026-11-05",
-      "source": "https://www.tesla.com/ko_kr",
-      "caveat": null
-    },
-    "offers/tesla_2026-11-22.json": {
+    "offers/tesla_2026-12-06.json": {
       "brand_id": [
         "tesla"
       ],
       "records": 2,
-      "captured": "2026-11-22",
+      "captured": "2026-12-06",
       "source": "https://www.tesla.com/ko_kr/support/vehicle-financing-options",
+      "caveat": null
+    },
+    "offers/tesla_prices_2026-12-06.json": {
+      "brand_id": "tesla",
+      "records": 6,
+      "captured": "2026-12-06",
+      "source": "https://www.tesla.com/ko_kr",
       "caveat": null
     },
     "offers/toyota_2026-12-05.json": {

@@ -1,0 +1,52 @@
+{
+ "meta": {
+  "brand_id": "cadillac",
+  "captured": "2026-12-06",
+  "source_url": "https://www.cadillac.co.kr/purchase/current-offers.gm",
+  "period": "2026-12-01 ~ 2026-12-31 (광고기간)",
+  "customer_center": "한국지엠 080-3000-5000 (쉐보레 파일과 동일 법인)",
+  "urls": {
+   "test_drive": "https://www.cadillac.co.kr/campaign/request-test-drive.gm",
+   "quote": "https://www.cadillac.co.kr/campaign/request-quote.gm",
+   "dealers": "https://www.cadillac.co.kr/locate-sales-dealer"
+  },
+  "method": "내장 브라우저 innerText (이미지 아님)",
+  "caveat": "금융사 명칭 미표기(제휴할부/제휴오토리스). 2027 VISTIQ는 공통 재구매 할인 2%만 표기.",
+  "CHANGE_NOTE": "2026-12-06: 12월 프로모션 처음 확인(12/5는 접근 차단). ESCALADE 제휴할부 3.5% → 3.3%, 제휴오토리스 3.5% → 3.4%. 출고 기념품 리모와 캐리어는 12월 출고 고객 대상(선착순 문구 없음). ESCALADE IQ 재고 프로그램 3% 할인(IQ 한정) 새로 표기. 2027 VISTIQ 재구매 할인 2% 표기(기본 혜택은 미표기)."
+ },
+ "offers": [
+  {
+   "model": "2026 ESCALADE & ESCALADE ESV",
+   "base_program_choose_one": [
+    "프로그램1) 700만원 할인",
+    "프로그램 2) 3.3% 제휴할부 (36개월, 선수금 30% 기준)",
+    "프로그램 3) 3.4% 제휴오토리스 (60개월, 보증금 30% 기준)"
+   ],
+   "custom_stackable": [
+    "법인 및 개인사업자 고객 : 2% 할인",
+    "프리미엄 브랜드 차량 보유 고객 : 1% 할인",
+    "재고 프로그램 : 2% 할인 (한정재고)"
+   ],
+   "delivery_gift": "출고 기념품 (12월 출고 고객 대상) 리모와 (RIMOWA) 캐리어 증정",
+   "repurchase_discount_pct": 2
+  },
+  {
+   "model": "2026 ESCALADE IQ & ESCALADE IQL",
+   "base_program": "500만원 할인",
+   "custom_program": "재고 프로그램 : 3% 할인 (IQ 한정)",
+   "repurchase_discount_pct": 2
+  },
+  {
+   "model": "2027 VISTIQ",
+   "repurchase_discount_pct": 2,
+   "note": "공통 할인조건 표에 재구매할인 2%만 표기, 기본 프로그램 미표기"
+  }
+ ],
+ "common_conditions": [
+  "재구매할인: 기존 GM차량(캐딜락/쉐보레/GMC) 보유고객 대상, 기본할인과 중복 적용 가능",
+  "기존 ESCALADE를 보유한 고객이 The New ESCALADE 및 ESCALADE IQ/IQL 구매 시 추가 1% 할인 적용",
+  "금리 및 월 납입료는 상품 조건에 따라 상이, 신용도에 따라 계약 진행여부 달라질 수 있음",
+  "광고기간: 2026.12.01 – 2026.12.31"
+ ],
+ "events_extra": []
+}

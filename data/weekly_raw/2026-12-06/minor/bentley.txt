@@ -1,0 +1,9 @@
+# url: https://www.bentleymotors.com/en/
+# status: http 403 final https://www.bentleymotors.com/en/ title Access Denied
+---
+Access Denied
+You don't have permission to access "http://www.bentleymotors.com/en/" on this server.
+
+Reference #18.fda2317.1796568557.95f99a90
+
+https://errors.edgesuite.net/18.fda2317.1796568557.95f99a90

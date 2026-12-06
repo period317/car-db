@@ -1,0 +1,9 @@
+# url: https://www.tesla.com/events/tesla-special-test-drive-event
+# captured: 2026-12-06T12:10:00
+# method: 내장 브라우저 접근성 트리(본문 텍스트 그대로). headless는 403. 쿠키 배너는 누르지 않음
+---
+Events
+더욱 특별하게 즐기는 Tesla 시승 이벤트
+Showing events near 대한민국
+각각의 Tesla 스토어에서 진행되는 색다른 시승을 경험해 보세요.
+No upcoming events nearby

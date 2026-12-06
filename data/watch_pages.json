@@ -201,8 +201,10 @@
    "event_list": [
     "https://www.cadillac.co.kr/campaign/request-test-drive.gm"
    ],
-   "benefit_pages": [],
-   "note": "프로모션 페이지 주소는 data/offers/cadillac_*.json meta 참고"
+   "benefit_pages": [
+    "https://www.cadillac.co.kr/purchase/current-offers.gm"
+   ],
+   "note": "프로모션 페이지 주소는 data/offers/cadillac_*.json meta 참고 / 2026-12-06: 월별 프로모션 /purchase/current-offers.gm(텍스트, 광고기간 표기) 추가"
   },
   {
    "brand_id": "landrover",
@@ -276,6 +278,15 @@
    ],
    "benefit_pages": [],
    "note": "진행 중 이벤트/프로모션 목록. 상세는 제목·기간만 텍스트(조건은 이미지)"
+  },
+  {
+   "brand_id": "peugeot",
+   "brand_ko": "푸조",
+   "event_list": [],
+   "benefit_pages": [
+    "https://base.epeugeot.co.kr/Sales/promotion"
+   ],
+   "note": "2026-12-06 발견: 홈 'TEST DRIVE & BUY' 링크. '이 달의 프로모션' 카드는 트림 select 를 하나씩 바꿔 읽기, 숨겨진 옛 카드는 제외. 옛 www.epeugeot.co.kr/Sales/promotion 은 404"
   }
  ]
 }

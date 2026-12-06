@@ -1,0 +1,8 @@
+# url: https://www.ferrari.com/ko-KR
+# status: http 202 final https://www.ferrari.com/ko-KR title 페라리 공식 웹사이트
+---
+Racing
+Sports Cars
+Collections
+
+페라리의 최신 소식을 받아보세요.

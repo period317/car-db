@@ -1,0 +1,9 @@
+# url: https://www.tesla.com/ko_kr/model3/design
+# status: http 403 final https://www.tesla.com/ko_kr/model3/design title Access Denied
+---
+Access Denied
+You don't have permission to access "http://www.tesla.com/ko_kr/model3/design" on this server.
+
+Reference #18.54e9fbcb.1796568600.912e10b3
+
+https://errors.edgesuite.net/18.54e9fbcb.1796568600.912e10b3

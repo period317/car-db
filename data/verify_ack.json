@@ -1,5 +1,6 @@
 {
   "claims": [
+    {"brand_id": "chevrolet", "title_contains": "12월 차종별 구매혜택", "claim": "모델:트랙스 크로스오버, 트레일블레이저", "reason": "2026-12-06 확인: 차종별 구매혜택 페이지는 영문 TRAX CROSSOVER, TRAILBLAZER 로 표기. 같은 두 모델"},
     {"brand_id": "chevrolet", "title_contains": "트랙스 크로스오버", "claim": "모델:트랙스 크로스오버", "reason": "2026-11-06 확인: 공식 페이지 영문 표기 TRAX CROSSOVER와 같은 모델"},
     {"brand_id": "chevrolet", "title_contains": "트레일블레이저", "claim": "모델:트레일블레이저", "reason": "2026-11-06 확인: 공식 페이지 영문 표기 TRAILBLAZER와 같은 모델"},
     {"brand_id": "audi", "title_contains": "A5 Saloon", "claim": "모델:A5 Saloon", "reason": "2026-11-06 확인: 페이지 본문은 'Audi A5'로만 표기하고 주소가 a5-saloon-2025 인 같은 모델"},
