@@ -1,0 +1,3 @@
+# url: https://www.hyundaicapital.com/nwcafn/prchprgm/CPNCPP0101.hc
+# status: ERR page.goto: Timeout 45000ms exceeded.
+---

@@ -754,7 +754,8 @@
     "status": null,
     "note": null,
     "collected_categories": [
-      "event"
+      "event",
+      "finance"
     ],
     "has_data": true
   },

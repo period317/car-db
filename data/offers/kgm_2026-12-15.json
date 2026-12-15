@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "brand_id": "kgm",
+  "captured": "2026-12-15",
+  "source_url": "https://www.kg-mobility.com/od/promotion/monthly-benefits",
+  "period": "12월 (페이지 표기 '12월 금융 프로모션')",
+  "method": "모델 목록·가격은 headless innerText, 모델별 스페셜 혜택은 내장 브라우저에서 모델 탭 9개 클릭. 이벤트 목록 /br/news/event, 홈 배너(렉스턴 PHEV 사전등록)",
+  "units": "가격은 원 단위 시작가(원문 '부터').",
+  "scope": "렉스턴 뉴 아레나 탭이 사라지고 티볼리 탭이 생김(9개 모델). 토레스·토레스 밴은 11월의 트리플 오일 패스가 스페셜 혜택에서 빠짐(칸 비어 있음).",
+  "other_urls": {
+   "test_drive": "https://www.kg-mobility.com/od/network/test-driving",
+   "purchase_consult": "https://www.kg-mobility.com/od/network/purchase-consult",
+   "pre_order": "https://www.kg-mobility.com/cm/pre-order/10000810025",
+   "rexton_phev_pre_launch": "https://www.kg-mobility.com/pr/pre-launch/rexton-phev"
+  },
+  "note_common": "금융 프로모션/재구매 로열티/국민 지킴이 연말 감사 프로모션은 모든 모델 동일, 무쏘 비즈 서포트는 무쏘 탭에만",
+  "not_included": "KGM EV 안심 클리닉(서비스, 범위 밖). 가을 드라이브 페스타(~11/30)·K-세일페스타(~11/15) 종료.",
+  "recheck_2026_12_15": "2026-12-15 주간 재확인: 모델 탭 9개 클릭. 액티언 탭의 스페셜 혜택 '트리플 오일 패스 무상지원(엔진오일 SET 3회 무상 교환)'이 사라짐(칸 비어 있음) → special_benefit 비움. 12월 금융 프로모션·재구매 로열티·국민 지킴이·무쏘 비즈 서포트·라이트페이 플랜(액티언 하이브리드·토레스 하이브리드·티볼리)·가격은 동일. 이벤트 목록(/br/news/event) 동일, 택시 구매 프로모션은 12/4 종료(기간 그대로)."
+ },
+ "finance_promotion": [
+  "무이자 12개월 (선수율 50%)",
+  "4.8% 48개월 (선수율 ZERO)",
+  "5.2% 60개월 (선수율 ZERO)",
+  "5.5% 72개월 (선수율 ZERO)"
+ ],
+ "other_benefits": {
+  "재구매 로열티": "2대째 10만원, 3대째 20만원",
+  "국민 지킴이 연말 감사 프로모션": "소방관, 경찰관, 군인, 의료진 본인 및 직계가족 20만원",
+  "무쏘 비즈 서포트": "사업자 고객 자동차세 10년 지원 (무쏘 페이지에서만 표시)"
+ },
+ "models": [
+  {
+   "model": "무쏘",
+   "price_from": 30400000,
+   "trims": "M5 / M7 / M9",
+   "special_benefit": null
+  },
+  {
+   "model": "액티언 하이브리드",
+   "price_from": 38950000,
+   "trims": "S8",
+   "special_benefit": "라이트(Lite)페이 플랜(유예할부형): 60개월 최소 월 23만원대, 선수금 30%, 5.6%(60개월), 최대 53% 유예 + 트리플 오일 패스"
+  },
+  {
+   "model": "토레스 하이브리드",
+   "price_from": 33020000,
+   "trims": "T5 / T7",
+   "special_benefit": "라이트(Lite)페이 플랜(유예할부형): 60개월 최소 월 19만원대, 선수금 30%, 5.6%(60개월), 최대 53% 유예 + 트리플 오일 패스"
+  },
+  {
+   "model": "무쏘 EV",
+   "price_from": 48500000,
+   "trims": "MX / 블랙엣지",
+   "special_benefit": null
+  },
+  {
+   "model": "토레스",
+   "price_from": 29960000,
+   "trims": "T5 / T7",
+   "special_benefit": null
+  },
+  {
+   "model": "토레스 밴",
+   "price_from": 28150000,
+   "trims": "TV5 / TV7",
+   "special_benefit": null
+  },
+  {
+   "model": "토레스 EVX",
+   "price_from": 46020000,
+   "trims": "E5 / E7",
+   "special_benefit": null
+  },
+  {
+   "model": "액티언",
+   "price_from": 36170000,
+   "trims": "S8",
+   "special_benefit": null
+  },
+  {
+   "model": "티볼리",
+   "price_from": 20970000,
+   "trims": "1.6MPI : V1 / V3, 1.5GDI : V5 / V7",
+   "special_benefit": "라이트(Lite)페이 플랜(유예할부형): 60개월 최소 월 13만원대, 선수금 30%, 5.6%(60개월), 최대 50% 유예 + 트리플 오일 패스"
+  }
+ ],
+ "events_extra": [
+  {
+   "name": "KGM 택시 구매 프로모션",
+   "model": "택시 모델",
+   "period": "2026-11-05 ~ 2026-12-04",
+   "url": "https://www.kg-mobility.com/cm/pre-order/10000810026",
+   "conf": "high",
+   "text": "택시 전용 판매 조건: 택시 모델 구매 고객 대상 100만원 할인(차종 별도 확인) / 택시 동료 소개 시 40만 KGM 포인트 지급(본인 20만 + 소개자 20만) / 트리플 오일 패스 무상 지원(엔진오일 SET 3회 무상 교환) / KGM Experience Center 강남 방문만 해도 할리스 커피 + 물티슈 증정, 현장 시승 또는 구매상담 시 워셔액 + 세차권 증정 / 상담 희망 모델: KGM New 토레스, KGM New 토레스 하이브리드, KGM 액티언 2027, KGM 액티언 하이브리드 2027, KGM 토레스 EVX 2027 / 기간은 이벤트 목록 표기(2026.11.05 ~ 2026.12.04), 상세 페이지에는 기간 표기 없음 / 2026-12-05 이벤트 목록 재확인: 기간 2026.11.05 ~ 2026.12.04 그대로(종료)"
+  },
+  {
+   "name": "렉스턴 PHEV 고객 사전등록 이벤트",
+   "model": "렉스턴 PHEV",
+   "period": "2026-12-01 ~ (종료일 미표기)",
+   "url": "https://www.kg-mobility.com/pr/pre-launch/rexton-phev",
+   "conf": "high",
+   "text": "사전등록 이벤트: 기한 내 사전등록 완료 고객 추첨 고체형 탈취/방향제(인원 텍스트 미표기), 발표 2027년 1월 중 / 출고고객 이벤트: 사전등록 후 본인 명의로 렉스턴 PHEV 출고 고객 추첨 고체형 탈취/방향제 기프트 세트(인원 미표기, 법인·리스 명의 제외), 발표 2027년 2월 중 / 사전등록 고객은 전담 영업사원 배정, 12월 중 순차 연락 / 기간: 2026.12.01(화)부터"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "brand_id": "byd",
+  "captured": "2026-12-15",
+  "site": "https://www.bydauto.kr",
+  "method": "이벤트 목록 headless innerText + 상세(events-view/206) 이미지 본문 스크린샷 육안. 쿠키 배너 거부.",
+  "price_note": "표기 가격 '만 원'. 보조금 반영 여부 페이지에 명시 없음(전기차 보조금 별도 가능성). 트림명은 일부만 확인.",
+  "urls": {
+   "build_quote": "https://www.bydauto.kr/purchase/build-my-car",
+   "test_drive": "https://www.bydauto.kr/purchase/test-drive",
+   "consult": "https://www.bydauto.kr/purchase/purchase-consult",
+   "ev_conversion_calc": "https://www.bydauto.kr/purchase/conversion-cost-calculator",
+   "events": "https://www.bydauto.kr/brand/events"
+  },
+  "caveat": "구매 혜택/할인/금융 프로모션 페이지는 사이트에서 찾지 못함. 견적내기(구성) 페이지는 이벤트 텍스트 외 정보 없음. 금융사 미확인.",
+  "recheck_2026_12_05": "2026-12-05 이벤트 목록: 진행중 1건(Merry BYD Christmas, 게시 12.01~01.04, 행사 12.5-1.4). 11월 이벤트 2건(NETFLIX 전시장·DM-i 연비 챌린지)은 목록에서 사라짐(종료). 가격은 이번에 다시 읽지 않아 비움(구매 혜택 아님).",
+  "recheck_2026_12_15": "2026-12-15 주간 재확인: 이벤트 목록 진행중 2건. 'BYD DOLPHIN 무이자 프로그램'(events-view/211, 2026.12.01~12.31, 본문 이미지) 신규 → 스크롤 스크린샷 육안으로 수집. Merry BYD Christmas 는 그대로."
+ },
+ "prices_manwon": [],
+ "events": [],
+ "events_extra": [
+  {
+   "name": "Merry BYD Christmas — 매장방문 & 시승 이벤트, SEALION 6 DM-i 3박 4일 장기 시승",
+   "model": null,
+   "period": "2026-12-05 ~ 2027-01-04",
+   "url": "https://www.bydauto.kr/brand/events-view/206",
+   "conf": "high",
+   "text": "라이언이 BYD 전시장에 떴다! Merry BYD Christmas (12.5-1.4), 전국 BYD 전시장 / 이벤트 1: 방문 고객 선착순 8,000명 BYDx카카오프렌즈 콜라보 담요, 시승 고객 선착순 4,000명 라이언 우산 또는 라이언 유리컵 2p 패키지(2종 중 랜덤, 1인 1회, 전국 통합 기준) / 이벤트 2: 12월 한 달 전시장 방문 고객 대상 BYD SEALION 6 DM-i 3박 4일 시승권(사용 기간 12.11~1.4, 전시장별 운영 대수 상이, 일부 전시장 미운영) / 이벤트 3: SNS 후기 추첨 신세계 상품권 100만 원 1명, 라이언 셀피 포켓 카메라 10명, 라이언 손난로 보조배터리 10명, 스타벅스 1만 원권 30명(당첨자 발표 1.18) / 이벤트 4: 미니 크리스마스 트리 원데이클래스 참여자 BYD 굿즈 / 목록 게시 기간 2026.12.01 ~ 2027.01.04"
+  },
+  {
+   "name": "BYD DOLPHIN 무이자 프로그램",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "category": "finance",
+   "finance_company": "하나캐피탈",
+   "finance_product": "BYD 오토할부 상품",
+   "finance_rate": "연 0.0%(고정금리, 36개월) / 유이자 상품 적용 시 최대 9.9%",
+   "finance_term": "36개월(상품 기간 12개월 ~ 60개월)",
+   "finance_down": "선수금 10,000,000원",
+   "finance_monthly": "月할부금 363,620원(대출원금 13,090,000원)",
+   "vehicle_price_krw": 24500000,
+   "text": "36개월 무이자 혜택 / DOLPHIN(24,500,000원) 36개월 0.0% 선수금 10,000,000원 대출원금 13,090,000원 月할부금 363,620원 / 기간, 선수율 등에 따라 유이자 상품이 제공될 수 있음 / 대상: 개인(사업자) 및 법인사업자 / 중도상환수수료 면제(유이자 상품 적용 시 최대 2%) / 금리기준일 2026년 11월 1일 / 약정금리(고정) 연 0.0%, 유이자 상품 적용 시 최대 9.9% / 상품 기간 12개월 ~ 60개월",
+   "url": "https://www.bydauto.kr/brand/events-view/211",
+   "model": "BYD DOLPHIN",
+   "conf": "high"
+  }
+ ]
+}

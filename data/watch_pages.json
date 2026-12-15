@@ -280,6 +280,17 @@
    "note": "진행 중 이벤트/프로모션 목록. 상세는 제목·기간만 텍스트(조건은 이미지)"
   },
   {
+   "brand_id": "renault_finance",
+   "brand_ko": "모빌라이즈파이낸셜서비스(르노코리아)",
+   "event_list": [
+    "https://www.mobilize-fs.co.kr/micro/event/eventList.jsp"
+   ],
+   "benefit_pages": [
+    "https://www.mobilize-fs.co.kr/micro/event/eventView.jsp?idx=1301"
+   ],
+   "note": "2026-12-15 추가(이전엔 감시 목록에 없어 11/10 이후 35일 미확인 → 품질 점검 stale-30d). 재구매 이벤트 idx=1301 이 매달 같은 주소로 기간·내용이 바뀜. 상세 본문은 이미지(980x3760) → 확대율 75% 스크롤 스크린샷. evidence 는 data/evidence/_finance/"
+  },
+  {
    "brand_id": "peugeot",
    "brand_ko": "푸조",
    "event_list": [],

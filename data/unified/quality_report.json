@@ -1,12 +1,12 @@
 {
  "stats": {
-  "date": "2026-12-06",
-  "records": 350,
+  "date": "2026-12-15",
+  "records": 348,
   "verified_rate": 100.0,
   "by_category": {
-   "benefit": 138,
+   "benefit": 134,
    "event": 67,
-   "finance": 88,
+   "finance": 90,
    "status": 13,
    "price": 40,
    "testdrive": 4
@@ -14,20 +14,20 @@
   "brand_counts": {
    "audi": 6,
    "bmw": 13,
-   "byd": 1,
+   "byd": 2,
    "cadillac": 3,
    "chevrolet": 5,
    "mini": 11,
    "hyundai": 97,
    "kia": 89,
-   "genesis": 19,
+   "genesis": 20,
    "renault": 5,
    "volkswagen": 4,
    "jeep": 2,
-   "kgm": 17,
+   "kgm": 16,
    "landrover": 2,
    "lexus": 8,
-   "mercedes": 8,
+   "mercedes": 5,
    "peugeot": 10,
    "polestar": 4,
    "porsche": 7,
@@ -38,16 +38,9 @@
  },
  "counts": {
   "INFO": 72,
-  "WARN": 61
+  "WARN": 66
  },
  "issues": [
-  {
-   "level": "INFO",
-   "rule": "benefit-without-price",
-   "id": 12,
-   "brand": "쉐보레",
-   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
-  },
   {
    "level": "INFO",
    "rule": "benefit-without-price",
@@ -56,32 +49,67 @@
    "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
   },
   {
-   "level": "WARN",
-   "rule": "expired",
-   "id": 93,
-   "brand": "르노코리아",
-   "message": "기간 만료: 2026-11-30"
-  },
-  {
-   "level": "WARN",
-   "rule": "stale-14d",
-   "id": 93,
-   "brand": "르노코리아",
-   "message": "수집 후 26일 경과"
+   "level": "INFO",
+   "rule": "benefit-without-price",
+   "id": 14,
+   "brand": "쉐보레",
+   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
   },
   {
    "level": "WARN",
    "rule": "expired",
-   "id": 194,
+   "id": 170,
+   "brand": "현대",
+   "message": "기간 만료: 2026-12-06"
+  },
+  {
+   "level": "WARN",
+   "rule": "expired",
+   "id": 172,
+   "brand": "현대",
+   "message": "기간 만료: 2026-12-10"
+  },
+  {
+   "level": "WARN",
+   "rule": "expired",
+   "id": 173,
+   "brand": "현대",
+   "message": "기간 만료: 2026-12-11"
+  },
+  {
+   "level": "WARN",
+   "rule": "expired",
+   "id": 178,
+   "brand": "현대",
+   "message": "기간 만료: 2026-12-07"
+  },
+  {
+   "level": "WARN",
+   "rule": "expired",
+   "id": 195,
    "brand": "KG모빌리티",
    "message": "기간 만료: 2026-12-04"
   },
   {
    "level": "WARN",
    "rule": "required-field",
-   "id": 286,
+   "id": 284,
    "brand": "시트로엥",
    "message": "source_url 비어 있음"
+  },
+  {
+   "level": "INFO",
+   "rule": "benefit-without-price",
+   "id": 333,
+   "brand": "볼보",
+   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
+  },
+  {
+   "level": "INFO",
+   "rule": "benefit-without-price",
+   "id": 334,
+   "brand": "볼보",
+   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
   },
   {
    "level": "INFO",
@@ -133,25 +161,18 @@
    "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
   },
   {
-   "level": "INFO",
-   "rule": "benefit-without-price",
-   "id": 342,
-   "brand": "볼보",
-   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
-  },
-  {
-   "level": "INFO",
-   "rule": "benefit-without-price",
+   "level": "WARN",
+   "rule": "expired",
    "id": 343,
    "brand": "볼보",
-   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
+   "message": "기간 만료: 2026-12-11"
   },
   {
    "level": "WARN",
    "rule": "duplicate",
-   "id": 305,
+   "id": 303,
    "brand": "polestar",
-   "message": "같은 레코드 2건 중복: id [305, 306]"
+   "message": "같은 레코드 2건 중복: id [303, 304]"
   },
   {
    "level": "INFO",
@@ -590,147 +611,161 @@
   {
    "level": "WARN",
    "rule": "discount-type-no-amount",
-   "id": 95,
-   "brand": "메르세데스-벤츠",
-   "message": "유형은 할인인데 금액·율을 뽑지 못함(세부내용 확인): 12월 '구매상담' 이벤트"
-  },
-  {
-   "level": "WARN",
-   "rule": "discount-type-no-amount",
    "id": 96,
    "brand": "메르세데스-벤츠",
-   "message": "유형은 할인인데 금액·율을 뽑지 못함(세부내용 확인): 개별소비세 할인 혜택"
+   "message": "유형은 할인인데 금액·율을 뽑지 못함(세부내용 확인): 12월 '구매상담' 이벤트"
   },
   {
    "level": "WARN",
    "rule": "benefit-type-unknown",
    "id": 97,
    "brand": "메르세데스-벤츠",
+   "message": "유형을 분류하지 못함: 12월 빠른 출고 추가 기프트"
+  },
+  {
+   "level": "WARN",
+   "rule": "discount-type-no-amount",
+   "id": 98,
+   "brand": "메르세데스-벤츠",
+   "message": "유형은 할인인데 금액·율을 뽑지 못함(세부내용 확인): 개별소비세 할인 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "benefit-type-unknown",
+   "id": 99,
+   "brand": "메르세데스-벤츠",
    "message": "유형을 분류하지 못함: 메르세데스-벤츠 신한카드"
   },
   {
    "level": "WARN",
    "rule": "benefit-type-unknown",
-   "id": 98,
+   "id": 100,
    "brand": "메르세데스-벤츠",
    "message": "유형을 분류하지 못함: 파이낸셜 이용 공통 혜택"
   },
   {
    "level": "WARN",
    "rule": "discount-type-no-amount",
-   "id": 104,
+   "id": 102,
    "brand": "미니",
    "message": "유형은 할인인데 금액·율을 뽑지 못함(세부내용 확인): MINI NEXT 중고차 매입 지원금"
   },
   {
    "level": "WARN",
    "rule": "discount-type-no-amount",
-   "id": 106,
+   "id": 104,
    "brand": "미니",
    "message": "유형은 할인인데 금액·율을 뽑지 못함(세부내용 확인): MINI 리워드 프로그램 재구매 지원"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 153,
+   "id": 151,
    "brand": "지프",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 랭글러"
   },
   {
    "level": "WARN",
    "rule": "benefit-raw-key",
-   "id": 155,
+   "id": 153,
    "brand": "캐딜락",
    "message": "세부내용에 영문 내부 키가 남음: 2026 ESCALADE IQ & ESCALADE IQL 12월 프로모션"
   },
   {
+   "level": "WARN",
+   "rule": "benefit-raw-key",
+   "id": 159,
+   "brand": "토요타",
+   "message": "세부내용에 영문 내부 키가 남음: CAMRY HEV"
+  },
+  {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 166,
+   "id": 164,
    "brand": "포르쉐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 911"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 167,
+   "id": 165,
    "brand": "포르쉐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 마칸"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 168,
+   "id": 166,
    "brand": "포르쉐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 카이엔"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 169,
+   "id": 167,
    "brand": "포르쉐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 카이엔 일렉트릭"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 170,
+   "id": 168,
    "brand": "포르쉐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 타이칸"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 171,
+   "id": 169,
    "brand": "포르쉐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 파나메라"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 172,
+   "id": 170,
    "brand": "폭스바겐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: The Golf"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 173,
+   "id": 171,
    "brand": "폭스바겐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: The Touareg"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
+   "id": 174,
+   "brand": "폴스타",
+   "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: Polestar 3 (2027년식)"
+  },
+  {
+   "level": "INFO",
+   "rule": "event-name-missing",
+   "id": 175,
+   "brand": "폴스타",
+   "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: Polestar 3 (2027년식)"
+  },
+  {
+   "level": "INFO",
+   "rule": "event-name-missing",
    "id": 176,
-   "brand": "폴스타",
-   "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: Polestar 3 (2027년식)"
-  },
-  {
-   "level": "INFO",
-   "rule": "event-name-missing",
-   "id": 177,
-   "brand": "폴스타",
-   "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: Polestar 3 (2027년식)"
-  },
-  {
-   "level": "INFO",
-   "rule": "event-name-missing",
-   "id": 178,
    "brand": "폴스타",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: Polestar 4 coupé (2027년식)"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 183,
+   "id": 181,
    "brand": "푸조",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 308 SMART HYBRID Allure Smart Hybrid"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 184,
+   "id": 182,
    "brand": "푸조",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 308 SMART HYBRID GT Smart Hybrid"
   },
@@ -786,70 +821,70 @@
   {
    "level": "WARN",
    "rule": "evidence-old",
-   "id": 128,
+   "id": 126,
    "brand": "쉐보레",
    "message": "증거 원문이 2026-11-22에 저장된 것으로 오래됨: 메리 트랙스마스 페스티벌 시승 이벤트"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
-   "id": 137,
+   "id": 135,
    "brand": "제네시스",
    "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: 제네시스 전기차 대한항공 마일리지 적립 프로모션"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
-   "id": 150,
+   "id": 149,
    "brand": "제네시스",
    "message": "증거 원문이 2026-11-22에 저장된 것으로 오래됨: GV90 제네시스 파이낸스 THE 90 리스 프로모션"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
-   "id": 151,
+   "id": 150,
    "brand": "제네시스",
    "message": "증거 원문이 2026-11-22에 저장된 것으로 오래됨: GV90 Neolun 제네시스 파이낸스 THE 90 리스 프로모션"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
-   "id": 157,
+   "id": 155,
    "brand": "테슬라",
    "message": "증거 원문이 2026-11-10에 저장된 것으로 오래됨: Tesla 시승 신청"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
-   "id": 192,
+   "id": 190,
    "brand": "현대",
    "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: N 택시 인제스피디움 차량 구매 혜택"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
-   "id": 197,
+   "id": 195,
    "brand": "현대",
    "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: 현대자동차 X 직트럭 트레이드인 프로모션"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
-   "id": 198,
+   "id": 196,
    "brand": "현대",
    "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: 현대자동차 어드밴티지 프로그램"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
-   "id": 199,
+   "id": 197,
    "brand": "현대",
    "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: 현대자동차가 준비한 운전결심만의 전용혜택!"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
-   "id": 227,
+   "id": 225,
    "brand": "현대",
    "message": "증거 원문이 2026-11-22에 저장된 것으로 오래됨: 차차 알아보기 룰렛 이벤트"
   },
@@ -866,6 +901,13 @@
    "id": null,
    "brand": "롤스로이스",
    "message": "수집된 혜택·가격 레코드 없음(점검결과만 있거나 미수집)"
+  },
+  {
+   "level": "WARN",
+   "rule": "benefit-no-model",
+   "id": null,
+   "brand": "메르세데스-벤츠",
+   "message": "혜택은 있으나 어느 모델에 적용되는지(model) 정보가 없음"
   },
   {
    "level": "INFO",
@@ -935,13 +977,6 @@
    "rule": "benefit-no-model",
    "id": null,
    "brand": "테슬라",
-   "message": "혜택은 있으나 어느 모델에 적용되는지(model) 정보가 없음"
-  },
-  {
-   "level": "WARN",
-   "rule": "benefit-no-model",
-   "id": null,
-   "brand": "BYD",
    "message": "혜택은 있으나 어느 모델에 적용되는지(model) 정보가 없음"
   },
   {

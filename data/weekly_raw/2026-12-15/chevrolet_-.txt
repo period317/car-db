@@ -1,0 +1,9 @@
+# url: https://www.chevrolet.co.kr/
+# status: http 403 final https://www.chevrolet.co.kr/
+---
+Access Denied
+You don't have permission to access "http://www.chevrolet.co.kr/" on this server.
+
+Reference #18.b69fd817.1797332094.379392a
+
+https://errors.edgesuite.net/18.b69fd817.1797332094.379392a
