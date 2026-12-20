@@ -6,6 +6,8 @@
     {"brand_id": "audi", "title_contains": "A5 Saloon", "claim": "모델:A5 Saloon", "reason": "2026-11-06 확인: 페이지 본문은 'Audi A5'로만 표기하고 주소가 a5-saloon-2025 인 같은 모델"},
     {"brand_id": "kia", "title_contains": "Carnival", "claim": "모델:카니발", "reason": "2026-11-06 확인: 이벤트 목록이 영문 'The new Carnival'로 표기. 한글 카니발과 같은 모델"},
     {"brand_id": "renault", "title_contains": "필랑트 누아르", "claim": "모델:Filante", "reason": "2026-11-06 확인: 이벤트 페이지가 한글 '필랑트'로 표기(대상 차종: 필랑트). 영문 Filante와 같은 모델"},
-    {"brand_id": "renault", "title_contains": "필랑트 누아르", "claim": "기간 종료일", "reason": "2026-11-06 확인: 이벤트 페이지가 기간을 '2026년 11월 5일 ~ 30일'로 월을 줄여 표기. 종료일은 2026-11-30"}
+    {"brand_id": "renault", "title_contains": "필랑트 누아르", "claim": "기간 종료일", "reason": "2026-11-06 확인: 이벤트 페이지가 기간을 '2026년 11월 5일 ~ 30일'로 월을 줄여 표기. 종료일은 2026-11-30"},
+    {"brand_id": "renault", "title_contains": "윈터페스타 : 필랑트 시승", "claim": "기간 종료일", "reason": "2026-12-20 확인: 이벤트 상세·목록 표기가 '2026년 12월 16일 ~ 31일'(연·월 생략된 종료일). 종료일 2026-12-31 과 같음"},
+    {"brand_id": "renault", "title_contains": "윈터페스타 : 그랑 콜레오스 시승", "claim": "기간 종료일", "reason": "2026-12-20 확인: 이벤트 상세·목록 표기가 '2026년 12월 16일 ~ 31일'(연·월 생략된 종료일). 종료일 2026-12-31 과 같음"}
   ]
 }

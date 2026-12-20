@@ -38,7 +38,7 @@
    "event_period": "2026-12-01 ~ 2026-12-20",
    "event_url": "https://www.hyundai.com/kr/ko/event/event-hyundai-avante-free-test-drive-pass-2612",
    "event_detail_collected": false,
-   "note": "2026-11-15 재확인: '현대 드라이빙 라운지 시승 이벤트 with 디 올 뉴 아반떼'(응모 ~11-08)와 '아이오닉 6 N X G-STAR 2026 시승 이벤트'(응모 ~11-08) 모두 응모가 종료되어 현대 이벤트 목록(33건, 11/15 전수 확인)에서 사라짐. 새 시승 이벤트는 11/15 기준 없음(이력은 history에 ended로 기록됨). / 2026-11-22: 시승 단독 이벤트는 없음. '차차 알아보기 룰렛 이벤트'(2026-11-16~12-21, 응모 26.11.12~12.21)는 퀴즈 + 디 올 뉴 투싼 견적내기·시승해보기·전시장 방문 예약 중 택1 완료 후 룰렛(에어팟 5 3명, 배민 기프티콘 100명, 커피 기프티콘 300명) — 시승이 선택지 중 하나라 has_event는 false로 두고 events_extra 에만 넣음",
+   "note": "2026-11-15 재확인: '현대 드라이빙 라운지 시승 이벤트 with 디 올 뉴 아반떼'(응모 ~11-08)와 '아이오닉 6 N X G-STAR 2026 시승 이벤트'(응모 ~11-08) 모두 응모가 종료되어 현대 이벤트 목록(33건, 11/15 전수 확인)에서 사라짐. 새 시승 이벤트는 11/15 기준 없음(이력은 history에 ended로 기록됨). / 2026-11-22: 시승 단독 이벤트는 없음. '차차 알아보기 룰렛 이벤트'(2026-11-16~12-21, 응모 26.11.12~12.21)는 퀴즈 + 디 올 뉴 투싼 견적내기·시승해보기·전시장 방문 예약 중 택1 완료 후 룰렛(에어팟 5 3명, 배민 기프티콘 100명, 커피 기프티콘 300명) — 시승이 선택지 중 하나라 has_event는 false로 두고 events_extra 에만 넣음 / 2026-12-20: 아반떼 무료 시승권 이벤트는 오늘(12-20) 종료일, 목록에 아직 표시. 새 시승 이벤트 없음",
    "detail_level": "none"
   },
   {
@@ -137,7 +137,7 @@
    "event_period": "2026-12-04 ~ 2026-12-31 (관람권 추첨은 2027-01-31까지 시승 완료 고객)",
    "event_url": "https://kor.renault.co.kr/discover-renault/event.jsp?t_seq=9528",
    "event_detail_collected": true,
-   "note": "2026-12-05: 세일 페스타 시승 이벤트·필랑트 누아르 출시 기념 이벤트는 11/30 종료",
+   "note": "2026-12-05: 세일 페스타 시승 이벤트·필랑트 누아르 출시 기념 이벤트는 11/30 종료 / 2026-12-20: 윈터페스타 시승 이벤트 2건 추가(2026-12-16~31) — 필랑트(t_seq=9530: 시승신청 투썸 커피 세트 50명·시승완료 보스 스피커 15명·차량구매 삼성 무빙스타일 M7 1명), 그랑 콜레오스(t_seq=9529: 시승신청 배스킨라빈스 50명·시승완료 아웃백 10만 원권 15명·차량구매 롯데호텔 라세느 4인 외식권 1명). events_extra 에 수록",
    "detail_level": "event_collected"
   },
   {
@@ -247,8 +247,13 @@
     "Polestar 4 coupé"
    ],
    "policy": "모델별 예약 페이지. 정책 미수집",
-   "has_event": false,
-   "detail_level": "url_only"
+   "has_event": true,
+   "detail_level": "event_collected",
+   "event_name": "Polestar 12월 한정 홀리데이 구매 혜택(시승 완료 고객 혜택)",
+   "event_benefit": "이벤트 기간 내 Polestar 차량 시승 완료 고객에게 Polestar 홀리데이 초콜릿 제공(신규 계약 고객은 별도 추첨: 스웨덴 왕복 항공권 등)",
+   "event_period": "2026-12-04 ~ 2026-12-31",
+   "event_url": "https://www.polestar.com/kr/offers/polestar-4-coupe-2027-total-offer/",
+   "event_detail_collected": true
   },
   {
    "brand_id": "toyota",

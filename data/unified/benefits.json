@@ -36,8 +36,8 @@
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/bmw/2026-12-05_bev-membership.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/bmw/2026-12-20_bev-membership.txt",
+  "evidence_date": "2026-12-20"
  },
  {
   "id": 2,
@@ -632,7 +632,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.kg-mobility.com/od/promotion/monthly-benefits",
   "confidence": "high",
-  "source_record_id": 182,
+  "source_record_id": 185,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -672,7 +672,7 @@
   "period_end": null,
   "link": "https://www.kg-mobility.com/pr/pre-launch/rexton-phev",
   "confidence": "high",
-  "source_record_id": 196,
+  "source_record_id": 199,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -712,7 +712,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.kg-mobility.com/od/promotion/monthly-benefits",
   "confidence": "high",
-  "source_record_id": 185,
+  "source_record_id": 188,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -752,7 +752,7 @@
   "period_end": "2026-12-04",
   "link": "https://www.kg-mobility.com/cm/pre-order/10000810026",
   "confidence": "high",
-  "source_record_id": 195,
+  "source_record_id": 198,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -792,7 +792,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.kg-mobility.com/od/promotion/monthly-benefits",
   "confidence": "high",
-  "source_record_id": 187,
+  "source_record_id": 190,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -832,7 +832,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.kg-mobility.com/od/promotion/monthly-benefits",
   "confidence": "high",
-  "source_record_id": 194,
+  "source_record_id": 197,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -872,7 +872,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.kia.com/kr/event/detail?eventId=579",
   "confidence": "high",
-  "source_record_id": 247,
+  "source_record_id": 250,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -912,7 +912,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.kia.com/kr/event/detail?eventId=580",
   "confidence": "high",
-  "source_record_id": 249,
+  "source_record_id": 252,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -952,7 +952,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.kia.com/kr/event/detail?eventId=544",
   "confidence": "medium",
-  "source_record_id": 254,
+  "source_record_id": 257,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -992,7 +992,7 @@
   "period_end": "2027-01-31",
   "link": "https://www.kia.com/kr/event/detail?eventId=582",
   "confidence": "high",
-  "source_record_id": 250,
+  "source_record_id": 253,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -1032,7 +1032,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.kia.com/kr/event/detail?eventId=583",
   "confidence": "high",
-  "source_record_id": 248,
+  "source_record_id": 251,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -1112,7 +1112,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 200,
+  "source_record_id": 203,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -1232,7 +1232,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 202,
+  "source_record_id": 205,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -1312,7 +1312,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 204,
+  "source_record_id": 207,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -1392,7 +1392,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 206,
+  "source_record_id": 209,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -1472,7 +1472,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 208,
+  "source_record_id": 211,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -1512,7 +1512,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 210,
+  "source_record_id": 213,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -1592,7 +1592,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 226,
+  "source_record_id": 229,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -1712,7 +1712,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 228,
+  "source_record_id": 231,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -1792,7 +1792,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 230,
+  "source_record_id": 233,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -1912,7 +1912,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 218,
+  "source_record_id": 221,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -1952,7 +1952,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.kia.com/kr/event/detail?eventId=525",
   "confidence": "medium",
-  "source_record_id": 255,
+  "source_record_id": 258,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -1992,7 +1992,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 220,
+  "source_record_id": 223,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -2032,7 +2032,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 216,
+  "source_record_id": 219,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -2072,7 +2072,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 214,
+  "source_record_id": 217,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -2112,7 +2112,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 234,
+  "source_record_id": 237,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -2232,7 +2232,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 224,
+  "source_record_id": 227,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -2312,7 +2312,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 198,
+  "source_record_id": 201,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -2392,7 +2392,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 222,
+  "source_record_id": 225,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -2512,7 +2512,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 212,
+  "source_record_id": 215,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -2592,7 +2592,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 246,
+  "source_record_id": 249,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -2632,7 +2632,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 232,
+  "source_record_id": 235,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -2712,7 +2712,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 236,
+  "source_record_id": 239,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -2792,7 +2792,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 238,
+  "source_record_id": 241,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -2872,7 +2872,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 242,
+  "source_record_id": 245,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -2952,7 +2952,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 244,
+  "source_record_id": 247,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3152,7 +3152,7 @@
   "period_end": null,
   "link": "https://www.kia.com/kr/buy/special-offers",
   "confidence": "medium",
-  "source_record_id": 240,
+  "source_record_id": 243,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3232,7 +3232,7 @@
   "period_end": null,
   "link": "https://www.landroverkorea.co.kr/offers/new-defender/index.html",
   "confidence": "medium",
-  "source_record_id": 258,
+  "source_record_id": 261,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3272,7 +3272,7 @@
   "period_end": null,
   "link": "https://www.landroverkorea.co.kr/offers/the-new-range-rover/index.html",
   "confidence": "medium",
-  "source_record_id": 257,
+  "source_record_id": 260,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3312,7 +3312,7 @@
   "period_end": null,
   "link": "https://www.lexus.co.kr/purchase-benefit/amazing-switch/es-financial/",
   "confidence": "medium",
-  "source_record_id": 266,
+  "source_record_id": 269,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3352,7 +3352,7 @@
   "period_end": null,
   "link": "https://www.lexus.co.kr/purchase-benefit/monthly/",
   "confidence": "medium",
-  "source_record_id": 265,
+  "source_record_id": 268,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3392,7 +3392,7 @@
   "period_end": null,
   "link": "https://www.lexus.co.kr/purchase-benefit/monthly/",
   "confidence": "medium",
-  "source_record_id": 259,
+  "source_record_id": 262,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3432,7 +3432,7 @@
   "period_end": null,
   "link": "https://www.lexus.co.kr/purchase-benefit/monthly/",
   "confidence": "medium",
-  "source_record_id": 260,
+  "source_record_id": 263,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3472,7 +3472,7 @@
   "period_end": null,
   "link": "https://www.lexus.co.kr/purchase-benefit/monthly/",
   "confidence": "medium",
-  "source_record_id": 262,
+  "source_record_id": 265,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3512,7 +3512,7 @@
   "period_end": null,
   "link": "https://www.lexus.co.kr/purchase-benefit/monthly/",
   "confidence": "medium",
-  "source_record_id": 263,
+  "source_record_id": 266,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3552,7 +3552,7 @@
   "period_end": null,
   "link": "https://www.lexus.co.kr/purchase-benefit/monthly/",
   "confidence": "medium",
-  "source_record_id": 264,
+  "source_record_id": 267,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3592,7 +3592,7 @@
   "period_end": null,
   "link": "https://www.lexus.co.kr/purchase-benefit/monthly/",
   "confidence": "medium",
-  "source_record_id": 261,
+  "source_record_id": 264,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3672,7 +3672,7 @@
   "period_end": "2026-12-31",
   "link": "https://kor.renault.co.kr/hybrid-cars/arkana/services-and-finance.jsp",
   "confidence": "high",
-  "source_record_id": 315,
+  "source_record_id": 319,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3712,7 +3712,7 @@
   "period_end": "2026-12-31",
   "link": "https://kor.renault.co.kr/hybrid-cars/filante/services-and-finance.jsp",
   "confidence": "high",
-  "source_record_id": 314,
+  "source_record_id": 318,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3752,7 +3752,7 @@
   "period_end": "2026-12-31",
   "link": "https://kor.renault.co.kr/discover-renault/event.jsp?t_seq=9528",
   "confidence": "high",
-  "source_record_id": 316,
+  "source_record_id": 320,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3761,6 +3761,46 @@
  },
  {
   "id": 95,
+  "ym": "2026-12",
+  "period_status": "기준월 해당",
+  "brand_id": "renault",
+  "brand_ko": "르노코리아",
+  "model": "Filante",
+  "sub_model": null,
+  "model_year": null,
+  "target_scope": "특정 모델",
+  "event_name": "르노 안심가득 윈터페스타 : 필랑트 시승 이벤트",
+  "types": "시승혜택,보증·서비스",
+  "title": "르노 안심가득 윈터페스타 : 필랑트 시승 이벤트",
+  "discount_type": "할인 없음",
+  "discount_amount_krw": null,
+  "discount_rate_pct": null,
+  "discount_options": null,
+  "max_benefit_krw": null,
+  "discount": null,
+  "conditions": "필랑트 Hybrid E-Tech 시승 이벤트(최대 7년 14만km 보증); 이벤트 페이지 '시승 신청하기'를 끝까지 완료한 고객 대상, 시승 완료·차량 구매(계약 완료)는 이벤트 기간 내 완료 건, 중복 당첨 없음",
+  "reward": "경품(추첨): 시승신청 투썸플레이스 커피 세트 50명, 시승완료 보스 사운드링크 마이크로 스피커 2세대 15명, 차량구매 삼성 무빙스타일 M7 (80cm) 라이트 1명; 5만 원 초과 경품 제세공과금(22%) 당첨자 부담",
+  "finance_company": null,
+  "finance_product": null,
+  "finance_rate": null,
+  "finance_term": null,
+  "finance_down": null,
+  "finance_monthly": null,
+  "vehicle_price_krw": null,
+  "detail": "필랑트 Hybrid E-Tech 시승 이벤트(최대 7년 14만km 보증) / 경품(추첨): 시승신청 투썸플레이스 커피 세트 50명, 시승완료 보스 사운드링크 마이크로 스피커 2세대 15명, 차량구매 삼성 무빙스타일 M7 (80cm) 라이트 1명 / 이벤트 페이지 '시승 신청하기'를 끝까지 완료한 고객 대상, 시승 완료·차량 구매(계약 완료)는 이벤트 기간 내 완료 건, 중복 당첨 없음 / 5만 원 초과 경품 제세공과금(22%) 당첨자 부담",
+  "period_start": "2026-12-16",
+  "period_end": "2026-12-31",
+  "link": "https://kor.renault.co.kr/discover-renault/event.jsp?t_seq=9530",
+  "confidence": "high",
+  "source_record_id": 321,
+  "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
+  "verification": "검증됨",
+  "unverified_claims": null,
+  "evidence_files": "data/evidence/renault/2026-12-20_filante-winter-testdrive.txt",
+  "evidence_date": "2026-12-20"
+ },
+ {
+  "id": 96,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "renault",
@@ -3792,7 +3832,7 @@
   "period_end": "2026-12-31",
   "link": "https://kor.renault.co.kr/hybrid-cars/grand-koleos/services-and-finance.jsp",
   "confidence": "high",
-  "source_record_id": 313,
+  "source_record_id": 317,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3800,7 +3840,47 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 96,
+  "id": 97,
+  "ym": "2026-12",
+  "period_status": "기준월 해당",
+  "brand_id": "renault",
+  "brand_ko": "르노코리아",
+  "model": "Grand Koleos",
+  "sub_model": null,
+  "model_year": null,
+  "target_scope": "특정 모델",
+  "event_name": "르노 안심가득 윈터페스타 : 그랑 콜레오스 시승 이벤트",
+  "types": "시승혜택,보증·서비스",
+  "title": "르노 안심가득 윈터페스타 : 그랑 콜레오스 시승 이벤트",
+  "discount_type": "정액 할인",
+  "discount_amount_krw": 140000,
+  "discount_rate_pct": null,
+  "discount_options": "그랑 콜레오스 시승 이벤트(도심 최대 75% EV 모드, 최대 7년 14만km 보증)",
+  "max_benefit_krw": null,
+  "discount": "그랑 콜레오스 시승 이벤트(도심 최대 75% EV 모드, 최대 7년 14만km 보증)",
+  "conditions": "이벤트 페이지 '시승 신청하기'를 끝까지 완료한 고객 대상, 시승 완료·차량 구매(계약 완료)는 이벤트 기간 내 완료 건, 중복 당첨 없음",
+  "reward": "경품(추첨): 시승신청 배스킨라빈스 쿼터 아이스크림 50명, 시승완료 아웃백 스테이크 하우스 기프트카드 10만 원권 15명, 차량구매 롯데호텔 월드 라세느 뷔페 4인 가족 외식권 1명; 5만 원 초과 경품 제세공과금(22%) 당첨자 부담",
+  "finance_company": null,
+  "finance_product": null,
+  "finance_rate": null,
+  "finance_term": null,
+  "finance_down": null,
+  "finance_monthly": null,
+  "vehicle_price_krw": null,
+  "detail": "그랑 콜레오스 시승 이벤트(도심 최대 75% EV 모드, 최대 7년 14만km 보증) / 경품(추첨): 시승신청 배스킨라빈스 쿼터 아이스크림 50명, 시승완료 아웃백 스테이크 하우스 기프트카드 10만 원권 15명, 차량구매 롯데호텔 월드 라세느 뷔페 4인 가족 외식권 1명 / 이벤트 페이지 '시승 신청하기'를 끝까지 완료한 고객 대상, 시승 완료·차량 구매(계약 완료)는 이벤트 기간 내 완료 건, 중복 당첨 없음 / 5만 원 초과 경품 제세공과금(22%) 당첨자 부담",
+  "period_start": "2026-12-16",
+  "period_end": "2026-12-31",
+  "link": "https://kor.renault.co.kr/discover-renault/event.jsp?t_seq=9529",
+  "confidence": "high",
+  "source_record_id": 322,
+  "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
+  "verification": "검증됨",
+  "unverified_claims": null,
+  "evidence_files": "data/evidence/renault/2026-12-20_grand-koleos-winter-testdrive.txt",
+  "evidence_date": "2026-12-20"
+ },
+ {
+  "id": 98,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "mercedes",
@@ -3832,7 +3912,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.mercedes-benz.co.kr/passengercars/buy/new-car/promotion.html",
   "confidence": "medium",
-  "source_record_id": 268,
+  "source_record_id": 271,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3840,7 +3920,7 @@
   "evidence_date": "2026-12-15"
  },
  {
-  "id": 97,
+  "id": 99,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "mercedes",
@@ -3872,7 +3952,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.mercedes-benz.co.kr/passengercars/buy/new-car/promotion.html",
   "confidence": "medium",
-  "source_record_id": 269,
+  "source_record_id": 272,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3880,7 +3960,7 @@
   "evidence_date": "2026-12-15"
  },
  {
-  "id": 98,
+  "id": 100,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "mercedes",
@@ -3912,7 +3992,7 @@
   "period_end": null,
   "link": "https://www.mercedes-benz.co.kr/passengercars/buy/new-car/promotion.html",
   "confidence": "medium",
-  "source_record_id": 267,
+  "source_record_id": 270,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3920,7 +4000,7 @@
   "evidence_date": "2026-12-15"
  },
  {
-  "id": 99,
+  "id": 101,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "mercedes",
@@ -3952,7 +4032,7 @@
   "period_end": null,
   "link": "https://www.mercedes-benz.co.kr/passengercars/buy/new-car/promotion.html",
   "confidence": "medium",
-  "source_record_id": 270,
+  "source_record_id": 273,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -3960,7 +4040,7 @@
   "evidence_date": "2026-12-15"
  },
  {
-  "id": 100,
+  "id": 102,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "mercedes",
@@ -3992,7 +4072,7 @@
   "period_end": null,
   "link": "https://www.mercedes-benz.co.kr/passengercars/buy/new-car/promotion.html",
   "confidence": "medium",
-  "source_record_id": 271,
+  "source_record_id": 274,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4000,7 +4080,7 @@
   "evidence_date": "2026-12-15"
  },
  {
-  "id": 101,
+  "id": 103,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "mini",
@@ -4032,7 +4112,7 @@
   "period_end": null,
   "link": "https://www.mini.co.kr/ko_KR/home/BEV_Membership.html",
   "confidence": "high",
-  "source_record_id": 274,
+  "source_record_id": 277,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4040,7 +4120,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 102,
+  "id": 104,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "mini",
@@ -4072,7 +4152,7 @@
   "period_end": null,
   "link": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-special-offer.html",
   "confidence": "medium",
-  "source_record_id": 281,
+  "source_record_id": 284,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4080,7 +4160,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 103,
+  "id": 105,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "mini",
@@ -4120,7 +4200,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 104,
+  "id": 106,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "mini",
@@ -4152,7 +4232,7 @@
   "period_end": null,
   "link": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-special-offer.html",
   "confidence": "medium",
-  "source_record_id": 278,
+  "source_record_id": 281,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4160,7 +4240,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 105,
+  "id": 107,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "mini",
@@ -4192,7 +4272,7 @@
   "period_end": null,
   "link": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-sf-special-offer.html",
   "confidence": "medium",
-  "source_record_id": 272,
+  "source_record_id": 275,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4200,7 +4280,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 106,
+  "id": 108,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "mini",
@@ -4232,7 +4312,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-sf-special-offer.html",
   "confidence": "medium",
-  "source_record_id": 275,
+  "source_record_id": 278,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4240,7 +4320,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 107,
+  "id": 109,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "mini",
@@ -4272,7 +4352,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-sf-special-offer.html",
   "confidence": "medium",
-  "source_record_id": 276,
+  "source_record_id": 279,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4280,7 +4360,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 108,
+  "id": 110,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "mini",
@@ -4312,7 +4392,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-sf-special-offer.html",
   "confidence": "medium",
-  "source_record_id": 277,
+  "source_record_id": 280,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4320,7 +4400,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 109,
+  "id": 111,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "mini",
@@ -4352,7 +4432,7 @@
   "period_end": null,
   "link": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-sf-special-offer.html",
   "confidence": "medium",
-  "source_record_id": 273,
+  "source_record_id": 276,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4360,7 +4440,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 110,
+  "id": 112,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "mini",
@@ -4392,7 +4472,7 @@
   "period_end": null,
   "link": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-special-offer.html",
   "confidence": "medium",
-  "source_record_id": 280,
+  "source_record_id": 283,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4400,7 +4480,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 111,
+  "id": 113,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "mini",
@@ -4432,7 +4512,7 @@
   "period_end": null,
   "link": "https://www.mini.co.kr/ko_KR/home/offers/special-offers/this-month-special-offer.html",
   "confidence": "medium",
-  "source_record_id": 279,
+  "source_record_id": 282,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4440,7 +4520,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 112,
+  "id": 114,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "volvo",
@@ -4472,7 +4552,7 @@
   "period_end": null,
   "link": "https://www.volvocar.co.kr/buy/purchase/family_repurchase/",
   "confidence": "high",
-  "source_record_id": 342,
+  "source_record_id": 348,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4480,7 +4560,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 113,
+  "id": 115,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "volvo",
@@ -4512,7 +4592,7 @@
   "period_end": "2026-12-11",
   "link": "https://www.volvocar.co.kr/buy/purchase/ex90-test-drive-campaign-nov/",
   "confidence": "high",
-  "source_record_id": 343,
+  "source_record_id": 349,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4520,7 +4600,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 114,
+  "id": 116,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "volvo",
@@ -4552,7 +4632,7 @@
   "period_end": null,
   "link": "https://www.volvocar.co.kr/buy/purchase/test-drive/",
   "confidence": "high",
-  "source_record_id": 344,
+  "source_record_id": 350,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4560,7 +4640,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 115,
+  "id": 117,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "volvo",
@@ -4592,7 +4672,7 @@
   "period_end": null,
   "link": "https://www.volvocar.co.kr/buy/purchase/family_repurchase/",
   "confidence": "high",
-  "source_record_id": 338,
+  "source_record_id": 344,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4600,7 +4680,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 116,
+  "id": 118,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "volvo",
@@ -4632,7 +4712,7 @@
   "period_end": null,
   "link": "https://www.volvocar.co.kr/buy/purchase/family_repurchase/",
   "confidence": "high",
-  "source_record_id": 333,
+  "source_record_id": 339,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4640,7 +4720,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 117,
+  "id": 119,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "volvo",
@@ -4672,7 +4752,7 @@
   "period_end": null,
   "link": "https://www.volvocar.co.kr/buy/purchase/family_repurchase/",
   "confidence": "high",
-  "source_record_id": 334,
+  "source_record_id": 340,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4680,7 +4760,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 118,
+  "id": 120,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "volvo",
@@ -4712,7 +4792,7 @@
   "period_end": null,
   "link": "https://www.volvocar.co.kr/buy/purchase/family_repurchase/",
   "confidence": "high",
-  "source_record_id": 341,
+  "source_record_id": 347,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4720,7 +4800,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 119,
+  "id": 121,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "volvo",
@@ -4752,7 +4832,7 @@
   "period_end": null,
   "link": "https://www.volvocar.co.kr/buy/purchase/family_repurchase/",
   "confidence": "high",
-  "source_record_id": 339,
+  "source_record_id": 345,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4760,7 +4840,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 120,
+  "id": 122,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "volvo",
@@ -4792,7 +4872,7 @@
   "period_end": null,
   "link": "https://www.volvocar.co.kr/buy/purchase/family_repurchase/",
   "confidence": "high",
-  "source_record_id": 336,
+  "source_record_id": 342,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4800,7 +4880,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 121,
+  "id": 123,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "volvo",
@@ -4832,7 +4912,7 @@
   "period_end": null,
   "link": "https://www.volvocar.co.kr/buy/purchase/family_repurchase/",
   "confidence": "high",
-  "source_record_id": 335,
+  "source_record_id": 341,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4840,7 +4920,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 122,
+  "id": 124,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "volvo",
@@ -4872,7 +4952,7 @@
   "period_end": null,
   "link": "https://www.volvocar.co.kr/buy/purchase/family_repurchase/",
   "confidence": "high",
-  "source_record_id": 337,
+  "source_record_id": 343,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4880,7 +4960,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 123,
+  "id": 125,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "volvo",
@@ -4912,7 +4992,7 @@
   "period_end": null,
   "link": "https://www.volvocar.co.kr/buy/purchase/family_repurchase/",
   "confidence": "high",
-  "source_record_id": 340,
+  "source_record_id": 346,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -4920,7 +5000,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 124,
+  "id": 126,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "chevrolet",
@@ -4960,7 +5040,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 125,
+  "id": 127,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "chevrolet",
@@ -5000,7 +5080,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 126,
+  "id": 128,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "chevrolet",
@@ -5040,7 +5120,7 @@
   "evidence_date": "2026-11-22"
  },
  {
-  "id": 127,
+  "id": 129,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "chevrolet",
@@ -5080,7 +5160,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 128,
+  "id": 130,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "chevrolet",
@@ -5120,7 +5200,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 129,
+  "id": 131,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "audi",
@@ -5160,7 +5240,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 130,
+  "id": 132,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "audi",
@@ -5200,7 +5280,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 131,
+  "id": 133,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "audi",
@@ -5240,7 +5320,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 132,
+  "id": 134,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "audi",
@@ -5280,7 +5360,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 133,
+  "id": 135,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "audi",
@@ -5320,7 +5400,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 134,
+  "id": 136,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "audi",
@@ -5360,7 +5440,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 135,
+  "id": 137,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "genesis",
@@ -5392,7 +5472,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.genesis.com/kr/ko/support/genesis-events/detail/0614.html",
   "confidence": "high",
-  "source_record_id": 105,
+  "source_record_id": 106,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -5400,7 +5480,7 @@
   "evidence_date": "2026-11-06"
  },
  {
-  "id": 136,
+  "id": 138,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "genesis",
@@ -5432,7 +5512,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.genesis.com/kr/ko/support/genesis-events/detail/0580.html",
   "confidence": "high",
-  "source_record_id": 103,
+  "source_record_id": 104,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -5440,7 +5520,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 137,
+  "id": 139,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "genesis",
@@ -5480,7 +5560,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 138,
+  "id": 140,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "genesis",
@@ -5520,7 +5600,7 @@
   "evidence_date": "2026-12-15"
  },
  {
-  "id": 139,
+  "id": 141,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "genesis",
@@ -5547,7 +5627,7 @@
   "finance_down": null,
   "finance_monthly": null,
   "vehicle_price_krw": null,
-  "detail": "즉시 구매 가능한 모델(9월 이전 생산) 5% / 당사 차종: 200; 타사 차종: 100; 노후차 트레이드인: 20",
+  "detail": "즉시 구매 가능한 모델(9월 이전 생산) 5% / 당사 차종: 200; 타사 차종: 100; 노후차 트레이드인: 20 / * 2028 G80(하이브리드 포함)은 스페셜 오퍼 혜택이 적용되지 않습니다.",
   "period_start": "2026-12-01",
   "period_end": "2026-12-31",
   "link": "https://www.genesis.com/kr/ko/shopping/monthly-offer.html",
@@ -5556,11 +5636,11 @@
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/genesis/2026-11-22_monthly-offer.txt, data/evidence/genesis/2026-12-05_monthly-offer-dec.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/genesis/2026-11-22_monthly-offer.txt, data/evidence/genesis/2026-12-20_monthly-offer-dec.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 140,
+  "id": 142,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "genesis",
@@ -5587,7 +5667,7 @@
   "finance_down": null,
   "finance_monthly": null,
   "vehicle_price_krw": null,
-  "detail": "즉시 구매 가능한 모델(9월 이전 생산) 5% / 당사 차종: 200; 타사 차종: 100; 노후차 트레이드인: 20",
+  "detail": "즉시 구매 가능한 모델(9월 이전 생산) 5% / 당사 차종: 200; 타사 차종: 100; 노후차 트레이드인: 20 / * 2028 G80(하이브리드 포함)은 스페셜 오퍼 혜택이 적용되지 않습니다.",
   "period_start": "2026-12-01",
   "period_end": "2026-12-31",
   "link": "https://www.genesis.com/kr/ko/shopping/monthly-offer.html",
@@ -5596,11 +5676,51 @@
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/genesis/2026-11-22_monthly-offer.txt, data/evidence/genesis/2026-12-05_monthly-offer-dec.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/genesis/2026-11-22_monthly-offer.txt, data/evidence/genesis/2026-12-20_monthly-offer-dec.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 141,
+  "id": 143,
+  "ym": "2026-12",
+  "period_status": "기준월 해당",
+  "brand_id": "genesis",
+  "brand_ko": "제네시스",
+  "model": "G80",
+  "sub_model": "하이브리드",
+  "model_year": null,
+  "target_scope": "특정 모델",
+  "event_name": "계약 이벤트",
+  "types": "할인,금융",
+  "title": "G80 하이브리드 계약 이벤트",
+  "discount_type": "정액 할인",
+  "discount_amount_krw": 500000,
+  "discount_rate_pct": null,
+  "discount_options": "혜택: 계약금 지원(50만원), G80 하이브리드 차량 출고시 적용, 계약 고객 명의로 출고시 적용",
+  "max_benefit_krw": null,
+  "discount": "혜택: 계약금 지원(50만원), G80 하이브리드 차량 출고시 적용, 계약 고객 명의로 출고시 적용",
+  "conditions": "대상: 이벤트 기간 내 G80 하이브리드를 계약하고 ~'27.2.28까지 출고하신 고객 전원(개인/개인사업자 한정); 일부 고객(렌트, 리스, 법인 등)은 계약금 지원 혜택 제한; 만 19세 미만 참여 불가, 현대자동차 임직원 및 대리점 인원 제외",
+  "reward": null,
+  "finance_company": "현대캐피탈",
+  "finance_product": null,
+  "finance_rate": null,
+  "finance_term": null,
+  "finance_down": null,
+  "finance_monthly": null,
+  "vehicle_price_krw": null,
+  "detail": "G80 하이브리드 출시 기념 / 기간: 2026년 12월 31일(목)까지 / 대상: 이벤트 기간 내 G80 하이브리드를 계약하고 ~'27.2.28까지 출고하신 고객 전원(개인/개인사업자 한정) / 혜택: 계약금 지원(50만원), G80 하이브리드 차량 출고시 적용, 계약 고객 명의로 출고시 적용 / 일부 고객(렌트, 리스, 법인 등)은 계약금 지원 혜택 제한 / 만 19세 미만 참여 불가, 현대자동차 임직원 및 대리점 인원 제외",
+  "period_start": "2026-12-17",
+  "period_end": "2026-12-31",
+  "link": "https://www.genesis.com/kr/ko/support/genesis-events/detail/0626.html",
+  "confidence": "high",
+  "source_record_id": 103,
+  "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
+  "verification": "검증됨",
+  "unverified_claims": null,
+  "evidence_files": "data/evidence/genesis/2026-12-20_g80-hybrid-contract.txt",
+  "evidence_date": "2026-12-20"
+ },
+ {
+  "id": 144,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "genesis",
@@ -5640,7 +5760,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 142,
+  "id": 145,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "genesis",
@@ -5680,7 +5800,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 143,
+  "id": 146,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "genesis",
@@ -5720,7 +5840,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 144,
+  "id": 147,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "genesis",
@@ -5760,7 +5880,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 145,
+  "id": 148,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "genesis",
@@ -5796,11 +5916,11 @@
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/genesis/2026-11-22_monthly-offer.txt, data/evidence/genesis/2026-12-05_monthly-offer-dec.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/genesis/2026-11-22_monthly-offer.txt, data/evidence/genesis/2026-12-20_monthly-offer-dec.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 146,
+  "id": 149,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "genesis",
@@ -5840,7 +5960,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 147,
+  "id": 150,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "genesis",
@@ -5880,7 +6000,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 148,
+  "id": 151,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "genesis",
@@ -5920,7 +6040,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 149,
+  "id": 152,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "genesis",
@@ -5960,7 +6080,7 @@
   "evidence_date": "2026-11-22"
  },
  {
-  "id": 150,
+  "id": 153,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "genesis",
@@ -6000,7 +6120,7 @@
   "evidence_date": "2026-11-22"
  },
  {
-  "id": 151,
+  "id": 154,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "jeep",
@@ -6032,7 +6152,7 @@
   "period_end": null,
   "link": "https://www.jeep.co.kr/shopping_tools/incentive_offer.html",
   "confidence": "medium",
-  "source_record_id": 180,
+  "source_record_id": 183,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6040,7 +6160,7 @@
   "evidence_date": "2026-12-15"
  },
  {
-  "id": 152,
+  "id": 155,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "cadillac",
@@ -6080,7 +6200,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 153,
+  "id": 156,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "cadillac",
@@ -6120,7 +6240,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 154,
+  "id": 157,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "cadillac",
@@ -6160,7 +6280,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 155,
+  "id": 158,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "tesla",
@@ -6192,7 +6312,7 @@
   "period_end": null,
   "link": "https://www.tesla.com/ko_kr/drive",
   "confidence": "high",
-  "source_record_id": 318,
+  "source_record_id": 324,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6200,7 +6320,7 @@
   "evidence_date": "2026-11-10"
  },
  {
-  "id": 156,
+  "id": 159,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "tesla",
@@ -6232,7 +6352,7 @@
   "period_end": null,
   "link": "https://www.tesla.com/ko_kr/support/vehicle-financing-options",
   "confidence": "high",
-  "source_record_id": 317,
+  "source_record_id": 323,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6240,7 +6360,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 157,
+  "id": 160,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "toyota",
@@ -6272,7 +6392,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.toyota.co.kr/seasonal-event/2026-dec-testdrive/",
   "confidence": "high",
-  "source_record_id": 330,
+  "source_record_id": 336,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6280,7 +6400,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 158,
+  "id": 161,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "toyota",
@@ -6312,7 +6432,7 @@
   "period_end": null,
   "link": "https://www.toyota.co.kr/benefit/monthly/",
   "confidence": "medium",
-  "source_record_id": 329,
+  "source_record_id": 335,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6320,7 +6440,7 @@
   "evidence_date": "2026-12-15"
  },
  {
-  "id": 159,
+  "id": 162,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "toyota",
@@ -6352,7 +6472,7 @@
   "period_end": null,
   "link": "https://www.toyota.co.kr/benefit/monthly/",
   "confidence": "medium",
-  "source_record_id": 325,
+  "source_record_id": 331,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6360,7 +6480,7 @@
   "evidence_date": "2026-12-15"
  },
  {
-  "id": 160,
+  "id": 163,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "toyota",
@@ -6392,7 +6512,7 @@
   "period_end": null,
   "link": "https://www.toyota.co.kr/benefit/monthly/",
   "confidence": "medium",
-  "source_record_id": 326,
+  "source_record_id": 332,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6400,7 +6520,7 @@
   "evidence_date": "2026-12-15"
  },
  {
-  "id": 161,
+  "id": 164,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "toyota",
@@ -6432,7 +6552,7 @@
   "period_end": null,
   "link": "https://www.toyota.co.kr/benefit/monthly/",
   "confidence": "medium",
-  "source_record_id": 328,
+  "source_record_id": 334,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6440,7 +6560,7 @@
   "evidence_date": "2026-12-15"
  },
  {
-  "id": 162,
+  "id": 165,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "toyota",
@@ -6472,7 +6592,7 @@
   "period_end": null,
   "link": "https://www.toyota.co.kr/benefit/monthly/",
   "confidence": "medium",
-  "source_record_id": 327,
+  "source_record_id": 333,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6480,7 +6600,7 @@
   "evidence_date": "2026-12-15"
  },
  {
-  "id": 163,
+  "id": 166,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "porsche",
@@ -6512,7 +6632,7 @@
   "period_end": null,
   "link": "https://dealer.porsche.com/kr/seongsu/ko-KR/Porsche-Financial-Service",
   "confidence": "medium",
-  "source_record_id": 312,
+  "source_record_id": 316,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6520,7 +6640,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 164,
+  "id": 167,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "porsche",
@@ -6552,7 +6672,7 @@
   "period_end": null,
   "link": "https://www.porsche-fs.co.kr/promotion/911",
   "confidence": "medium",
-  "source_record_id": 311,
+  "source_record_id": 315,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6560,7 +6680,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 165,
+  "id": 168,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "porsche",
@@ -6592,7 +6712,7 @@
   "period_end": null,
   "link": "https://www.porsche-fs.co.kr/promotion/macan",
   "confidence": "medium",
-  "source_record_id": 306,
+  "source_record_id": 310,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6600,7 +6720,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 166,
+  "id": 169,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "porsche",
@@ -6632,7 +6752,7 @@
   "period_end": null,
   "link": "https://www.porsche-fs.co.kr/promotion/cayenne",
   "confidence": "medium",
-  "source_record_id": 310,
+  "source_record_id": 314,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6640,7 +6760,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 167,
+  "id": 170,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "porsche",
@@ -6672,7 +6792,7 @@
   "period_end": null,
   "link": "https://www.porsche-fs.co.kr/promotion/cayenne-electric",
   "confidence": "medium",
-  "source_record_id": 307,
+  "source_record_id": 311,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6680,7 +6800,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 168,
+  "id": 171,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "porsche",
@@ -6712,7 +6832,7 @@
   "period_end": null,
   "link": "https://www.porsche-fs.co.kr/promotion/taycan",
   "confidence": "medium",
-  "source_record_id": 309,
+  "source_record_id": 313,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6720,7 +6840,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 169,
+  "id": 172,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "porsche",
@@ -6752,7 +6872,7 @@
   "period_end": null,
   "link": "https://www.porsche-fs.co.kr/promotion/panamera",
   "confidence": "medium",
-  "source_record_id": 308,
+  "source_record_id": 312,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6760,7 +6880,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 170,
+  "id": 173,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "volkswagen",
@@ -6792,7 +6912,7 @@
   "period_end": null,
   "link": "https://www.volkswagen.co.kr/ko/promotion_news/ongoing-promotion.html",
   "confidence": "medium",
-  "source_record_id": 332,
+  "source_record_id": 338,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6800,7 +6920,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 171,
+  "id": 174,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "volkswagen",
@@ -6832,7 +6952,7 @@
   "period_end": null,
   "link": "https://www.volkswagen.co.kr/ko/promotion_news/ongoing-promotion.html",
   "confidence": "medium",
-  "source_record_id": 331,
+  "source_record_id": 337,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6840,7 +6960,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 172,
+  "id": 175,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "volkswagen",
@@ -6880,7 +7000,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 173,
+  "id": 176,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "volkswagen",
@@ -6920,7 +7040,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 174,
+  "id": 177,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "polestar",
@@ -6952,7 +7072,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.polestar.com/kr/offers/polestar-3-2027-total-offer/",
   "confidence": "medium",
-  "source_record_id": 303,
+  "source_record_id": 306,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -6960,7 +7080,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 175,
+  "id": 178,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "polestar",
@@ -6992,7 +7112,7 @@
   "period_end": null,
   "link": "https://www.polestar.com/kr/offers/polestar-3-2027-owner-benefit/",
   "confidence": "medium",
-  "source_record_id": 304,
+  "source_record_id": 307,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7000,7 +7120,47 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 176,
+  "id": 179,
+  "ym": "2026-12",
+  "period_status": "기준월 해당",
+  "brand_id": "polestar",
+  "brand_ko": "폴스타",
+  "model": "Polestar 3 / Polestar 4",
+  "sub_model": null,
+  "model_year": null,
+  "target_scope": "특정 모델",
+  "event_name": "Polestar 12월 한정 홀리데이 구매 혜택",
+  "types": "시승혜택,금융",
+  "title": "Polestar 12월 한정 홀리데이 구매 혜택",
+  "discount_type": "금융 조건(금리·월납입금, 할인 금액 없음)",
+  "discount_amount_krw": null,
+  "discount_rate_pct": null,
+  "discount_options": null,
+  "max_benefit_krw": null,
+  "discount": null,
+  "conditions": "시승 완료 고객 혜택: 이벤트 기간 내 Polestar 차량 시승 완료 고객에게 Polestar 홀리데이 초콜릿 제공",
+  "reward": "신규 구매 고객 혜택: 이벤트 기간 내 Polestar 3 또는 Polestar 4 신규 계약 고객 대상 추첨 - 1등 스웨덴 왕복 항공권(전국 1명), 2등 Orrefors 크리스탈 잔(전시장별 1명), 3등 Byredo 카 디퓨저(전시장별 3명)",
+  "finance_company": null,
+  "finance_product": null,
+  "finance_rate": null,
+  "finance_term": null,
+  "finance_down": null,
+  "finance_monthly": null,
+  "vehicle_price_krw": null,
+  "detail": "전국 Polestar 전시장(서울, 하남, 일산, 수원, 대전, 대구, 부산, 광주) / 신규 구매 고객 혜택: 이벤트 기간 내 Polestar 3 또는 Polestar 4 신규 계약 고객 대상 추첨 - 1등 스웨덴 왕복 항공권(전국 1명), 2등 Orrefors 크리스탈 잔(전시장별 1명), 3등 Byredo 카 디퓨저(전시장별 3명) / 시승 완료 고객 혜택: 이벤트 기간 내 Polestar 차량 시승 완료 고객에게 Polestar 홀리데이 초콜릿 제공",
+  "period_start": "2026-12-04",
+  "period_end": "2026-12-31",
+  "link": "https://www.polestar.com/kr/offers/polestar-4-coupe-2027-total-offer/",
+  "confidence": "high",
+  "source_record_id": 309,
+  "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
+  "verification": "검증됨",
+  "unverified_claims": null,
+  "evidence_files": "data/evidence/polestar/2026-12-20_polestar-4-offers.txt",
+  "evidence_date": "2026-12-20"
+ },
+ {
+  "id": 180,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "polestar",
@@ -7010,7 +7170,7 @@
   "model_year": "2027",
   "target_scope": "특정 모델",
   "event_name": "월 구매 혜택(이벤트명 미표기)",
-  "types": "할인,금융",
+  "types": "시승혜택,할인,금융",
   "title": "Polestar 4 coupé (2027년식)",
   "discount_type": "정액 할인",
   "discount_amount_krw": 4040000,
@@ -7018,7 +7178,7 @@
   "discount_options": "혜택: 1. Polestar Korea 출범 5주년 기념 혜택(보조금 지원): 보조금 소진 지역 고객 대상 국고+지자체 보조금 지원, 다자녀 가 | 2. 삼성카드 캐시백 및 무이자/저금리 할부: 일시 결제 금액 5% 캐시백(삼성카드 1% + Polestar 4%), 남은 할부금 0% 무이자부",
   "max_benefit_krw": null,
   "discount": "혜택: 1. Polestar Korea 출범 5주년 기념 혜택(보조금 지원): 보조금 소진 지역 고객 대상 국고+지자체 보조금 지원, 다자녀 가구(2자녀 이상) 추가 보조금 전액 지원(보조금 소진 지역), Performance Package 추가 모델 180만원 고정 지원; 2. 삼성카드 캐시백 및 무이자/저금리 할부: 일시 결제 금액 5% 캐시백(삼성카드 1% + Polestar 4%), 남은 할부금 0% 무이자부터 최대 2.5% 저금리. 삼성 개인신용카드(국민행복/가족카드 제외), 다이렉트오토. 예시: 인기 옵션 적용가 80,900,000원, 전액 일시불 시 404만원 캐시백, 41% 선납금 시 165만원 캐시백 및 0% 무이자 할부(48개월); 3. 우리금융캐피탈 운용리스: 월 20만 원대부터, 최대 64% 잔존가치. 예시 Rear motor 차량가액 66,900,000원, 선납금 30%, 36개월, 15,000km, 잔존가치 64%, 월 예상 납입액 29만원 대; 4. 우리금융캐피탈 장기 할부/무이자 할부: 월 40만원 대(선수금 50%, 120개월 할부, 서울시 기준 보조금 반영), 0% 무이자 월 50만원 대(60개월, 선수금 60% 48,540,000원 기준); 삼성카드 할부: 3-12개월: 할부 원금 무관 0%",
-  "conditions": null,
+  "conditions": "모델별 예약 페이지. 정책 미수집",
   "reward": "5. 공통: 충전 크레딧 또는 가정용 충전기 설치비 지원 30만원(Rear/Dual/Dual Performance), 틴팅 & 블랙박스(하이패스 일체형) 바우처",
   "finance_company": null,
   "finance_product": null,
@@ -7027,20 +7187,20 @@
   "finance_down": null,
   "finance_monthly": null,
   "vehicle_price_krw": null,
-  "detail": "url: https://www.polestar.com/kr/offers/polestar-4-coupe-2027-total-offer/; 이름: Polestar 4 coupé 진행 중인 프로모션; 기간: 2026-12-01 ~ 2026-12-31; 혜택: 1. Polestar Korea 출범 5주년 기념 혜택(보조금 지원): 보조금 소진 지역 고객 대상 국고+지자체 보조금 지원, 다자녀 가구(2자녀 이상) 추가 보조금 전액 지원(보조금 소진 지역), Performance Package 추가 모델 180만원 고정 지원 / 2. 삼성카드 캐시백 및 무이자/저금리 할부: 일시 결제 금액 5% 캐시백(삼성카드 1% + Polestar 4%), 남은 할부금 0% 무이자부터 최대 2.5% 저금리. 삼성 개인신용카드(국민행복/가족카드 제외), 다이렉트오토. 예시: 인기 옵션 적용가 80,900,000원, 전액 일시불 시 404만원 캐시백, 41% 선납금 시 165만원 캐시백 및 0% 무이자 할부(48개월) / 3. 우리금융캐피탈 운용리스: 월 20만 원대부터, 최대 64% 잔존가치. 예시 Rear motor 차량가액 66,900,000원, 선납금 30%, 36개월, 15,000km, 잔존가치 64%, 월 예상 납입액 29만원 대 / 4. 우리금융캐피탈 장기 할부/무이자 할부: 월 40만원 대(선수금 50%, 120개월 할부, 서울시 기준 보조금 반영), 0% 무이자 월 50만원 대(60개월, 선수금 60% 48,540,000원 기준) / 5. 공통: 충전 크레딧 또는 가정용 충전기 설치비 지원 30만원(Rear/Dual/Dual Performance), 틴팅 & 블랙박스(하이패스 일체형) 바우처; 삼성카드 할부: 3-12개월: 할부 원금 무관 0%;",
+  "detail": "url: https://www.polestar.com/kr/offers/polestar-4-coupe-2027-total-offer/; 이름: Polestar 4 coupé 진행 중인 프로모션; 기간: 2026-12-01 ~ 2026-12-31; 혜택: 1. Polestar Korea 출범 5주년 기념 혜택(보조금 지원): 보조금 소진 지역 고객 대상 국고+지자체 보조금 지원, 다자녀 가구(2자녀 이상) 추가 보조금 전액 지원(보조금 소진 지역), Performance Package 추가 모델 180만원 고정 지원 / 2. 삼성카드 캐시백 및 무이자/저금리 할부: 일시 결제 금액 5% 캐시백(삼성카드 1% + Polestar 4%), 남은 할부금 0% 무이자부터 최대 2.5% 저금리. 삼성 개인신용카드(국민행복/가족카드 제외), 다이렉트오토. 예시: 인기 옵션 적용가 80,900,000원, 전액 일시불 시 404만원 캐시백, 41% 선납금 시 165만원 캐시백 및 0% 무이자 할부(48개월) / 3. 우리금융캐피탈 운용리스: 월 20만 원대부터, 최대 64% 잔존가치. 예시 Rear motor 차량가액 66,900,000원, 선납금 30%, 36개월, 15,000km, 잔존가치 64%, 월 예상 납입액 29만원 대 / 4. 우리금융캐피탈 장기 할부/무이자 할부: 월 40만원 대(선수금 50%, 120개월 할부, 서울시 기준 보조금 반영), 0% 무이자 월 50만원 대(60개월, 선수금 60% 48,540,000원 기준) / 5. 공통: 충전 크레딧 또는 가정용 충전기 설치비 지원 30만원(Rear/Dual/Dual Performance), 틴팅 & 블랙박스(하이패스 일체형) 바우처; 삼성카드 할부: 3-12개월: 할부 원금 무관 0%; / 시승 정보: 이벤트 기간 내 Polestar 차량 시승 완료 고객에게 Polestar 홀리데이 초콜릿 제공(신규 계약 고객은 별도 추첨: 스웨덴 왕복 항공권 등) 2026-12-04 ~ 2026-12-31",
   "period_start": "2026-12-01",
   "period_end": "2026-12-31",
   "link": "https://www.polestar.com/kr/offers/polestar-4-coupe-2027-total-offer/",
   "confidence": "medium",
-  "source_record_id": 302,
+  "source_record_id": 305,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/polestar/2026-12-05_polestar-4-offers.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/polestar/2026-12-20_polestar-4-offers.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 177,
+  "id": 181,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "peugeot",
@@ -7072,7 +7232,7 @@
   "period_end": "2026-12-31",
   "link": "https://base.epeugeot.co.kr/Sales/promotion",
   "confidence": "medium",
-  "source_record_id": 292,
+  "source_record_id": 295,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7080,7 +7240,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 178,
+  "id": 182,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "peugeot",
@@ -7112,7 +7272,7 @@
   "period_end": "2026-12-31",
   "link": "https://base.epeugeot.co.kr/Sales/promotion",
   "confidence": "medium",
-  "source_record_id": 294,
+  "source_record_id": 297,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7120,7 +7280,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 179,
+  "id": 183,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "peugeot",
@@ -7152,7 +7312,7 @@
   "period_end": "2026-12-31",
   "link": "https://base.epeugeot.co.kr/Sales/promotion",
   "confidence": "medium",
-  "source_record_id": 293,
+  "source_record_id": 296,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7160,7 +7320,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 180,
+  "id": 184,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "peugeot",
@@ -7192,7 +7352,7 @@
   "period_end": "2026-12-31",
   "link": "https://base.epeugeot.co.kr/Sales/promotion",
   "confidence": "medium",
-  "source_record_id": 295,
+  "source_record_id": 298,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7200,7 +7360,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 181,
+  "id": 185,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "peugeot",
@@ -7232,7 +7392,7 @@
   "period_end": "2026-12-31",
   "link": "https://base.epeugeot.co.kr/Sales/promotion",
   "confidence": "medium",
-  "source_record_id": 300,
+  "source_record_id": 303,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7240,7 +7400,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 182,
+  "id": 186,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "peugeot",
@@ -7272,7 +7432,7 @@
   "period_end": "2026-12-31",
   "link": "https://base.epeugeot.co.kr/Sales/promotion",
   "confidence": "medium",
-  "source_record_id": 301,
+  "source_record_id": 304,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7280,7 +7440,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 183,
+  "id": 187,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "peugeot",
@@ -7312,7 +7472,7 @@
   "period_end": "2026-12-31",
   "link": "https://base.epeugeot.co.kr/Sales/promotion",
   "confidence": "medium",
-  "source_record_id": 296,
+  "source_record_id": 299,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7320,7 +7480,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 184,
+  "id": 188,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "peugeot",
@@ -7352,7 +7512,7 @@
   "period_end": "2026-12-31",
   "link": "https://base.epeugeot.co.kr/Sales/promotion",
   "confidence": "medium",
-  "source_record_id": 298,
+  "source_record_id": 301,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7360,7 +7520,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 185,
+  "id": 189,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "peugeot",
@@ -7392,7 +7552,7 @@
   "period_end": "2026-12-31",
   "link": "https://base.epeugeot.co.kr/Sales/promotion",
   "confidence": "medium",
-  "source_record_id": 297,
+  "source_record_id": 300,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7400,7 +7560,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 186,
+  "id": 190,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "peugeot",
@@ -7432,7 +7592,7 @@
   "period_end": "2026-12-31",
   "link": "https://base.epeugeot.co.kr/Sales/promotion",
   "confidence": "medium",
-  "source_record_id": 299,
+  "source_record_id": 302,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7440,7 +7600,7 @@
   "evidence_date": "2026-12-06"
  },
  {
-  "id": 187,
+  "id": 191,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -7472,7 +7632,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-hc-purchase-benefits-202612",
   "confidence": "high",
-  "source_record_id": 160,
+  "source_record_id": 163,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7480,7 +7640,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 188,
+  "id": 192,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -7512,7 +7672,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-hmc-n-finance-rent-lease",
   "confidence": "high",
-  "source_record_id": 158,
+  "source_record_id": 161,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7520,7 +7680,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 189,
+  "id": 193,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -7552,7 +7712,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-hmc-n-finance-easy-terms",
   "confidence": "high",
-  "source_record_id": 162,
+  "source_record_id": 165,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7560,7 +7720,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 190,
+  "id": 194,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -7592,7 +7752,7 @@
   "period_end": "2026-12-30",
   "link": "https://www.hyundai.com/kr/ko/event/event-hyundai-n-taxi-2605.html",
   "confidence": "high",
-  "source_record_id": 166,
+  "source_record_id": 169,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7600,7 +7760,7 @@
   "evidence_date": "2026-11-06"
  },
  {
-  "id": 191,
+  "id": 195,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -7632,7 +7792,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-hyundai-tradein-202612",
   "confidence": "high",
-  "source_record_id": 154,
+  "source_record_id": 157,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7640,7 +7800,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 192,
+  "id": 196,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -7672,7 +7832,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-hyundai-ev-rent-lease",
   "confidence": "high",
-  "source_record_id": 157,
+  "source_record_id": 160,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7680,7 +7840,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 193,
+  "id": 197,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -7712,7 +7872,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-hmc-ev-burden-promotion",
   "confidence": "high",
-  "source_record_id": 159,
+  "source_record_id": 162,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7720,7 +7880,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 194,
+  "id": 198,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -7752,7 +7912,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-hyundai-k-sale-festa-202611",
   "confidence": "high",
-  "source_record_id": 151,
+  "source_record_id": 154,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7760,7 +7920,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 195,
+  "id": 199,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -7792,7 +7952,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-zigrtruck-tradein-2610",
   "confidence": "high",
-  "source_record_id": 165,
+  "source_record_id": 168,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7800,7 +7960,7 @@
   "evidence_date": "2026-11-06"
  },
  {
-  "id": 196,
+  "id": 200,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -7832,7 +7992,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-hyundai-adventage-program-2026",
   "confidence": "high",
-  "source_record_id": 164,
+  "source_record_id": 167,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7840,7 +8000,7 @@
   "evidence_date": "2026-11-06"
  },
  {
-  "id": 197,
+  "id": 201,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -7872,7 +8032,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-app-yesdrive-benefit-only-hmc-2026-4q",
   "confidence": "high",
-  "source_record_id": 163,
+  "source_record_id": 166,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -7880,7 +8040,7 @@
   "evidence_date": "2026-11-06"
  },
  {
-  "id": 198,
+  "id": 202,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -7920,7 +8080,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 199,
+  "id": 203,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -7952,15 +8112,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 128,
+  "source_record_id": 131,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 200,
+  "id": 204,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -7992,15 +8152,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 114,
+  "source_record_id": 115,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 201,
+  "id": 205,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8032,15 +8192,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 115,
+  "source_record_id": 116,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 202,
+  "id": 206,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8072,7 +8232,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-hyundai-grandeur-interest-free-2612",
   "confidence": "high",
-  "source_record_id": 148,
+  "source_record_id": 151,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -8080,7 +8240,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 203,
+  "id": 207,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -8120,7 +8280,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 204,
+  "id": 208,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8152,15 +8312,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 130,
+  "source_record_id": 133,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 205,
+  "id": 209,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -8200,7 +8360,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 206,
+  "id": 210,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -8240,7 +8400,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 207,
+  "id": 211,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8272,15 +8432,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 112,
+  "source_record_id": 113,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 208,
+  "id": 212,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8312,15 +8472,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 113,
+  "source_record_id": 114,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 209,
+  "id": 213,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8352,15 +8512,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 132,
+  "source_record_id": 135,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 210,
+  "id": 214,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8392,15 +8552,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 133,
+  "source_record_id": 136,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 211,
+  "id": 215,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8432,15 +8592,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 136,
+  "source_record_id": 139,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 212,
+  "id": 216,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8472,15 +8632,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 129,
+  "source_record_id": 132,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 213,
+  "id": 217,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8512,15 +8672,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 131,
+  "source_record_id": 134,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 214,
+  "id": 218,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8552,15 +8712,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 137,
+  "source_record_id": 140,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 215,
+  "id": 219,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8592,15 +8752,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 127,
+  "source_record_id": 130,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 216,
+  "id": 220,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8632,15 +8792,55 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 138,
+  "source_record_id": 141,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 217,
+  "id": 221,
+  "ym": "2026-12",
+  "period_status": "기준월 해당",
+  "brand_id": "hyundai",
+  "brand_ko": "현대",
+  "model": "더 뉴 싼타페",
+  "sub_model": null,
+  "model_year": null,
+  "target_scope": "특정 모델",
+  "event_name": "12월 구매혜택",
+  "types": "할인",
+  "title": "더 뉴 싼타페 12월 구매혜택",
+  "discount_type": "정액 할인",
+  "discount_amount_krw": 600000,
+  "discount_rate_pct": null,
+  "discount_options": "최대 60만원",
+  "max_benefit_krw": 600000,
+  "discount": "최대 60만원",
+  "conditions": null,
+  "reward": null,
+  "finance_company": null,
+  "finance_product": null,
+  "finance_rate": null,
+  "finance_term": null,
+  "finance_down": null,
+  "finance_monthly": null,
+  "vehicle_price_krw": null,
+  "detail": "기타혜택: 전시차 구매 30만, 블루 세이브-오토 30만 / 생산 요청시 예상 납기: 인근 지점, 대리점 문의",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
+  "confidence": "high",
+  "source_record_id": 119,
+  "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
+  "verification": "검증됨",
+  "unverified_claims": null,
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
+ },
+ {
+  "id": 222,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8658,7 +8858,7 @@
   "discount_options": null,
   "max_benefit_krw": null,
   "discount": null,
-  "conditions": "일정: 2026년 12월 3일~계약개시 당일, 싼타페에 관심 있는 고객 누구나 사전등록",
+  "conditions": "일정: 2026년 12월 3일~계약개시 당일(상세 기간 표기 2026-12-03 ~ 2026-12-17, 이벤트 종료), 싼타페에 관심 있는 고객 누구나 사전등록",
   "reward": "경품: 국민관광상품권 500만원(1명), 닌텐도 스위치 2(5명), 주유상품권 5만원(50명); 구매고객 추가 혜택: 27년 1월 31일까지 더 뉴 싼타페 출고 완료 고객 전원(개인/개인사업자) 한정판 양 허그벨트 증정",
   "finance_company": null,
   "finance_product": null,
@@ -8667,20 +8867,60 @@
   "finance_down": null,
   "finance_monthly": null,
   "vehicle_price_krw": null,
-  "detail": "일정: 2026년 12월 3일~계약개시 당일, 싼타페에 관심 있는 고객 누구나 사전등록 / 경품: 국민관광상품권 500만원(1명), 닌텐도 스위치 2(5명), 주유상품권 5만원(50명) / 구매고객 추가 혜택: 27년 1월 31일까지 더 뉴 싼타페 출고 완료 고객 전원(개인/개인사업자) 한정판 양 허그벨트 증정",
+  "detail": "일정: 2026년 12월 3일~계약개시 당일(상세 기간 표기 2026-12-03 ~ 2026-12-17, 이벤트 종료), 싼타페에 관심 있는 고객 누구나 사전등록 / 경품: 국민관광상품권 500만원(1명), 닌텐도 스위치 2(5명), 주유상품권 5만원(50명) / 구매고객 추가 혜택: 27년 1월 31일까지 더 뉴 싼타페 출고 완료 고객 전원(개인/개인사업자) 한정판 양 허그벨트 증정",
   "period_start": "2026-12-03",
-  "period_end": "2026-12-31",
+  "period_end": "2026-12-17",
   "link": "https://www.hyundai.com/kr/ko/event/event-the-new-santafe-earlypass-202612",
   "confidence": "high",
-  "source_record_id": 152,
+  "source_record_id": 155,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_santafe-earlypass-202612-dec.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_santafe-earlypass-202612-dec.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 218,
+  "id": 223,
+  "ym": "2026-12",
+  "period_status": "기준월 해당",
+  "brand_id": "hyundai",
+  "brand_ko": "현대",
+  "model": "더 뉴 싼타페",
+  "sub_model": "Hybrid",
+  "model_year": null,
+  "target_scope": "특정 모델",
+  "event_name": "12월 구매혜택",
+  "types": "할인",
+  "title": "더 뉴 싼타페 Hybrid 12월 구매혜택",
+  "discount_type": "정액 할인",
+  "discount_amount_krw": 600000,
+  "discount_rate_pct": null,
+  "discount_options": "최대 60만원",
+  "max_benefit_krw": 600000,
+  "discount": "최대 60만원",
+  "conditions": null,
+  "reward": null,
+  "finance_company": null,
+  "finance_product": null,
+  "finance_rate": null,
+  "finance_term": null,
+  "finance_down": null,
+  "finance_monthly": null,
+  "vehicle_price_krw": null,
+  "detail": "기타혜택: 전시차 구매 30만, 블루 세이브-오토 30만 / 생산 요청시 예상 납기: 인근 지점, 대리점 문의",
+  "period_start": "2026-12-01",
+  "period_end": "2026-12-31",
+  "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
+  "confidence": "high",
+  "source_record_id": 120,
+  "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
+  "verification": "검증됨",
+  "unverified_claims": null,
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
+ },
+ {
+  "id": 224,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8712,15 +8952,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 141,
+  "source_record_id": 144,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 219,
+  "id": 225,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8752,15 +8992,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 110,
+  "source_record_id": 111,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 220,
+  "id": 226,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8792,15 +9032,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 111,
+  "source_record_id": 112,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 221,
+  "id": 227,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8832,7 +9072,7 @@
   "period_end": "2026-12-20",
   "link": "https://www.hyundai.com/kr/ko/event/event-hyundai-avante-free-test-drive-pass-2612",
   "confidence": "high",
-  "source_record_id": 155,
+  "source_record_id": 158,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -8840,7 +9080,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 222,
+  "id": 228,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8872,7 +9112,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-the-all-new-avante-first-move-plan",
   "confidence": "high",
-  "source_record_id": 156,
+  "source_record_id": 159,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -8880,7 +9120,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 223,
+  "id": 229,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8912,15 +9152,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 118,
+  "source_record_id": 121,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 224,
+  "id": 230,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8952,15 +9192,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 119,
+  "source_record_id": 122,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 225,
+  "id": 231,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -8992,7 +9232,7 @@
   "period_end": "2026-12-21",
   "link": "https://www.hyundai.com/kr/ko/event/event-hyundai-roulette-2611-event",
   "confidence": "high",
-  "source_record_id": 167,
+  "source_record_id": 170,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -9000,7 +9240,7 @@
   "evidence_date": "2026-11-22"
  },
  {
-  "id": 226,
+  "id": 232,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9032,15 +9272,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 122,
+  "source_record_id": 125,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 227,
+  "id": 233,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -9080,7 +9320,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 228,
+  "id": 234,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -9120,7 +9360,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 229,
+  "id": 235,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9152,15 +9392,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 125,
+  "source_record_id": 128,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 230,
+  "id": 236,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9192,15 +9432,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 126,
+  "source_record_id": 129,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 231,
+  "id": 237,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9232,7 +9472,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-hyundai-santafe-interest-free-2612",
   "confidence": "high",
-  "source_record_id": 149,
+  "source_record_id": 152,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -9240,7 +9480,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 232,
+  "id": 238,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -9280,7 +9520,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 233,
+  "id": 239,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -9320,7 +9560,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 234,
+  "id": 240,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9352,15 +9592,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 108,
+  "source_record_id": 109,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 235,
+  "id": 241,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9392,15 +9632,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 109,
+  "source_record_id": 110,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 236,
+  "id": 242,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9432,7 +9672,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-sonata-staria-hyundaicard-special-benefit",
   "confidence": "high",
-  "source_record_id": 153,
+  "source_record_id": 156,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -9440,7 +9680,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 237,
+  "id": 243,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9472,15 +9712,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 116,
+  "source_record_id": 117,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 238,
+  "id": 244,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9512,15 +9752,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 117,
+  "source_record_id": 118,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 239,
+  "id": 245,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -9560,7 +9800,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 240,
+  "id": 246,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9592,7 +9832,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-hyundai_monochrome-launch-202611",
   "confidence": "high",
-  "source_record_id": 161,
+  "source_record_id": 164,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -9600,7 +9840,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 241,
+  "id": 247,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9632,15 +9872,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 139,
+  "source_record_id": 142,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 242,
+  "id": 248,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -9680,7 +9920,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 243,
+  "id": 249,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9712,15 +9952,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 135,
+  "source_record_id": 138,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 244,
+  "id": 250,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -9760,7 +10000,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 245,
+  "id": 251,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -9800,7 +10040,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 246,
+  "id": 252,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9832,15 +10072,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 144,
+  "source_record_id": 147,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 247,
+  "id": 253,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -9880,7 +10120,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 248,
+  "id": 254,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -9920,7 +10160,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 249,
+  "id": 255,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -9960,7 +10200,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 250,
+  "id": 256,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -9992,15 +10232,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 143,
+  "source_record_id": 146,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 251,
+  "id": 257,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -10040,7 +10280,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 252,
+  "id": 258,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -10072,15 +10312,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 140,
+  "source_record_id": 143,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 253,
+  "id": 259,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -10120,7 +10360,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 254,
+  "id": 260,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -10152,15 +10392,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 123,
+  "source_record_id": 126,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 255,
+  "id": 261,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -10192,15 +10432,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 124,
+  "source_record_id": 127,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 256,
+  "id": 262,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -10240,7 +10480,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 257,
+  "id": 263,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -10280,7 +10520,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 258,
+  "id": 264,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -10320,7 +10560,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 259,
+  "id": 265,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -10352,15 +10592,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 134,
+  "source_record_id": 137,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 260,
+  "id": 266,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -10400,7 +10640,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 261,
+  "id": 267,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -10432,15 +10672,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 120,
+  "source_record_id": 123,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 262,
+  "id": 268,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -10472,15 +10712,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 121,
+  "source_record_id": 124,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 263,
+  "id": 269,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -10520,7 +10760,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 264,
+  "id": 270,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -10560,7 +10800,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 265,
+  "id": 271,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -10592,15 +10832,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 145,
+  "source_record_id": 148,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 266,
+  "id": 272,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -10632,15 +10872,15 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit",
   "confidence": "high",
-  "source_record_id": 142,
+  "source_record_id": 145,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
-  "evidence_files": "data/evidence/hyundai/2026-12-05_monthly-benefit.txt",
-  "evidence_date": "2026-12-05"
+  "evidence_files": "data/evidence/hyundai/2026-12-20_monthly-benefit.txt",
+  "evidence_date": "2026-12-20"
  },
  {
-  "id": 267,
+  "id": 273,
   "ym": "2026-12",
   "period_status": "기준월 해당",
   "brand_id": "hyundai",
@@ -10672,7 +10912,7 @@
   "period_end": "2026-12-31",
   "link": "https://www.hyundai.com/kr/ko/event/event-hyundai-porter-lpdi-interest-free-2612",
   "confidence": "high",
-  "source_record_id": 150,
+  "source_record_id": 153,
   "extract_note": "할인·조건·증정은 키워드로 나눈 값. 정확한 값은 detail·link 확인",
   "verification": "검증됨",
   "unverified_claims": null,
@@ -10680,7 +10920,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 268,
+  "id": 274,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",
@@ -10720,7 +10960,7 @@
   "evidence_date": "2026-12-05"
  },
  {
-  "id": 269,
+  "id": 275,
   "ym": "2026-12",
   "period_status": "기간 미표기",
   "brand_id": "hyundai",

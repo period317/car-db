@@ -63,7 +63,7 @@ for path in sorted(glob.glob(os.path.join(D, "offers", "*.json"))):
     elif bid == "hyundai":
         for o in d["offers"]:
             add("hyundai", fn, "benefit", f"{o['model']} {_mo}월 구매혜택", o["model"], price=man(o["price_min_manwon"]),
-                maxb=man(o["max_benefit_manwon"]), text=("K-세일 페스타 대상" if o.get("k_sale_festa") else ""),
+                maxb=man(o["max_benefit_manwon"]), text=" / ".join(x for x in [("K-세일 페스타 대상" if o.get("k_sale_festa") else ""), o.get("detail") or ""] if x),
                 start=MS, end=ME, url=src, conf="high")
         for e in m.get("related_events", []):
             p = re.findall(r"\d{4}-\d{2}-\d{2}", e["period"])
@@ -71,7 +71,7 @@ for path in sorted(glob.glob(os.path.join(D, "offers", "*.json"))):
     elif bid == "genesis":
         for o in d["offers"]:
             add("genesis", fn, "benefit", f"{o['model']} {_mo}월 구매혜택", o["model"], price=man(o["base_price_manwon"]),
-                maxb=man(o["max_benefit_manwon"]), text=flat([o.get("special_offer"), o.get("tradein")]), start=MS, end=ME, url=src, conf="high")
+                maxb=man(o["max_benefit_manwon"]), text=flat([o.get("special_offer"), o.get("tradein"), o.get("note")]), start=MS, end=ME, url=src, conf="high")
         for e in d.get("events", []):
             add("genesis", fn, "event", e["name"], text=flat([e.get("event1"), e.get("event2")]), start=MS, end=ME, url=e["url"], conf="high")
     elif bid == "kgm":

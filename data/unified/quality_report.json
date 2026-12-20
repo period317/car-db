@@ -1,11 +1,11 @@
 {
  "stats": {
-  "date": "2026-12-15",
-  "records": 348,
+  "date": "2026-12-20",
+  "records": 354,
   "verified_rate": 100.0,
   "by_category": {
-   "benefit": 134,
-   "event": 67,
+   "benefit": 137,
+   "event": 70,
    "finance": 90,
    "status": 13,
    "price": 40,
@@ -18,10 +18,10 @@
    "cadillac": 3,
    "chevrolet": 5,
    "mini": 11,
-   "hyundai": 97,
+   "hyundai": 99,
    "kia": 89,
-   "genesis": 20,
-   "renault": 5,
+   "genesis": 21,
+   "renault": 7,
    "volkswagen": 4,
    "jeep": 2,
    "kgm": 16,
@@ -29,7 +29,7 @@
    "lexus": 8,
    "mercedes": 5,
    "peugeot": 10,
-   "polestar": 4,
+   "polestar": 5,
    "porsche": 7,
    "tesla": 8,
    "toyota": 6,
@@ -37,10 +37,59 @@
   }
  },
  "counts": {
-  "INFO": 72,
-  "WARN": 66
+  "WARN": 441,
+  "INFO": 71
  },
  "issues": [
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 1,
+   "brand": "아우디",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 2,
+   "brand": "아우디",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 3,
+   "brand": "아우디",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 4,
+   "brand": "아우디",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 5,
+   "brand": "아우디",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 6,
+   "brand": "아우디",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 7,
+   "brand": "BMW",
+   "message": "수집 후 15일 경과"
+  },
   {
    "level": "INFO",
    "rule": "benefit-without-price",
@@ -57,87 +106,1179 @@
   },
   {
    "level": "WARN",
-   "rule": "expired",
-   "id": 170,
+   "rule": "stale-14d",
+   "id": 18,
+   "brand": "미니",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 19,
+   "brand": "BMW",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 20,
+   "brand": "BMW",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 21,
+   "brand": "BMW",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 22,
+   "brand": "BMW",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 23,
+   "brand": "BMW",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 24,
+   "brand": "BMW",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 25,
+   "brand": "BMW",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 26,
+   "brand": "BMW",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 27,
+   "brand": "BMW",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 28,
+   "brand": "BMW",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 29,
+   "brand": "BMW",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 30,
+   "brand": "BMW",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 31,
    "brand": "현대",
-   "message": "기간 만료: 2026-12-06"
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 32,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 33,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 34,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 35,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 36,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 37,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 38,
+   "brand": "제네시스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 39,
+   "brand": "제네시스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 40,
+   "brand": "제네시스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 41,
+   "brand": "제네시스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 42,
+   "brand": "제네시스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 43,
+   "brand": "제네시스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 44,
+   "brand": "제네시스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 45,
+   "brand": "제네시스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 46,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 47,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 48,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 49,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 50,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 51,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 52,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 53,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 54,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 55,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 56,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 57,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 58,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 59,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 60,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 61,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 62,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 63,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 64,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 65,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 66,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 67,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 68,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 69,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 70,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 71,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 72,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 73,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 74,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 75,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 76,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 77,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 78,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 79,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 80,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 81,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 82,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 83,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 84,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 85,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 86,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 87,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 88,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 89,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 90,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 91,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 92,
+   "brand": "제네시스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 93,
+   "brand": "제네시스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 95,
+   "brand": "폭스바겐",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 96,
+   "brand": "폭스바겐",
+   "message": "수집 후 15일 경과"
   },
   {
    "level": "WARN",
    "rule": "expired",
-   "id": 172,
+   "id": 155,
    "brand": "현대",
-   "message": "기간 만료: 2026-12-10"
+   "message": "기간 만료: 2026-12-17"
   },
   {
    "level": "WARN",
    "rule": "expired",
    "id": 173,
    "brand": "현대",
+   "message": "기간 만료: 2026-12-06"
+  },
+  {
+   "level": "WARN",
+   "rule": "expired",
+   "id": 175,
+   "brand": "현대",
+   "message": "기간 만료: 2026-12-10"
+  },
+  {
+   "level": "WARN",
+   "rule": "expired",
+   "id": 176,
+   "brand": "현대",
    "message": "기간 만료: 2026-12-11"
   },
   {
    "level": "WARN",
    "rule": "expired",
-   "id": 178,
+   "id": 181,
    "brand": "현대",
    "message": "기간 만료: 2026-12-07"
   },
   {
    "level": "WARN",
    "rule": "expired",
-   "id": 195,
+   "id": 184,
+   "brand": "지프",
+   "message": "기간 만료: 2026-12-18"
+  },
+  {
+   "level": "WARN",
+   "rule": "expired",
+   "id": 198,
    "brand": "KG모빌리티",
    "message": "기간 만료: 2026-12-04"
   },
   {
    "level": "WARN",
-   "rule": "required-field",
+   "rule": "stale-14d",
+   "id": 200,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 201,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 202,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 203,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 204,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 205,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 206,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 207,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 208,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 209,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 210,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 211,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 212,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 213,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 214,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 215,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 216,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 217,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 218,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 219,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 220,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 221,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 222,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 223,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 224,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 225,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 226,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 227,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 228,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 229,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 230,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 231,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 232,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 233,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 234,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 235,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 236,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 237,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 238,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 239,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 240,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 241,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 242,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 243,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 244,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 245,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 246,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 247,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 248,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 249,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 250,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 251,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 252,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 253,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 254,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 255,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 256,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 257,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 258,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 259,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 260,
+   "brand": "랜드로버",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 261,
+   "brand": "랜드로버",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 262,
+   "brand": "렉서스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 263,
+   "brand": "렉서스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 264,
+   "brand": "렉서스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 265,
+   "brand": "렉서스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 266,
+   "brand": "렉서스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 267,
+   "brand": "렉서스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 268,
+   "brand": "렉서스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 269,
+   "brand": "렉서스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 275,
+   "brand": "미니",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 276,
+   "brand": "미니",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 277,
+   "brand": "미니",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 278,
+   "brand": "미니",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 279,
+   "brand": "미니",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 280,
+   "brand": "미니",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 281,
+   "brand": "미니",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 282,
+   "brand": "미니",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 283,
+   "brand": "미니",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
    "id": 284,
+   "brand": "미니",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "required-field",
+   "id": 287,
    "brand": "시트로엥",
    "message": "source_url 비어 있음"
   },
   {
-   "level": "INFO",
-   "rule": "benefit-without-price",
-   "id": 333,
-   "brand": "볼보",
-   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
-  },
-  {
-   "level": "INFO",
-   "rule": "benefit-without-price",
-   "id": 334,
-   "brand": "볼보",
-   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
-  },
-  {
-   "level": "INFO",
-   "rule": "benefit-without-price",
-   "id": 335,
-   "brand": "볼보",
-   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
-  },
-  {
-   "level": "INFO",
-   "rule": "benefit-without-price",
-   "id": 336,
-   "brand": "볼보",
-   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
-  },
-  {
-   "level": "INFO",
-   "rule": "benefit-without-price",
+   "level": "WARN",
+   "rule": "stale-14d",
    "id": 337,
-   "brand": "볼보",
-   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
+   "brand": "폭스바겐",
+   "message": "수집 후 15일 경과"
   },
   {
-   "level": "INFO",
-   "rule": "benefit-without-price",
+   "level": "WARN",
+   "rule": "stale-14d",
    "id": 338,
-   "brand": "볼보",
-   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
+   "brand": "폭스바겐",
+   "message": "수집 후 15일 경과"
   },
   {
    "level": "INFO",
@@ -147,11 +1288,25 @@
    "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
   },
   {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 339,
+   "brand": "볼보",
+   "message": "수집 후 15일 경과"
+  },
+  {
    "level": "INFO",
    "rule": "benefit-without-price",
    "id": 340,
    "brand": "볼보",
    "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 340,
+   "brand": "볼보",
+   "message": "수집 후 15일 경과"
   },
   {
    "level": "INFO",
@@ -162,17 +1317,157 @@
   },
   {
    "level": "WARN",
-   "rule": "expired",
+   "rule": "stale-14d",
+   "id": 341,
+   "brand": "볼보",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "INFO",
+   "rule": "benefit-without-price",
+   "id": 342,
+   "brand": "볼보",
+   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 342,
+   "brand": "볼보",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "INFO",
+   "rule": "benefit-without-price",
    "id": 343,
+   "brand": "볼보",
+   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 343,
+   "brand": "볼보",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "INFO",
+   "rule": "benefit-without-price",
+   "id": 344,
+   "brand": "볼보",
+   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 344,
+   "brand": "볼보",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "INFO",
+   "rule": "benefit-without-price",
+   "id": 345,
+   "brand": "볼보",
+   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 345,
+   "brand": "볼보",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "INFO",
+   "rule": "benefit-without-price",
+   "id": 346,
+   "brand": "볼보",
+   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 346,
+   "brand": "볼보",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "INFO",
+   "rule": "benefit-without-price",
+   "id": 347,
+   "brand": "볼보",
+   "message": "최대혜택은 있는데 가격이 없어 할인율 계산 불가(가격은 참고 정보)"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 347,
+   "brand": "볼보",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 348,
+   "brand": "볼보",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "expired",
+   "id": 349,
    "brand": "볼보",
    "message": "기간 만료: 2026-12-11"
   },
   {
    "level": "WARN",
+   "rule": "stale-14d",
+   "id": 349,
+   "brand": "볼보",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 350,
+   "brand": "볼보",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 351,
+   "brand": "제네시스",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 352,
+   "brand": "KG모빌리티",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 353,
+   "brand": "현대",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
+   "rule": "stale-14d",
+   "id": 354,
+   "brand": "기아",
+   "message": "수집 후 15일 경과"
+  },
+  {
+   "level": "WARN",
    "rule": "duplicate",
-   "id": 303,
+   "id": 306,
    "brand": "polestar",
-   "message": "같은 레코드 2건 중복: id [303, 304]"
+   "message": "같은 레코드 2건 중복: id [306, 307]"
   },
   {
    "level": "INFO",
@@ -222,13 +1517,6 @@
    "id": null,
    "brand": "포르쉐",
    "message": "시승 상세 미수집(none): 신청 URL만 있음"
-  },
-  {
-   "level": "INFO",
-   "rule": "td-thin",
-   "id": null,
-   "brand": "폴스타",
-   "message": "시승 상세 미수집(url_only): 신청 URL만 있음"
   },
   {
    "level": "INFO",
@@ -611,163 +1899,261 @@
   {
    "level": "WARN",
    "rule": "discount-type-no-amount",
-   "id": 96,
+   "id": 98,
    "brand": "메르세데스-벤츠",
    "message": "유형은 할인인데 금액·율을 뽑지 못함(세부내용 확인): 12월 '구매상담' 이벤트"
   },
   {
    "level": "WARN",
    "rule": "benefit-type-unknown",
-   "id": 97,
+   "id": 99,
    "brand": "메르세데스-벤츠",
    "message": "유형을 분류하지 못함: 12월 빠른 출고 추가 기프트"
   },
   {
    "level": "WARN",
    "rule": "discount-type-no-amount",
-   "id": 98,
+   "id": 100,
    "brand": "메르세데스-벤츠",
    "message": "유형은 할인인데 금액·율을 뽑지 못함(세부내용 확인): 개별소비세 할인 혜택"
   },
   {
    "level": "WARN",
    "rule": "benefit-type-unknown",
-   "id": 99,
+   "id": 101,
    "brand": "메르세데스-벤츠",
    "message": "유형을 분류하지 못함: 메르세데스-벤츠 신한카드"
   },
   {
    "level": "WARN",
    "rule": "benefit-type-unknown",
-   "id": 100,
+   "id": 102,
    "brand": "메르세데스-벤츠",
    "message": "유형을 분류하지 못함: 파이낸셜 이용 공통 혜택"
   },
   {
    "level": "WARN",
    "rule": "discount-type-no-amount",
-   "id": 102,
+   "id": 104,
    "brand": "미니",
    "message": "유형은 할인인데 금액·율을 뽑지 못함(세부내용 확인): MINI NEXT 중고차 매입 지원금"
   },
   {
    "level": "WARN",
    "rule": "discount-type-no-amount",
-   "id": 104,
+   "id": 106,
    "brand": "미니",
    "message": "유형은 할인인데 금액·율을 뽑지 못함(세부내용 확인): MINI 리워드 프로그램 재구매 지원"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 151,
+   "id": 154,
    "brand": "지프",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 랭글러"
   },
   {
    "level": "WARN",
    "rule": "benefit-raw-key",
-   "id": 153,
+   "id": 156,
    "brand": "캐딜락",
    "message": "세부내용에 영문 내부 키가 남음: 2026 ESCALADE IQ & ESCALADE IQL 12월 프로모션"
   },
   {
    "level": "WARN",
    "rule": "benefit-raw-key",
-   "id": 159,
+   "id": 162,
    "brand": "토요타",
    "message": "세부내용에 영문 내부 키가 남음: CAMRY HEV"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 164,
+   "id": 167,
    "brand": "포르쉐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 911"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 165,
+   "id": 168,
    "brand": "포르쉐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 마칸"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 166,
+   "id": 169,
    "brand": "포르쉐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 카이엔"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 167,
+   "id": 170,
    "brand": "포르쉐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 카이엔 일렉트릭"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 168,
+   "id": 171,
    "brand": "포르쉐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 타이칸"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 169,
+   "id": 172,
    "brand": "포르쉐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 파나메라"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 170,
+   "id": 173,
    "brand": "폭스바겐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: The Golf"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 171,
+   "id": 174,
    "brand": "폭스바겐",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: The Touareg"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 174,
+   "id": 177,
    "brand": "폴스타",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: Polestar 3 (2027년식)"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 175,
+   "id": 178,
    "brand": "폴스타",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: Polestar 3 (2027년식)"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 176,
+   "id": 180,
    "brand": "폴스타",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: Polestar 4 coupé (2027년식)"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 181,
+   "id": 185,
    "brand": "푸조",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 308 SMART HYBRID Allure Smart Hybrid"
   },
   {
    "level": "INFO",
    "rule": "event-name-missing",
-   "id": 182,
+   "id": 186,
    "brand": "푸조",
    "message": "공식 페이지에 이벤트명이 따로 없어 대체 이름 사용: 308 SMART HYBRID GT Smart Hybrid"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 2,
+   "brand": "BMW",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: BMW Next Drive 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 3,
+   "brand": "BMW",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: BMW 재구매 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 4,
+   "brand": "BMW",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 1시리즈 BMW파이낸셜 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 5,
+   "brand": "BMW",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 2시리즈 BMW파이낸셜 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 6,
+   "brand": "BMW",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 5시리즈 BMW파이낸셜 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 7,
+   "brand": "BMW",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: THE NEW BMW 7 BMW파이낸셜 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 8,
+   "brand": "BMW",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 7시리즈 BMW파이낸셜 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 9,
+   "brand": "BMW",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: X3 BMW파이낸셜 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 10,
+   "brand": "BMW",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: X 패밀리 X5 BMW파이낸셜 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 11,
+   "brand": "BMW",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: XM Label BMW파이낸셜 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 12,
+   "brand": "BMW",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: BMW 전기차 구매 혜택 (iX3)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 13,
+   "brand": "BMW",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: iX3 BMW파이낸셜 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 14,
+   "brand": "BYD",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Merry BYD Christmas — 매장방문 & 시승 이벤트, SEALION 6 DM-i 3박 4일 장기 시승"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 17,
+   "brand": "KG모빌리티",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 렉스턴 PHEV 고객 사전등록 이벤트"
   },
   {
    "level": "WARN",
@@ -779,6 +2165,20 @@
   {
    "level": "WARN",
    "rule": "evidence-old",
+   "id": 22,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 12월 기아 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 23,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 12월 스토어 방문 이벤트"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
    "id": 24,
    "brand": "기아",
    "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: 글로벌 RE100 가입 국내기업 재직자 기아EV 특별 혜택"
@@ -786,9 +2186,352 @@
   {
    "level": "WARN",
    "rule": "evidence-old",
+   "id": 25,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 기아 EV 소식 알림 신청 이벤트"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 26,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 기아 전용카드 12월 신차 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 27,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 현대캐피탈 기아 M할부(일반형 고정금리) 신차할부 특별 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 28,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EV3 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 29,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EV3 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 30,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 현대캐피탈 기아 12월의 특별 프로모션 잔가보장 유예형 (EV3, EV4, EV5, EV6, EV9, PV5)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 31,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EV4 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 32,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EV4 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 33,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EV5 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 34,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EV5 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 35,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EV6 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 36,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EV6 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 37,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EV6 GT 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 38,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EV9 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 39,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EV9 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 40,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: K5 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 41,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: K5 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 42,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 현대캐피탈 기아 12월의 특별 프로모션 일반형 저금리 (K5, K8, 타스만)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 43,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: K8 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 44,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: K8 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 45,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: K9 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 46,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: K9 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 47,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: PV5 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 48,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: PV5 WAV 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
    "id": 49,
    "brand": "기아",
    "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: 기아 X 서울시 PV5 WAV 특별구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 50,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: PV5 오픈베드 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 51,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: PV5 카고 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 52,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: PV5 패신저 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 53,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 니로 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 54,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 니로 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 55,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 니로 EV 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 56,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 레이 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 57,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 레이 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 58,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 레이 EV 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 59,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 레이 EV 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 60,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 모닝 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 61,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 모닝 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 62,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 봉고Ⅲ 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 63,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 봉고Ⅲ EV 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 64,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 봉고Ⅲ EV 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 65,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 봉고Ⅲ 트럭 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 66,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 셀토스 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 67,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 셀토스 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 68,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 스포티지 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 69,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 스포티지 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 70,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 쏘렌토 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 71,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 쏘렌토 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 72,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 카니발 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 73,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 카니발 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 74,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 카니발 하이리무진 구매혜택"
   },
   {
    "level": "WARN",
@@ -821,28 +2564,434 @@
   {
    "level": "WARN",
    "rule": "evidence-old",
+   "id": 79,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 타스만 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 80,
+   "brand": "기아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 타스만 현대캐피탈 기아 12월의 구매 혜택 M할부 일반형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 81,
+   "brand": "랜드로버",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Defender (26MY) 금융 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 82,
+   "brand": "랜드로버",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Range Rover P550e SWB Autobiography (26MY) 금융 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 83,
+   "brand": "렉서스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: ES (ES 350e BEV)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 84,
+   "brand": "렉서스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: LS 500h"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 85,
+   "brand": "렉서스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: NX 350h"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 86,
+   "brand": "렉서스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: NX 450h+"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 87,
+   "brand": "렉서스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: RX 350h"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 88,
+   "brand": "렉서스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: RX 450h+"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 89,
+   "brand": "렉서스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: RX 500h"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 90,
+   "brand": "렉서스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: UX 300h"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 92,
+   "brand": "르노코리아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Arkana 12월 이달의 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 93,
+   "brand": "르노코리아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Filante 12월 이달의 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 94,
+   "brand": "르노코리아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 르노 X CGV 단독 시승 이벤트"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 96,
+   "brand": "르노코리아",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Grand Koleos 12월 이달의 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 103,
+   "brand": "미니",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: MINI BEV MEMBERSHIP"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 104,
+   "brand": "미니",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: MINI NEXT 중고차 매입 지원금"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 105,
+   "brand": "미니",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: MINI 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 106,
+   "brand": "미니",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: MINI 리워드 프로그램 재구매 지원"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 107,
+   "brand": "미니",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: MINI 스마일 운용리스 최대 3개월 월 납입금 0원"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 108,
+   "brand": "미니",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: MINI 스마일 할부 월 할부금 최대 1개월 지원"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 109,
+   "brand": "미니",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: MINI 일반 할부 5.99% 저금리 할부 지원"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 110,
+   "brand": "미니",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: MINI 일반 할부 최대 3.99% 저금리 할부 지원 (26년식 쿠퍼·컨트리맨)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 111,
+   "brand": "미니",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: MINI 전기차 운용리스 이용 시 풀케어 1년 제공"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 112,
+   "brand": "미니",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: MINI 전기차 보조금 지원"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 113,
+   "brand": "미니",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: MINI 전기차 보조금 지원"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 114,
+   "brand": "볼보",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: SELEKT 트레이드인 프로그램"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 115,
+   "brand": "볼보",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Volvo EX90 시승 신청 캠페인"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 116,
+   "brand": "볼보",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 볼보 시승 완료자 리워드"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 117,
+   "brand": "볼보",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: ES90 볼보 패밀리 재구매 프로그램"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 118,
+   "brand": "볼보",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EX30 볼보 패밀리 재구매 프로그램"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 119,
+   "brand": "볼보",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EX30 CC 볼보 패밀리 재구매 프로그램"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 120,
+   "brand": "볼보",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: EX90 볼보 패밀리 재구매 프로그램"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 121,
+   "brand": "볼보",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: S90 볼보 패밀리 재구매 프로그램"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 122,
+   "brand": "볼보",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: V60 CC 볼보 패밀리 재구매 프로그램"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 123,
+   "brand": "볼보",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: XC40 볼보 패밀리 재구매 프로그램"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 124,
+   "brand": "볼보",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: XC60 볼보 패밀리 재구매 프로그램"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 125,
+   "brand": "볼보",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: XC90 볼보 패밀리 재구매 프로그램"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
    "id": 126,
+   "brand": "쉐보레",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 트랙스 크로스오버 12월 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 127,
+   "brand": "쉐보레",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 12월 특별 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 128,
    "brand": "쉐보레",
    "message": "증거 원문이 2026-11-22에 저장된 것으로 오래됨: 메리 트랙스마스 페스티벌 시승 이벤트"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
+   "id": 129,
+   "brand": "쉐보레",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 트랙스 크로스오버·트레일블레이저 12월 차종별 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 130,
+   "brand": "쉐보레",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 트레일블레이저 12월 구매혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 131,
+   "brand": "아우디",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Audi to you 찾아가는 시승 서비스"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 132,
+   "brand": "아우디",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Audi A5 Saloon (2025)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 133,
+   "brand": "아우디",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: A6 Sedan (2026)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 134,
+   "brand": "아우디",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Audi A6 e-tron performance (2025)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
    "id": 135,
+   "brand": "아우디",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Audi Q3 (2026)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 136,
+   "brand": "아우디",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Audi Q5 SUV (2025)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 137,
    "brand": "제네시스",
    "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: 제네시스 전기차 대한항공 마일리지 적립 프로모션"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
+   "id": 138,
+   "brand": "제네시스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 제네시스 트레이드인 프로그램 12월 혜택 안내"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 139,
+   "brand": "제네시스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: G70 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 144,
+   "brand": "제네시스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: G80 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 145,
+   "brand": "제네시스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: G80 EV 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 146,
+   "brand": "제네시스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: G90 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 147,
+   "brand": "제네시스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: GV60 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
    "id": 149,
+   "brand": "제네시스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: GV70 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 150,
+   "brand": "제네시스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: GV70 EV 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 151,
+   "brand": "제네시스",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: GV80 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 152,
    "brand": "제네시스",
    "message": "증거 원문이 2026-11-22에 저장된 것으로 오래됨: GV90 제네시스 파이낸스 THE 90 리스 프로모션"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
-   "id": 150,
+   "id": 153,
    "brand": "제네시스",
    "message": "증거 원문이 2026-11-22에 저장된 것으로 오래됨: GV90 Neolun 제네시스 파이낸스 THE 90 리스 프로모션"
   },
@@ -850,13 +2999,230 @@
    "level": "WARN",
    "rule": "evidence-old",
    "id": 155,
+   "brand": "캐딜락",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 2026 ESCALADE & ESCALADE ESV 12월 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 156,
+   "brand": "캐딜락",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 2026 ESCALADE IQ & ESCALADE IQL 12월 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 157,
+   "brand": "캐딜락",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 2027 VISTIQ 12월 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 158,
    "brand": "테슬라",
    "message": "증거 원문이 2026-11-10에 저장된 것으로 오래됨: Tesla 시승 신청"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
+   "id": 159,
+   "brand": "테슬라",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: Tesla 제휴 금융사 금융 서비스(우리금융캐피탈 리스·삼성카드 할부)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 160,
+   "brand": "토요타",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: TOYOTA 연말 감사 시승 이벤트"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 166,
+   "brand": "포르쉐",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 포르쉐 파이낸셜 서비스 특별 금융 프로모션 (911, 타이칸)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 167,
+   "brand": "포르쉐",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 911"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 168,
+   "brand": "포르쉐",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 마칸"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 169,
+   "brand": "포르쉐",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 카이엔"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 170,
+   "brand": "포르쉐",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 카이엔 일렉트릭"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 171,
+   "brand": "포르쉐",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 타이칸"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 172,
+   "brand": "포르쉐",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 파나메라"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 173,
+   "brand": "폭스바겐",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: The Golf"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 174,
+   "brand": "폭스바겐",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: The Touareg"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 175,
+   "brand": "폭스바겐",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 12월 폭스바겐 골프 TDI 특별 금융 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 176,
+   "brand": "폭스바겐",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 12월 폭스바겐 투아렉 특별 금융 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 177,
+   "brand": "폴스타",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Polestar 3 (2027년식)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 178,
+   "brand": "폴스타",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: Polestar 3 (2027년식)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 181,
+   "brand": "푸조",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 3008 SMART HYBRID (25MY) Allure Smart Hybrid"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 182,
+   "brand": "푸조",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 3008 SMART HYBRID (26MY) Allure Smart Hybrid"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 183,
+   "brand": "푸조",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 3008 SMART HYBRID (25MY) GT Smart Hybrid"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 184,
+   "brand": "푸조",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 3008 SMART HYBRID (26MY) GT Smart Hybrid"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 185,
+   "brand": "푸조",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 308 SMART HYBRID Allure Smart Hybrid"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 186,
+   "brand": "푸조",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 308 SMART HYBRID GT Smart Hybrid"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 187,
+   "brand": "푸조",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 408 SMART HYBRID (25MY) Allure Smart Hybrid"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 188,
+   "brand": "푸조",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 408 SMART HYBRID (26MY) Allure Smart Hybrid"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 189,
+   "brand": "푸조",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 408 SMART HYBRID (25MY) GT Smart Hybrid"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
    "id": 190,
+   "brand": "푸조",
+   "message": "증거 원문이 2026-12-06에 저장된 것으로 오래됨: 408 SMART HYBRID (26MY) GT Smart Hybrid"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 191,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 12월 전용카드 신차 구매 혜택"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 192,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: N 고객의, N 고객에 의한, N 고객을 위한 N-FINANCE 렌트/리스"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 193,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: N 고객의, N 고객에 의한, N 고객을 위한 N-FINANCE 할부"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 194,
    "brand": "현대",
    "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: N 택시 인제스피디움 차량 구매 혜택"
   },
@@ -865,28 +3231,280 @@
    "rule": "evidence-old",
    "id": 195,
    "brand": "현대",
-   "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: 현대자동차 X 직트럭 트레이드인 프로모션"
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 내 차 지금 시세는 얼마? 트레이드인 12월 혜택 안내"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
    "id": 196,
    "brand": "현대",
-   "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: 현대자동차 어드밴티지 프로그램"
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 현대 EV 렌트/리스 프로모션"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
    "id": 197,
    "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 현대 EV 부담 DOWN + 포터 EV 부담 DOWN + 넥쏘 부담 DOWN"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 198,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 현대자동차 K-세일 페스타 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 199,
+   "brand": "현대",
+   "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: 현대자동차 X 직트럭 트레이드인 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 200,
+   "brand": "현대",
+   "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: 현대자동차 어드밴티지 프로그램"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 201,
+   "brand": "현대",
    "message": "증거 원문이 2026-11-06에 저장된 것으로 오래됨: 현대자동차가 준비한 운전결심만의 전용혜택!"
   },
   {
    "level": "WARN",
    "rule": "evidence-old",
-   "id": 225,
+   "id": 202,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 현대캐피탈 현대자동차 모빌리티 할부(표준형 고정금리) 신차할부 특별 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 206,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 그랜저 무이자 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 207,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 그랜저 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 209,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 넥쏘 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 210,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 넥쏘 현대캐피탈 EV 부담 Down 모빌리티 할부 차량반납 유예형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 227,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 디 올 뉴 아반떼 무료 시승권 이벤트"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 228,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 디 올 뉴 아반떼 퍼스트 무브 플랜 (First Move Plan)"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 231,
    "brand": "현대",
    "message": "증거 원문이 2026-11-22에 저장된 것으로 오래됨: 차차 알아보기 룰렛 이벤트"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 233,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 베뉴 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 234,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 스타리아 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 237,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 싼타페 무이자 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 238,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 싼타페 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 239,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 쏘나타 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 242,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 쏘나타 디 엣지 • 더 뉴 스타리아 X 현대차 전용카드 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 245,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 아반떼 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 246,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 2027 아반떼 N 모노크롬 트림 출시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 248,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 아반떼 N 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 250,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 아이오닉 5 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 251,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 아이오닉 5 현대캐피탈 EV 부담 Down 모빌리티 할부 차량반납 유예형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 253,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 아이오닉 5 N 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 254,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 아이오닉 6 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 255,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 아이오닉 6 현대캐피탈 EV 부담 Down 모빌리티 할부 차량반납 유예형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 257,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 아이오닉 6 N 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 259,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 아이오닉 9 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 262,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 코나 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 263,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 코나 EV 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 264,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 코나 EV 현대캐피탈 EV 부담 Down 모빌리티 할부 차량반납 유예형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 266,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 투싼 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 269,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 팰리세이드 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 270,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 포터 EV 현대캐피탈 EV 부담 Down 모빌리티 할부 차량반납 유예형"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 273,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 포터 LPDI 무이자 프로모션"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 274,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 포터II 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
+  },
+  {
+   "level": "WARN",
+   "rule": "evidence-old",
+   "id": 275,
+   "brand": "현대",
+   "message": "증거 원문이 2026-12-05에 저장된 것으로 오래됨: 포터II EV 현대캐피탈 12월의 구매 혜택 월 납입금 예시"
   },
   {
    "level": "INFO",

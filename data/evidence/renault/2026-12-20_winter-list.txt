@@ -1,0 +1,22 @@
+# url: https://kor.renault.co.kr/discover-renault/event/winter-list.jsp
+# captured: 2026-12-20T14:30:00
+# method: Playwright(headless 설치 Chrome) innerText(weekly_raw/2026-12-20, list.jsp → winter-list.jsp 이동), 메뉴·푸터 제외
+---
+이벤트
+당첨자발표
+르노 안심가득 윈터페스타 : 필랑트 시승 이벤트
+
+기간 : 2026년 12월 16일 ~ 31일
+
+르노 안심가득 윈터페스타 : 그랑 콜레오스 시승 이벤트
+
+기간 : 2026년 12월 16일 ~ 31일
+
+르노 X CGV 단독 시승 이벤트
+
+기간 : 2026년 12월 4일 ~ 31일
+
+르노 안심가득 골든벨
+
+기간 : 2026년 12월 1일 ~ 15일
+

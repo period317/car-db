@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "brand_id": "polestar",
+  "captured": "2026-12-20",
+  "site": "https://www.polestar.com/kr/",
+  "offers_index": "https://www.polestar.com/kr/offers/new/",
+  "customer_center": "폴스타오토모티브코리아 080-360-0100",
+  "method": "Playwright(headless Chrome) innerText(이미지 아님)",
+  "urls": {
+   "polestar_3_offer": "https://www.polestar.com/kr/offers/new/polestar-3/",
+   "polestar_4_coupe_offer": "https://www.polestar.com/kr/offers/polestar-4-coupe-2027-total-offer/",
+   "stock_cars": "https://www.polestar.com/kr/stock-cars/",
+   "financing": "https://www.polestar.com/kr/financing-options/",
+   "test_drive_p3": "https://www.polestar.com/kr/test-drive/booking/polestar-3/",
+   "test_drive_p4": "https://www.polestar.com/kr/test-drive/booking/polestar-4-coupe/",
+   "polestar_3_total_offer": "https://www.polestar.com/kr/offers/polestar-3-2027-total-offer/",
+   "polestar_3_owner_benefit": "https://www.polestar.com/kr/offers/polestar-3-2027-owner-benefit/",
+   "polestar_3_ssg_vip": "https://www.polestar.com/kr/offers/polestar-3-2027-ssg-vip-benefit/"
+  },
+  "not_collected": [
+   "Polestar 3 신세계백화점 VIP 혜택 페이지(제휴 고객 한정, 미열람)",
+   "Polestar 2 / 5 정보",
+   "차량 가격표"
+  ],
+  "recheck_2026_12_05": "2026-12-05 12월 전환: P4 coupé·P3 프로모션 모두 행사 기간 2026-12-01~12-31로 갱신. P4: 5주년 보조금 지원 + 삼성카드 캐시백 5%(삼성 1%+Polestar 4%)와 무이자/저금리(이벤트 할부금리 0.0~2.5%), 우리금융캐피탈 운용리스(월 29만원 대)·장기할부(월 40만원 대)·무이자/저금리 할부 신규 표기, 충전 크레딧 30만원. P3 상세(total offer)를 처음 수집: 우리금융캐피탈 운용리스(월 40만원 대)·장기할부(월 70만원 대)·저금리 할부(~최대 1.51~4.67%), 삼성카드 캐시백 3%(삼성 1%+Polestar 2%), 충전 크레딧 30만원. P3 재구매 혜택: 차량가액 5% 할인.",
+  "recheck_2026_12_20": "12/20 주간 확인: Polestar 4 coupé 프로모션 페이지에 '5. 12월 한정 홀리데이 구매 혜택'(2026-12-04~12-31) 섹션 추가, 기존 숫자 동일. Polestar 3 페이지들은 변동 없음."
+ },
+ "programs": [
+  {
+   "model": "Polestar 4 coupé (2027년식)",
+   "url": "https://www.polestar.com/kr/offers/polestar-4-coupe-2027-total-offer/",
+   "title": "Polestar 4 coupé 진행 중인 프로모션",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "items": [
+    "1. Polestar Korea 출범 5주년 기념 혜택(보조금 지원): 보조금 소진 지역 고객 대상 국고+지자체 보조금 지원, 다자녀 가구(2자녀 이상) 추가 보조금 전액 지원(보조금 소진 지역), Performance Package 추가 모델 180만원 고정 지원",
+    "2. 삼성카드 캐시백 및 무이자/저금리 할부: 일시 결제 금액 5% 캐시백(삼성카드 1% + Polestar 4%), 남은 할부금 0% 무이자부터 최대 2.5% 저금리. 삼성 개인신용카드(국민행복/가족카드 제외), 다이렉트오토. 예시: 인기 옵션 적용가 80,900,000원, 전액 일시불 시 404만원 캐시백, 41% 선납금 시 165만원 캐시백 및 0% 무이자 할부(48개월)",
+    "3. 우리금융캐피탈 운용리스: 월 20만 원대부터, 최대 64% 잔존가치. 예시 Rear motor 차량가액 66,900,000원, 선납금 30%, 36개월, 15,000km, 잔존가치 64%, 월 예상 납입액 29만원 대",
+    "4. 우리금융캐피탈 장기 할부/무이자 할부: 월 40만원 대(선수금 50%, 120개월 할부, 서울시 기준 보조금 반영), 0% 무이자 월 50만원 대(60개월, 선수금 60% 48,540,000원 기준)",
+    "5. 공통: 충전 크레딧 또는 가정용 충전기 설치비 지원 30만원(Rear/Dual/Dual Performance), 틴팅 & 블랙박스(하이패스 일체형) 바우처"
+   ],
+   "samsung_card_installment": {
+    "3-12개월": "할부 원금 무관 0%",
+    "24개월": "8,000만원 이하 0% / 8,000만원 초과 0.5%",
+    "36개월": "5,000만원 이하 0% / 5,000만원 초과 1.5%",
+    "48개월": "5,000만원 이하 0% / 5,000만원 초과 2.0%",
+    "60개월": "3,500만원 이하 0% / 3,500만원 초과 1.5% / 5,300만원 초과 2.5%"
+   },
+   "woori_installment": {
+    "12개월": "8,930만 원 이하 0%",
+    "24개월": "6,350만원 이하 0% / 초과 최저 0% ~ 최대 1.61%",
+    "36개월": "4,390만원 이하 0% / 초과 최저 0% ~ 최대 2.81%",
+    "48개월": "3,385만원 이하 0% / 초과 최저 0% ~ 최대 3.43%",
+    "60개월": "2,770만원 이하 0% / 초과 최저 0% ~ 최대 3.80%",
+    "72개월": "2,356만원 이하 0% / 초과 최저 0% ~ 최대 4.05%"
+   }
+  },
+  {
+   "model": "Polestar 3 (2027년식)",
+   "url": "https://www.polestar.com/kr/offers/polestar-3-2027-total-offer/",
+   "title": "Polestar 3 다양한 구매 혜택",
+   "period": "2026-12-01 ~ 2026-12-31",
+   "items": [
+    "1. 우리금융캐피탈 운용리스: 월 40만 원대부터, 최대 64% 잔존가치. 예시 Rear motor 차량가액 77,900,000원, 선수금 30%, 36개월, 15,000km, 잔존가치 64%, 월 예상 납입액 40만원 대",
+    "2. 우리금융캐피탈 저금리/장기 할부: 월 70만원 대(인기 옵션 적용가 98,400,000원, 선수금 30%, 120개월), 연 1%부터 저금리 일반 할부(12개월 ~최대 1.51%, 24개월 ~최대 3.36%, 36개월 ~최대 4.01%, 48개월 ~최대 4.34%, 60개월 ~최대 4.54%, 72개월 ~최대 4.67%)",
+    "3. 삼성카드 캐시백 3%(삼성카드 1% + Polestar 2%), 삼성 개인신용카드(국민행복/가족카드 제외), 다이렉트오토 일시불·할부 선수금. 예시: 전액 일시불 시 295만원 캐시백. 이벤트 할부금리 3~60개월 연 4.5~4.8%",
+    "4. 공통: 충전 크레딧 또는 가정용 충전기 설치비 지원 30만원(Rear/Dual/Performance), 틴팅 & 블랙박스(하이패스 일체형) 바우처"
+   ]
+  },
+  {
+   "model": "Polestar 3 (2027년식)",
+   "name": "Polestar 3 재구매 혜택",
+   "url": "https://www.polestar.com/kr/offers/polestar-3-2027-owner-benefit/",
+   "period": "기간 미표기",
+   "items": [
+    "대상: Polestar 신차 구매 이력이 있는 고객 중 Polestar 3를 구매하는 고객",
+    "차량가액(부가세 포함) 기준 5% 할인",
+    "조기 소진 시 사전 고지 없이 종료될 수 있음"
+   ]
+  }
+ ],
+ "common_warranty": [
+  "8년/16만km 배터리 보증",
+  "5년/10만km 차량 보증",
+  "5년 긴급 출동 서비스",
+  "3년 무료 커넥티드 서비스(플러스) 포함",
+  "OTA 업데이트"
+ ],
+ "corporate": "법인 구매 혜택은 상담 신청 필요",
+ "events_extra": [
+  {
+   "category": "event",
+   "name": "Polestar 12월 한정 홀리데이 구매 혜택",
+   "model": "Polestar 3 / Polestar 4",
+   "period": "2026-12-04 ~ 2026-12-31",
+   "url": "https://www.polestar.com/kr/offers/polestar-4-coupe-2027-total-offer/",
+   "conf": "high",
+   "captured": "2026-12-20",
+   "text": "전국 Polestar 전시장(서울, 하남, 일산, 수원, 대전, 대구, 부산, 광주) / 신규 구매 고객 혜택: 이벤트 기간 내 Polestar 3 또는 Polestar 4 신규 계약 고객 대상 추첨 - 1등 스웨덴 왕복 항공권(전국 1명), 2등 Orrefors 크리스탈 잔(전시장별 1명), 3등 Byredo 카 디퓨저(전시장별 3명) / 시승 완료 고객 혜택: 이벤트 기간 내 Polestar 차량 시승 완료 고객에게 Polestar 홀리데이 초콜릿 제공"
+  }
+ ]
+}
