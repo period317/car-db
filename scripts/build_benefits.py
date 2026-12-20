@@ -132,7 +132,7 @@ def types_of(r, text):
         t.append("금융")
     if re.search(r"현금|할인|캐시백|지원금|보조금|인센티브", blob) or r.get("max_benefit_krw") or (cat == "benefit" and re.search(r"\d+\s*만", blob)):
         t.append("할인")
-    if re.search(r"무이자|금리|할부|리스|월 납입금|월\s*\d+만원", blob) and "금융" not in t:
+    if re.search(r"무이자|금리|할부|(?<!크)리스|월 납입금|월\s*\d+만원", blob) and "금융" not in t:   # '크리스탈'의 '리스' 제외
         t.append("금융")
     if cat == "benefit" and re.search(r"증정|사은품|쿠폰|상품권|캐리어|Kit|티켓|경품|추첨", blob):
         t.append("증정")
@@ -263,7 +263,7 @@ def event_name_of(r):
         t = base or ("금융 프로모션(리스·할부)" if r.get("types") == "금융" else "월 구매 혜택(이벤트명 미표기)")
     return t
 
-FIN = re.compile(r"금리|이자|선수|선납|잔존|잔가|리스|납입|무이자|\d\s*개월")
+FIN = re.compile(r"금리|이자|선수|선납|잔존|잔가|(?<!크)리스|납입|무이자|\d\s*개월")
 AMT = re.compile(r"(\d[\d,]*(?:\.\d+)?)\s*만\s*원?")
 CTX = re.compile(r"할인|현금|지원|캐시백|인센티브|최대|보조|혜택")
 RATE = re.compile(r"(\d+(?:\.\d+)?)\s*%\s*(?:까지\s*)?할인|할인율\(%\):\s*(\d+(?:\.\d+)?)")
@@ -277,7 +277,7 @@ def parse_discount(r):
         hit = False
         for m in AMT.finditer(seg):
             pre, post = seg[max(0, m.start() - 10):m.start()], seg[m.end():m.end() + 6]
-            if re.search(r"월\s*(최대\s*)?$", pre) or post.startswith("대") or post.lstrip().startswith("상당"):
+            if re.search(r"월\s*(최대\s*)?$", pre) or post.startswith("대") or post.lstrip().startswith(("상당", "km", "㎞", "킬로")):   # '14만km'(보증 거리)는 금액 아님
                 continue
             if CTX.search(pre + post):
                 amts.append(round(float(m.group(1).replace(",", "")) * 10000)); hit = True
